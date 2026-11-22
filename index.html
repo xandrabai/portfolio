@@ -806,6 +806,220 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
 .outcome span{font-size:17px;line-height:1.5;flex:1;min-width:240px}
 @media (max-width:1180px){.sk{padding:12px 0 0}.shead{align-items:start}}
 @media (max-width:700px){.brief>div{grid-template-columns:minmax(0,1fr);gap:4px}}
+/* root case study */
+.rt-ph{position:relative;margin:0;border:1.5px dashed var(--o-strong);border-radius:16px;background:var(--lilac);display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;color:var(--quiet)}
+.rt-ph:has(img,video,iframe){border:0;background:none}
+.rt-ph img,.rt-ph video,.rt-ph iframe{display:block;width:100%;height:100%;object-fit:cover;border:0}
+.rt-ph-in{display:grid;justify-items:center;gap:6px;padding:20px;max-width:460px}
+.rt-ph-in .ico{width:30px;height:30px;color:var(--pen);margin-bottom:2px}
+.rt-ph-in small{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--pen)}
+.rt-ph-in b{font-family:var(--head);font-stretch:112%;font-size:18px;line-height:1.25;color:var(--ink)}
+.rt-ph-in span{font-size:13.5px;line-height:1.45}
+.rt-video{aspect-ratio:16/9;max-width:948px;margin:24px 0 6px}
+.rt-wide{aspect-ratio:16/7;max-width:948px;margin:20px 0 8px}
+.rt-photo{aspect-ratio:16/9;max-width:680px;margin:18px 0 8px}
+.rt-phone{aspect-ratio:9/19;border-radius:24px}
+.rt-phone .rt-ph-in{padding:12px 10px;gap:4px}
+.rt-phone .rt-ph-in .ico{width:24px;height:24px}
+.rt-phone .rt-ph-in b{font-size:14.5px}
+.rt-phone .rt-ph-in span{font-size:12px}
+
+/* pull quote */
+.rt-quote{max-width:948px;margin:26px 0 8px}
+.rt-quote blockquote{border:0;padding:0;margin:0}
+.rt-quote p{font-family:var(--head);font-stretch:112%;font-weight:700;font-size:clamp(26px,3.3vw,40px);line-height:1.15;letter-spacing:-0.015em;margin:0;max-width:840px}
+.rt-quote p::before{content:"\201C";display:block;font-size:2.1em;line-height:.55;color:var(--pen);margin-bottom:6px}
+.rt-quote figcaption{margin-top:14px;font-size:14px;font-weight:600;color:var(--quiet)}
+.rt-quote.sm p{font-size:clamp(22px,2.4vw,28px)}
+
+/* survey rings */
+.rt-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:948px;margin:26px 0 8px}
+.rt-stat{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;align-items:center;background:var(--lilac);border-radius:14px;padding:16px 18px}
+.rt-stat.hot{background:var(--hl)}
+.rt-ring{position:relative;width:84px;height:84px}
+.rt-ring svg{display:block;width:100%;height:100%;transform:rotate(-90deg)}
+.rt-ring .trk{fill:none;stroke:var(--paper);stroke-width:10}
+.rt-ring .val{fill:none;stroke:var(--pen);stroke-width:10;stroke-linecap:round}
+.rt-stat.hot .val{stroke:var(--ink)}
+.rt-ring b{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--head);font-stretch:125%;font-weight:800;font-size:21px;letter-spacing:-0.02em}
+.rt-stat span{font-size:14.5px;line-height:1.4}
+
+/* hero label */
+.rt-badge{display:inline-flex;align-items:center;gap:8px;margin:18px 0 0;padding:7px 14px 7px 10px;border-radius:999px;background:var(--hl);font-weight:700;font-size:15px;line-height:1.2}
+.rt-badge .ico{width:20px;height:20px}
+
+.rt-num{display:inline-block;font-family:var(--head);font-stretch:125%;font-weight:800;font-size:18px;line-height:1;color:var(--ink);background:var(--hl);border-radius:6px;padding:3px 7px;margin:0 2px}
+
+/* audience: music students inside university students */
+.rt-nest{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.35fr);gap:26px;align-items:center;max-width:948px;margin:20px 0 18px;padding:26px;border-radius:24px;background:radial-gradient(var(--lavender) 1.6px,transparent 1.8px) 0 0/18px 18px,var(--lilac);box-shadow:inset 0 0 0 1.5px var(--lavender)}
+.rt-nest small{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--quiet)}
+.rt-nest b{font-family:var(--head);font-stretch:112%;font-size:24px;line-height:1.15}
+.rt-nest-head{display:grid;gap:4px;align-content:center;background:var(--lilac);border-radius:12px;padding:6px 8px}
+.rt-nest-head span{font-size:14.5px;line-height:1.45;color:var(--quiet)}
+.rt-nest-inner{background:var(--hl);border-radius:18px;padding:22px;display:grid;gap:4px;box-shadow:0 8px 22px rgba(48,22,120,.10)}
+.rt-nest-inner small{color:var(--ink)}
+.rt-nest-inner > span{font-size:13.5px;font-weight:600;margin-top:10px}
+.rt-pills{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.rt-pills li{font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--paper);box-shadow:inset 0 0 0 1.5px var(--pen);color:var(--pen)}
+
+/* opportunity */
+.rt-opp{max-width:948px;margin:22px 0 8px;padding:22px 24px;border-radius:18px;box-shadow:inset 0 0 0 1.5px var(--lavender)}
+.rt-opp > small{font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--pen)}
+.rt-opp-q{font-family:var(--head);font-stretch:112%;font-weight:700;font-size:clamp(22px,2.4vw,28px);line-height:1.2;margin:6px 0 14px;max-width:760px}
+
+/* emotional struggle cycle */
+.rt-cycle{display:grid;grid-template-columns:minmax(0,1fr) 34px minmax(0,1fr) 34px minmax(0,1fr);align-items:stretch;max-width:948px;margin:20px 0 0}
+.rt-step{background:var(--lilac);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.rt-step.hot{background:var(--hl)}
+.rt-step small{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--pen)}
+.rt-step.hot small{color:var(--ink)}
+.rt-step b{font-family:var(--head);font-stretch:112%;font-size:20px;line-height:1.2}
+.rt-step q{font-family:var(--hand);font-size:25px;line-height:1.05;color:var(--pen);quotes:none}
+.rt-step span{font-size:14px;line-height:1.45;color:var(--quiet);margin-top:auto}
+.rt-step.hot span{color:var(--ink)}
+.rt-arrow{align-self:center;height:2px;background:var(--quiet);position:relative;margin:0 6px}
+.rt-arrow::after{content:"";position:absolute;right:-2px;top:-5px;border-left:8px solid var(--quiet);border-top:6px solid transparent;border-bottom:6px solid transparent}
+.rt-back{position:relative;height:30px;margin:0 16.5% 0;max-width:948px}
+.rt-back::before{content:"";position:absolute;inset:0 0 12px;border:2px solid var(--quiet);border-top:0;border-radius:0 0 16px 16px}
+.rt-back::after{content:"";position:absolute;left:-6px;top:-2px;border-bottom:9px solid var(--quiet);border-left:7px solid transparent;border-right:7px solid transparent}
+.rt-back span{position:absolute;left:50%;bottom:0;transform:translateX(-50%);background:var(--paper);padding:0 10px;font-size:13px;font-weight:600;color:var(--quiet);white-space:nowrap}
+.rt-loopwrap{max-width:948px;margin:0 0 8px}
+
+/* product: home + gardens */
+.rt-home{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:28px;align-items:center;max-width:948px;margin:22px 0 8px}
+.rt-tagline{font-family:var(--head);font-stretch:112%;font-weight:700;font-size:clamp(22px,2.4vw,28px);line-height:1.2;margin:0 0 16px}
+.rt-gardens{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.rt-g{display:grid;grid-template-columns:40px minmax(0,1fr);gap:4px 12px;align-items:center;background:var(--lilac);border-radius:14px;padding:14px 16px}
+.rt-g .ico{grid-row:span 2;width:40px;height:40px;border-radius:50%;padding:9px;box-sizing:border-box;color:#2A1838}
+.rt-g b{font-family:var(--head);font-stretch:112%;font-size:17px;line-height:1.2}
+.rt-g span:last-child{font-size:13.5px;line-height:1.4;color:var(--quiet)}
+.rt-g.music .ico{background:#C5B3FF}
+.rt-g.body .ico{background:#8ED2C2}
+.rt-g.mind .ico{background:#FFB083}
+.rt-g.social .ico{background:#FCDFA6}
+
+/* product: feature rows */
+.rt-feat{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr);gap:28px;max-width:948px;padding:28px 0 6px;border-top:1px solid var(--line);margin-top:22px}
+.rt-feat .n{font-family:var(--head);font-weight:800;font-size:13px;letter-spacing:.06em;color:var(--pen);text-transform:uppercase;display:block;margin-bottom:8px}
+.rt-feat h3{font-size:22px;margin:0 0 10px;line-height:1.15}
+.rt-feat p{font-size:15.5px;line-height:1.5;color:var(--quiet);margin:0 0 12px}
+.rt-feat .skill-chips li{font-size:13px;padding:5px 11px}
+.rt-guard-line{display:flex;gap:10px;align-items:flex-start;background:var(--paper);box-shadow:inset 0 0 0 1.5px var(--lavender);border-radius:12px;padding:12px 14px;margin-top:6px}
+.rt-guard-line .ico{width:20px;height:20px;color:var(--pen);margin-top:2px}
+.rt-guard-line p{font-size:13.5px;line-height:1.45;margin:0;color:var(--ink)}
+.rt-screens{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:560px;align-items:start}
+.rt-screens.flow{grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr) 24px minmax(0,1fr);gap:6px;max-width:600px}
+.rt-screens.flow .rt-arrow{margin:0 2px;align-self:center}
+.rt-shot{margin:0}
+.rt-shot figcaption{font-size:13px;font-weight:600;text-align:center;margin-top:8px}
+
+/* decision */
+.rt-h3{display:flex;align-items:baseline;gap:10px}
+.rt-h3 .rt-n{flex:none;font-family:var(--head);font-weight:800;font-size:13px;letter-spacing:.06em;color:var(--pen);background:var(--lilac);border-radius:999px;padding:3px 10px;transform:translateY(-3px)}
+.rt-label{font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--quiet);margin:20px 0 10px}
+.rt-ideas6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:948px;margin:16px 0 18px}
+.rt-idea{display:grid;grid-template-columns:40px minmax(0,1fr);gap:0 12px;align-items:center;border:1.5px dashed var(--o-strong);border-radius:14px;padding:14px 16px;background:var(--paper)}
+.rt-idea:nth-child(1){transform:rotate(-1.2deg)}
+.rt-idea:nth-child(2){transform:rotate(.8deg)}
+.rt-idea:nth-child(3){transform:rotate(-.5deg)}
+.rt-idea:nth-child(4){transform:rotate(.9deg)}
+.rt-idea:nth-child(5){transform:rotate(-.8deg)}
+.rt-idea:nth-child(6){transform:rotate(1.1deg)}
+.rt-idea .ico{grid-row:span 2;width:40px;height:40px;padding:9px;box-sizing:border-box;border-radius:50%;background:var(--lilac);color:var(--ink)}
+.rt-idea b{font-family:var(--head);font-stretch:112%;font-size:16px;line-height:1.2}
+.rt-idea span:last-child{font-size:13.5px;line-height:1.35;color:var(--quiet)}
+.rt-converge{display:grid;grid-template-columns:minmax(0,.75fr) 44px minmax(0,1.5fr);align-items:center;gap:6px;max-width:948px;margin:16px 0 14px}
+.rt-vision{background:var(--hl);border-radius:16px;padding:18px 20px}
+.rt-vision small{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.rt-vision p{font-family:var(--head);font-stretch:112%;font-weight:700;font-size:20px;line-height:1.3;margin:0}
+.rt-map3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:948px;margin:18px 0 16px}
+.rt-map3 > div{display:flex;flex-direction:column}
+.rt-need{display:flex;align-items:center;justify-content:center;min-height:52px;font-size:14px;font-weight:600;line-height:1.35;color:var(--quiet);text-align:center;padding:8px 12px;border-radius:12px;box-shadow:inset 0 0 0 1.5px var(--lavender)}
+.rt-down{align-self:center;width:2px;height:22px;background:var(--quiet);position:relative;margin:4px 0 10px}
+.rt-down::after{content:"";position:absolute;left:-5px;bottom:-2px;border-left:6px solid transparent;border-right:6px solid transparent;border-top:8px solid var(--quiet)}
+.rt-sol{flex:1;background:var(--lilac);border-radius:14px;padding:18px 16px;text-align:center;display:grid;justify-items:center;align-content:start;gap:4px}
+.rt-sol .ico{width:28px;height:28px;color:var(--pen);margin-bottom:4px}
+.rt-sol b{font-family:var(--head);font-stretch:112%;font-size:17px;line-height:1.2}
+.rt-sol span:last-child{font-size:13.5px;line-height:1.4;color:var(--quiet)}
+.rt-rootcard{max-width:948px;background:var(--hl);border-radius:18px;padding:22px 24px;margin:16px 0 16px}
+.rt-rc-top{display:flex;gap:14px;align-items:center}
+.rt-rc-top .ico{width:46px;height:46px;padding:10px;box-sizing:border-box;border-radius:50%;background:var(--paper);color:var(--ink);flex:none}
+.rt-rc-top b{font-family:var(--head);font-stretch:112%;font-size:28px;line-height:1.1;display:block}
+.rt-rc-top span{font-size:15.5px}
+.rt-rc-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px;padding-top:16px;border-top:1.5px solid rgba(42,24,56,.15)}
+.rt-rc-cols b{font-family:var(--head);font-stretch:112%;font-size:17px;line-height:1.2;display:block;margin-bottom:2px}
+.rt-rc-cols span{font-size:14px;line-height:1.4}
+
+/* outcome: buyer vs user */
+.rt-buy{display:grid;grid-template-columns:minmax(0,1fr) 34px minmax(0,1.25fr);align-items:stretch;max-width:948px;margin:16px 0 8px}
+.rt-actor{border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.rt-actor.user{background:var(--lilac)}
+.rt-actor.buyer{background:var(--hl)}
+.rt-actor small{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--pen)}
+.rt-actor.buyer small{color:var(--ink)}
+.rt-actor > b{font-family:var(--head);font-stretch:112%;font-size:19px;line-height:1.2}
+.rt-actor ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.rt-actor li{display:flex;gap:8px;font-size:14.5px;line-height:1.4}
+.rt-actor li::before{content:"";flex:none;width:16px;height:16px;margin-top:2px;border-radius:50%;background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.2 2.2 4.8-4.8' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.rt-actor .via{font-size:13.5px;line-height:1.45;color:var(--quiet);margin-top:auto;padding-top:4px}
+.rt-actor.buyer .via{color:var(--ink)}
+
+/* metrics tree */
+.rt-mtree{max-width:948px;margin:22px 0 8px}
+.rt-ns{max-width:520px;margin:0 auto;background:var(--hl);border-radius:16px;padding:18px 22px;text-align:center;display:grid;justify-items:center;gap:4px}
+.rt-ns small,.rt-sup small,.rt-guard small{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.rt-ns small{color:var(--ink);display:inline-flex;gap:6px;align-items:center}
+.rt-ns small .ico{width:16px;height:16px}
+.rt-ns b{font-family:var(--head);font-stretch:112%;font-size:24px;line-height:1.15}
+.rt-ns span{font-size:14px;line-height:1.45;max-width:440px}
+.rt-ns em{font-style:normal;font-family:var(--head);font-stretch:125%;font-weight:800;font-size:30px;line-height:1.1;margin-top:4px}
+.rt-branches{position:relative;height:32px;margin:0 16.66%}
+.rt-branches::before{content:"";position:absolute;left:0;right:0;top:15px;bottom:0;border:2px solid var(--o-strong);border-bottom:0;border-radius:12px 12px 0 0}
+.rt-branches::after{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:2px solid var(--o-strong);margin-left:-1px}
+.rt-sup{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.rt-sup div{background:var(--lilac);border-radius:14px;padding:16px 18px;text-align:center;display:grid;gap:2px;justify-items:center}
+.rt-sup small{color:var(--pen)}
+.rt-sup b{font-family:var(--head);font-stretch:125%;font-weight:800;font-size:30px;line-height:1.1;letter-spacing:-0.02em}
+.rt-sup span{font-size:13.5px;line-height:1.4;color:var(--quiet)}
+.rt-guard{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:12px;align-items:center;margin-top:12px;border:1.5px dashed var(--quiet);border-radius:14px;padding:14px 18px}
+.rt-guard .ico{width:24px;height:24px;color:var(--ink)}
+.rt-guard small{color:var(--quiet);display:block}
+.rt-guard b{font-family:var(--head);font-stretch:125%;font-weight:800;font-size:22px;line-height:1.1;white-space:nowrap}
+.rt-guard span{font-size:14px;line-height:1.45}
+.rt .road{margin-top:18px}
+.rt-close{font-family:var(--head);font-stretch:112%;font-weight:700;font-size:clamp(22px,2.4vw,28px);line-height:1.2;max-width:680px;margin:40px 0 0}
+
+@media (max-width:900px){
+  .rt-stats,.rt-sup{grid-template-columns:minmax(0,1fr)}
+  .rt-cycle{grid-template-columns:minmax(0,1fr);gap:0}
+  .rt-cycle .rt-arrow{width:2px;height:22px;margin:4px auto}
+  .rt-cycle .rt-arrow::after{right:auto;left:-5px;top:auto;bottom:-2px;border-left:6px solid transparent;border-right:6px solid transparent;border-top:8px solid var(--quiet);border-bottom:0}
+  .rt-back{display:none}
+  .rt-home,.rt-feat{grid-template-columns:minmax(0,1fr)}
+  .rt-home .rt-phone{max-width:220px}
+  .rt-buy{grid-template-columns:minmax(0,1fr)}
+  .rt-buy .rt-arrow{width:2px;height:22px;margin:4px auto}
+  .rt-buy .rt-arrow::after{right:auto;left:-5px;top:auto;bottom:-2px;border-left:6px solid transparent;border-right:6px solid transparent;border-top:8px solid var(--quiet);border-bottom:0}
+  .rt-branches{display:none}
+  .rt-sup{margin-top:12px}
+  .rt-ideas6{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rt-converge,.rt-map3,.rt-rc-cols{grid-template-columns:minmax(0,1fr)}
+  .rt-converge .flowarrow{margin:4px auto}
+  .rt-converge .srcs .chip2{margin:0}
+  .rt-wide{aspect-ratio:4/3}
+}
+@media (max-width:700px){
+  .rt-nest{grid-template-columns:minmax(0,1fr);padding:18px;gap:14px}
+}
+@media (max-width:560px){
+  .rt-ideas6{grid-template-columns:minmax(0,1fr)}
+  .rt-gardens{grid-template-columns:minmax(0,1fr)}
+  .rt-screens.flow{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+  .rt-screens.flow .rt-arrow{display:none}
+  .rt-guard{grid-template-columns:auto minmax(0,1fr)}
+  .rt-guard span{grid-column:1/-1}
+  .rt-phone .rt-ph-in span{display:none}
+}
 </style>
 <script>
   window.va = window.va || function () {
@@ -880,18 +1094,17 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
           <ul class="showcase-skills"><li>Impact Evaluation</li><li>SQL &amp; R</li><li>Data Visualization</li><li>Business Intelligence</li></ul>
         </div>
       </a>
-      <article class="showcase-card is-placeholder">
+      <a class="showcase-card" href="#/work/root">
         <div class="showcase-visual visual-music">
-          <span class="showcase-logo"><span class="showcase-logo-mark">M</span>Music Sprout</span>
+          <span class="showcase-logo"><span class="showcase-logo-mark">R</span>Root</span>
           <span class="showcase-sr">Abstract music practice and well-being visual</span>
         </div>
         <div class="showcase-content">
-          <h2 class="showcase-title">Personalized well-being for music students</h2>
-          <p class="showcase-role">Product Manager · Team Lead</p>
-          <ul class="showcase-skills"><li>0-to-1 Product Development</li><li>UX Research</li><li>Solution Validation</li><li>Product Leadership</li></ul>
-          <span class="showcase-status">Case study coming soon</span>
+          <h2 class="showcase-title">Well-being health tech for music students</h2>
+          <p class="showcase-role">Product Lead · Team of 5</p>
+          <ul class="showcase-skills"><li>0-to-1 Product Strategy</li><li>UX Research</li><li>Prioritization</li><li>Team Leadership</li></ul>
         </div>
-      </article>
+      </a>
       <article class="showcase-card is-placeholder">
         <div class="showcase-visual visual-workspace">
           <span class="showcase-logo"><span class="showcase-logo-mark">W</span>Workspace Optimizer</span>
@@ -1012,7 +1225,7 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
 </a>
 
 
-<a href="#/work" class="o-sat o-sat-own o-float-4" aria-label="Open case study. Product thinking: Emotion canvas app, my own product built with a team of five" data-orbit="own" style="">
+<a href="#/work/root" class="o-sat o-sat-own o-float-4" aria-label="Open case study. Product thinking: Root, a well-being app for music students, built with a team of five" data-orbit="own" style="">
 <div class="o-hole" style="width:12.0588cqw;height:12.0588cqw">
 <div class="o-port" style="background:#FFE6D8">
 <div class="o-ill" aria-hidden="true" style="transform:scale(0.884)">
@@ -1031,7 +1244,7 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
 </div>
 <div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:0.2206cqw;margin-top:4.5588cqw">
 <span style="font-size:2.0588cqw;line-height:2.3529cqw;font-weight:780;font-stretch:115%;letter-spacing:-0.0221cqw;color:var(--ink)">Product thinking</span>
-<span style="font-size:1.3235cqw;font-weight:680;line-height:1.25;color:var(--ink)">Emotion canvas app</span>
+<span style="font-size:1.3235cqw;font-weight:680;line-height:1.25;color:var(--ink)">Root well-being app</span>
 <span style="font-size:max(1.0294cqw, 12px);color:var(--quiet)">Built with a team of five</span>
 </div>
 </a>
@@ -1138,7 +1351,7 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
 <span class="o-f-line" style="border-left:3px dotted var(--o-strong);height:52px;margin-top:8px"></span>
 <p class="o-f-label">My own product</p>
 
-<a href="#/work" class="o-f-item" aria-label="Open case study. Product thinking: Emotion canvas app, my own product built with a team of five">
+<a href="#/work/root" class="o-f-item" aria-label="Open case study. Product thinking: Root, a well-being app for music students, built with a team of five">
 <div class="o-f-port o-bob" style="width:124px;height:124px;margin-top:14px;border-radius:50%;outline:1.8px dashed var(--o-strong);outline-offset:14px;animation-delay:-6s">
 <div class="o-port" style="background:#FFE6D8;border-width:5px;box-shadow:0 0 0 1.5px var(--lavender), 0 6px 16px rgba(48,22,120,0.08)">
 <div class="o-ill" aria-hidden="true" style="width:172px;height:172px;transform:scale(0.663)">
@@ -1155,7 +1368,7 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
 <span class="o-f-open" aria-hidden="true" style="left:92px;top:4px;width:30px;height:30px;background:var(--pen)"><svg viewBox="0 0 24 24" style="width:13px;height:13px"><path d="M7 17 L17 7 M9 7 H17 V15" style="fill:none;stroke:#FFFFFF;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round"></path></svg></span>
 </div>
 <span style="margin-top:26px;font-size:28px;line-height:32px;font-weight:780;font-stretch:115%;letter-spacing:-0.3px;color:var(--ink)">Product thinking</span>
-<span style="font-size:18px;font-weight:680;line-height:1.3;color:var(--ink)">Emotion canvas app</span>
+<span style="font-size:18px;font-weight:680;line-height:1.3;color:var(--ink)">Root well-being app</span>
 <span style="font-size:14px;color:var(--quiet)">Built with a team of five</span>
 <span class="o-facts">
 <span class="o-facts-row" style="gap:6px 12px"><b class="o-hl o-f-skill">Product</b><b class="o-hl o-f-skill">Development</b><b class="o-hl o-f-skill">UX</b><b class="o-hl o-f-skill">Business</b></span>
@@ -1283,6 +1496,19 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
         <div class="stats">
           <div><div class="stat-num">10 yrs</div><div class="stat-label">of multi-state Medicaid claims, cleaned and analyzed in R</div></div>
           <div><div class="stat-num">3</div><div class="stat-label">success metrics: impact, timing, equity</div></div>
+        </div>
+      </article>
+      <article class="feature">
+        <div>
+          <p class="meta">Product Lead, team of 5 · Tech+Innovation Business Competition</p>
+          <h3>Personal Growth &amp; Well-Being Companion for Music Students</h3>
+          <p class="desc">Narrowed the audience to music students, turned scattered feature ideas into one product strategy, and defined how a pilot would prove its value.</p>
+          <div class="tags"><span class="tag">0→1 product</span><span class="tag">Health tech</span><span class="tag">Team alignment</span></div>
+          <a class="btn" href="#/work/root">Read the case study</a>
+        </div>
+        <div class="stats">
+          <div><div class="stat-num">Finalist</div><div class="stat-label">among ~80 competition teams</div></div>
+          <div><div class="stat-num">69</div><div class="stat-label">music students surveyed</div></div>
         </div>
       </article>
       <div class="placeholder" style="margin-top:0"><div><h3>More case studies</h3><p>In progress.</p></div></div>
@@ -2271,6 +2497,382 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
   </div>
 </div>
 
+<!-- ROOT CASE STUDY -->
+<!--
+  Media placeholders: every dashed box (class="rt-ph") is a slot from the Root media checklist.
+  To swap in the real asset, replace the <div class="rt-ph-in">...</div> inside it with
+  <img src="assets/root/your-file.png" alt="..."> (or a <video> / <iframe>).
+  The dashed border disappears automatically once an image, video or iframe is inside.
+-->
+<div class="page" data-page="root" hidden>
+  <div class="cs rt">
+    <aside class="rail" aria-label="Case study sections">
+      <a class="back" href="#/work">Back to work</a>
+      <a href="#" data-sec="r-overview">Overview</a>
+      <a href="#" data-sec="r-problem">Problem</a>
+      <a href="#" data-sec="r-audience">Audience focus</a>
+      <a href="#" data-sec="r-synthesis">Synthesis</a>
+      <a href="#" data-sec="r-product">Product</a>
+      <a href="#" data-sec="r-decision">Product decision</a>
+      <a href="#" data-sec="r-outcome">Outcome</a>
+      <a href="#" data-sec="r-metrics">Success metrics</a>
+    </aside>
+
+    <div class="cs-main">
+      <a class="cs-return" href="#/" aria-label="Return to home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 18 5 12l6-6"></path></svg><span>Return home</span></a>
+      <details class="sections-mobile">
+        <summary>Sections</summary>
+        <nav aria-label="Case study sections">
+          <a href="#" data-sec="r-overview">Overview</a>
+          <a href="#" data-sec="r-problem">Problem</a>
+          <a href="#" data-sec="r-audience">Audience focus</a>
+          <a href="#" data-sec="r-synthesis">Synthesis</a>
+          <a href="#" data-sec="r-product">Product</a>
+          <a href="#" data-sec="r-decision">Product decision</a>
+          <a href="#" data-sec="r-outcome">Outcome</a>
+          <a href="#" data-sec="r-metrics">Success metrics</a>
+        </nav>
+      </details>
+
+      <!-- OVERVIEW -->
+      <section id="r-overview" class="cs-hero">
+        <p class="kicker">0→1 product strategy · Health tech</p>
+        <h1>Personal Growth &amp; Well-Being Companion for Music Students</h1>
+        <p class="rt-badge"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M9 20h6"/></svg></span>Finalist among ~80 teams</p>
+        <p class="cs-meta">Product Lead, team of 5 · Tech+Innovation Business Competition · <span style="white-space:nowrap">Sep 2026–Nov 2026</span></p>
+        <!-- MEDIA: Product demo video. Swap in a <video> or YouTube/Vimeo <iframe>. -->
+        <figure class="rt-ph rt-video">
+          <div class="rt-ph-in">
+            <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg></span>
+            <small>Placeholder · Product demo video</small>
+            <b>Narrated product walkthrough</b>
+            <span>Cover frame: the four-garden home screen</span>
+          </div>
+        </figure>
+        <dl class="brief">
+          <div><dt>Background &amp; problem</dt><dd>For music students, practice is tied to identity. A bad session can turn into <span class="hl">self-doubt and avoidance</span>.</dd></div>
+          <div><dt>What I did</dt><dd>Narrowed the audience to music students, then turned scattered feature ideas into one product strategy: a holistic well-being companion grounded in practical emotional support.</dd></div>
+          <div class="res"><dt>Result</dt><dd><strong>Finalist among ~80 teams in the Tech+Innovation Business Competition.</strong> University decision-makers would consider a pilot if Root shows real benefit for students.</dd></div>
+        </dl>
+      </section>
+
+      <!-- 01 PROBLEM -->
+      <section id="r-problem">
+<div class="noted shead"><div><p class="kicker">01 · Problem</p><h2>For music students, the pressure to perform can overshadow the joy of playing</h2></div><div class="sk"><p>Skills shown</p><ul class="skill-chips"><li>User interviews</li><li>Survey research</li></ul></div></div>
+        <figure class="rt-quote">
+          <blockquote><p>I'd get into the room and think, ‘I can't do it,’ and walk out without touching the piano.</p></blockquote>
+          <figcaption>Music student, interview participant P3</figcaption>
+        </figure>
+        <p class="row" style="margin-top:18px">For some students, practice becomes an emotional struggle before they play a note.</p>
+        <div class="rt-stats" aria-label="Survey results">
+          <div class="rt-stat hot">
+            <div class="rt-ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="trk" cx="60" cy="60" r="50"/><circle class="val" cx="60" cy="60" r="50" pathLength="100" stroke-dasharray="46 100"/></svg><b>46%</b></div>
+            <span>worried about guilt and stress from falling behind</span>
+          </div>
+          <div class="rt-stat">
+            <div class="rt-ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="trk" cx="60" cy="60" r="50"/><circle class="val" cx="60" cy="60" r="50" pathLength="100" stroke-dasharray="36 100"/></svg><b>36%</b></div>
+            <span>felt high pressure from expectations</span>
+          </div>
+          <div class="rt-stat">
+            <div class="rt-ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="trk" cx="60" cy="60" r="50"/><circle class="val" cx="60" cy="60" r="50" pathLength="100" stroke-dasharray="31 100"/></svg><b>31%</b></div>
+            <span>couldn't name a clear coping strategy</span>
+          </div>
+        </div>
+        <p class="fine">Survey of <span class="rt-num">69</span> music students. Each figure comes from a different question.</p>
+      </section>
+
+      <!-- 02 AUDIENCE -->
+      <section id="r-audience">
+<div class="noted shead"><div><p class="kicker">02 · Audience focus</p><h2>Daily practice made music students a meaningful starting point</h2></div><div class="sk"><p>Skills shown</p><ul class="skill-chips"><li>User segmentation</li><li>Opportunity identification</li></ul></div></div>
+        <div class="rt-nest" aria-label="Music students are a focused audience inside the broad audience of university students">
+          <div class="rt-nest-head">
+            <small>Broad audience</small>
+            <b>University students</b>
+            <span>Our first framing: procrastination and emotional well-being</span>
+          </div>
+          <div class="rt-nest-inner">
+            <small>Focused audience</small>
+            <b>Music students</b>
+            <span>What makes them different</span>
+            <ul class="rt-pills"><li>Daily practice</li><li>High personal stakes</li><li>Recurring need</li></ul>
+          </div>
+        </div>
+        <div class="noted">
+          <div><p>After comparing possible audiences, I led our decision to focus on music students.</p></div>
+          <div class="note">
+            <svg class="arr" viewBox="0 0 80 40" style="transform:rotate(-2deg)" aria-hidden="true"><path d="M76 22 C 70 14, 64 30, 57 21 C 51 13, 45 29, 38 20 C 32 13, 26 25, 18 21 L 7 19" stroke-width="2.5"/><path d="M7 19 L 15 12 M7 19 C 10 22, 13 25, 16 28" stroke-width="2.5"/></svg>
+            <span class="hand">daily practice = daily chances to help</span>
+          </div>
+        </div>
+
+        <h3>When practice becomes a test of self-worth</h3>
+        <p class="row">Music students face high self-expectations, peer comparison, and the possibility of being judged in performances. When practice goes poorly, disappointment feels personal, making it harder to return.</p>
+        <div class="rt-loopwrap" aria-label="Emotional struggle: pressure leads to self-doubt, which leads to avoidance, which makes the next session harder">
+          <div class="rt-cycle">
+            <div class="rt-step"><small>Before</small><b>Pressure</b><q>“I need to be better.”</q><span>High expectations, peer comparison, performance evaluation</span></div>
+            <span class="rt-arrow" aria-hidden="true"></span>
+            <div class="rt-step"><small>When things go wrong</small><b>Self-doubt</b><q>“What if I'm not good enough?”</q><span>Mistakes turn into harsh self-judgment and fear of others' judgment</span></div>
+            <span class="rt-arrow" aria-hidden="true"></span>
+            <div class="rt-step hot"><small>After</small><b>Avoidance</b><q>“What if it happens again?”</q><span>Guilt and lingering disappointment carry into the next session</span></div>
+          </div>
+          <div class="rt-back" aria-hidden="true"><span>and the next session starts harder</span></div>
+        </div>
+        <p class="fine">Illustrative thoughts based on recurring themes in student interviews.</p>
+
+      </section>
+
+      <!-- 03 SYNTHESIS -->
+      <section id="r-synthesis">
+<div class="noted shead"><div><p class="kicker">03 · Synthesis</p><h2>Practice setbacks triggered self-doubt, emotional distress, and avoidance</h2></div><div class="sk"><p>Skills shown</p><ul class="skill-chips"><li>Insight synthesis</li><li>UX research</li></ul></div></div>
+        <!-- MEDIA: FigJam research synthesis, Section 35. -->
+        <figure class="rt-ph rt-wide">
+          <div class="rt-ph-in">
+            <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span>
+            <small>Placeholder · FigJam research synthesis</small>
+            <b>Section 35 of the research board</b>
+            <span>Clusters on self-judgment, avoidance, and lingering low mood</span>
+          </div>
+        </figure>
+
+        <p class="row" style="margin-top:18px">Some students struggled to move past self-criticism. Others couldn't see their own improvement or didn't know what might help them feel better.</p>
+        <div class="rt-opp">
+          <small>The opportunity</small>
+          <p class="rt-opp-q">What if getting better at music didn't have to mean being harder on yourself?</p>
+          <div class="flowv" aria-label="Four pain points lead to two connected needs">
+            <div class="srcs">
+              <span class="chip2 t1">Pressure</span>
+              <span class="chip2 t2">Self-doubt</span>
+              <span class="chip2 t3">Avoidance</span>
+              <span class="chip2">Lingering feelings</span>
+            </div>
+            <span class="flowarrow" aria-hidden="true"></span>
+            <div class="agent"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9M12 12C12 8 9 6 5 6c0 4 3 6 7 6zM12 10c0-3 2-5 6-5 0 3-2 5-6 5z"/></svg></span><b>Two connected needs</b><span>what students were missing</span></div>
+            <span class="flowarrow" aria-hidden="true"></span>
+            <div class="outs">
+              <span class="chip2 out"><span class="num">1</span>Support for setbacks</span>
+              <span class="chip2 out"><span class="num">2</span>A way to see growth beyond performance</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 PRODUCT -->
+      <section id="r-product">
+<div class="noted shead"><div><p class="kicker">04 · The product</p><h2>Root connects emotional support with everyday personal growth</h2></div><div class="sk"><p>Skills shown</p><ul class="skill-chips"><li>Product definition</li><li>Product design</li></ul></div></div>
+        <div class="rt-home">
+          <!-- MEDIA: Four-garden home screen. -->
+          <figure class="rt-ph rt-phone">
+            <div class="rt-ph-in">
+              <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span>
+              <small>Placeholder</small>
+              <b>Four-garden home screen</b>
+              <span>Music, Body, Mind, Social</span>
+            </div>
+          </figure>
+          <div>
+            <p class="rt-tagline">Your music grows. So should the rest of your life.</p>
+            <div class="rt-gardens">
+              <div class="rt-g music"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg></span><b>Music</b><span>Practicing a hard passage</span></div>
+              <div class="rt-g body"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.5" r="2"/><path d="M5 9l7 1.5L19 9M12 10.5v4l-3 6M12 14.5l3 6"/></svg></span><b>Body</b><span>Resting, stretching, moving</span></div>
+              <div class="rt-g mind"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></span><b>Mind</b><span>Caring for how you feel</span></div>
+              <div class="rt-g social"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M3 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5M11 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5"/></svg></span><b>Social</b><span>Time with people you love</span></div>
+            </div>
+          </div>
+        </div>
+        <p class="fine row">Why four gardens: playing-related physical problems are common among music students (<a href="https://www.frontiersin.org/articles/10.3389/fpsyg.2017.00968/full" target="_blank" rel="noopener">Perkins et al., 2017</a>), and support from peers, teachers and family is associated with lower performance anxiety (<a href="https://www.frontiersin.org/articles/10.3389/fpsyg.2024.1389681/full" target="_blank" rel="noopener">Zhang &amp; Jenatabadi, 2024</a>).</p>
+
+        <div class="rt-feat">
+          <div>
+            <span class="n">01 · Support</span>
+            <h3>A hard moment doesn't have to define the rest of your day</h3>
+            <p>When practice feels overwhelming, students check in, talk it out with an AI companion, or try one small step.</p>
+            <div class="rt-guard-line">
+              <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span>
+              <!-- TODO: link "safety design" to the team's safety doc if it can be public. -->
+              <p><b>Built with guardrails.</b> High-risk messages skip the AI and go to reviewed support, and every reply is checked. No therapy or medical advice.</p>
+            </div>
+          </div>
+          <!-- MEDIA: Immediate support screens. -->
+          <div class="rt-screens flow" aria-label="Support flow: not feeling ready, then talk it out, then a coping action">
+            <figure class="rt-shot"><div class="rt-ph rt-phone"><div class="rt-ph-in"><small>Placeholder</small><b>Not feeling ready</b><span>Check-in screen</span></div></div><figcaption>Check in</figcaption></figure>
+            <span class="rt-arrow" aria-hidden="true"></span>
+            <figure class="rt-shot"><div class="rt-ph rt-phone"><div class="rt-ph-in"><small>Placeholder</small><b>Talk it out</b><span>AI conversation</span></div></div><figcaption>Talk it out</figcaption></figure>
+            <span class="rt-arrow" aria-hidden="true"></span>
+            <figure class="rt-shot"><div class="rt-ph rt-phone"><div class="rt-ph-in"><small>Placeholder</small><b>Coping action</b><span>One small next step</span></div></div><figcaption>Try one step</figcaption></figure>
+          </div>
+        </div>
+
+        <div class="rt-feat">
+          <div>
+            <span class="n">02 · Personalization</span>
+            <h3>What helped yesterday can help again tomorrow</h3>
+            <p>Students pick ready-made strategies or plant their own “seeds,” then see what helped before.</p>
+            <ul class="skill-chips"><li>Your seeds</li><li>Your experiences</li></ul>
+          </div>
+          <!-- MEDIA: Personalization screens. -->
+          <div class="rt-screens" aria-label="Personalization screens">
+            <figure class="rt-shot"><div class="rt-ph rt-phone"><div class="rt-ph-in"><small>Placeholder</small><b>Seed library</b><span>Ready-made strategies</span></div></div><figcaption>Seed library</figcaption></figure>
+            <figure class="rt-shot"><div class="rt-ph rt-phone"><div class="rt-ph-in"><small>Placeholder</small><b>Create a seed</b><span>A personal strategy</span></div></div><figcaption>Create a seed</figcaption></figure>
+            <figure class="rt-shot"><div class="rt-ph rt-phone"><div class="rt-ph-in"><small>Placeholder</small><b>Strategy history</b><span>What helped before</span></div></div><figcaption>Saved history</figcaption></figure>
+          </div>
+        </div>
+
+        <div class="rt-feat">
+          <div>
+            <span class="n">03 · Holistic growth</span>
+            <h3>Progress isn't measured only in hours practiced</h3>
+            <p>Practice, rest, movement and time with friends all help a garden grow. Little by little, growth becomes visible.</p>
+          </div>
+          <!-- MEDIA: Garden progression screens. -->
+          <div class="rt-screens" aria-label="Garden progression screens">
+            <figure class="rt-shot"><div class="rt-ph rt-phone"><div class="rt-ph-in"><small>Placeholder</small><b>Flower growth</b><span>A garden after small acts of care</span></div></div><figcaption>Flower growth</figcaption></figure>
+            <figure class="rt-shot"><div class="rt-ph rt-phone"><div class="rt-ph-in"><small>Placeholder</small><b>Four gardens</b><span>Music, Body, Mind, Social</span></div></div><figcaption>Four gardens</figcaption></figure>
+            <figure class="rt-shot"><div class="rt-ph rt-phone"><div class="rt-ph-in"><small>Placeholder</small><b>Weekly progress</b><span>Growth over the week</span></div></div><figcaption>Weekly progress</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05 DECISION -->
+      <section id="r-decision">
+<div class="noted shead"><div><p class="kicker">05 · Product decision</p><h2>From scattered ideas to one product strategy</h2></div><div class="sk"><p>Skills shown</p><ul class="skill-chips"><li>Product strategy</li><li>Prioritization</li><li>Team alignment</li></ul></div></div>
+        <p class="row" style="margin-top:18px">Our team explored many ways to support music students, but developing separate solutions for each pain point made it difficult to define what our product should actually be.</p>
+
+        <h3 class="rt-h3"><span class="rt-n">01</span>A solution for every pain point wasn't adding up to a product</h3>
+        <div class="rt-ideas6" aria-label="Six feature ideas, each solving one need">
+          <div class="rt-idea"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M3 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5M11 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5"/></svg></span><b>Practice buddies</b><span>Accountability</span></div>
+          <div class="rt-idea"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5.5" r="2.5"/><circle cx="8.5" cy="9" r="2.5"/><circle cx="15.5" cy="9" r="2.5"/><path d="M12 11.5V21M12 17c-1.6-1.8-3.6-2.2-5-1.5M12 18c1.6-1.8 3.6-2.2 5-1.5"/></svg></span><b>Music garden</b><span>Visible progress</span></div>
+          <div class="rt-idea"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.2A8 8 0 1 1 20 12z"/></svg></span><b>Post-practice reflection</b><span>Emotional support</span></div>
+          <div class="rt-idea"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg></span><b>Proud recordings</b><span>Confidence</span></div>
+          <div class="rt-idea"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5a3 3 0 0 0-5.5-1.6A3 3 0 0 0 4 8a3 3 0 0 0 0 5 3 3 0 0 0 2.5 4.6A3 3 0 0 0 12 19zM12 5a3 3 0 0 1 5.5-1.6A3 3 0 0 1 20 8a3 3 0 0 1 0 5 3 3 0 0 1-2.5 4.6A3 3 0 0 1 12 19z"/></svg></span><b>Thought reframing</b><span>Self-compassion</span></div>
+          <div class="rt-idea"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></span><b>Lifestyle balance</b><span>Holistic well-being</span></div>
+        </div>
+        <div class="noted">
+          <div><p>Each idea addressed a real need, but together they were becoming a collection of disconnected features. I realized we needed to stop solving pain points individually and identify a shared purpose.</p></div>
+          <div class="note">
+            <svg class="arr" viewBox="0 0 80 40" style="transform:rotate(-2deg)" aria-hidden="true"><path d="M76 22 C 70 14, 64 30, 57 21 C 51 13, 45 29, 38 20 C 32 13, 26 25, 18 21 L 7 19" stroke-width="2.5"/><path d="M7 19 L 15 12 M7 19 C 10 22, 13 25, 16 28" stroke-width="2.5"/></svg>
+            <span class="hand">6 good ideas ≠ 1 product</span>
+          </div>
+        </div>
+
+        <h3 class="rt-h3"><span class="rt-n">02</span>I found a common thread behind the struggles</h3>
+        <div class="rt-converge" aria-label="Self-doubt, avoidance and performance pressure point to one common goal">
+          <div class="srcs">
+            <span class="chip2 t1">Self-doubt</span>
+            <span class="chip2 t2">Avoidance</span>
+            <span class="chip2 t3">Performance pressure</span>
+          </div>
+          <span class="flowarrow" aria-hidden="true"></span>
+          <div class="rt-vision">
+            <p>Help music students build a healthier relationship with music while maintaining balance in their lives</p>
+          </div>
+        </div>
+        <p class="row">Instead of treating self-doubt, avoidance, and performance pressure as isolated problems, this broader vision gave us a common goal.</p>
+        <p class="rt-label">How I evaluated the direction</p>
+        <div class="shows2">
+          <div><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span><b>User needs</b><span>Does it address the emotional struggles we uncovered?</span></div>
+          <div><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 13.7-5.7L20 8.5M20 4v4.5h-4.5M20 12a8 8 0 0 1-13.7 5.7L4 15.5M4 20v-4.5h4.5"/></svg></span><b>Repeat value</b><span>Why would students return beyond difficult days?</span></div>
+          <div><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4a5 5 0 0 0-4.6 6.9L4 17.3V20h2.7l6.4-6.4A5 5 0 0 0 20 9l-3 1-2-2 1-3z"/></svg></span><b>Feasibility</b><span>Can we build a focused, useful experience?</span></div>
+        </div>
+        <p class="row" style="margin-top:18px">I proposed adopting this holistic vision as our product direction. It connected the team's ideas around a meaningful long-term goal, rather than another isolated intervention.</p>
+
+        <h3 class="rt-h3"><span class="rt-n">03</span>I turned the broader vision into practical support</h3>
+        <p class="row">A healthier relationship with music was the destination, but <strong>what could actually help students get there?</strong> I revisited the more specific emotional needs from our research and identified solutions that could make the broader vision actionable.</p>
+        <div class="rt-map3" aria-label="Each research need maps to one part of the product">
+          <div><span class="rt-need">Self-judgment and distress</span><span class="rt-down" aria-hidden="true"></span><div class="rt-sol"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span><b>Navigate setbacks</b><span>Emotional check-ins and supportive coping exercises</span></div></div>
+          <div><span class="rt-need">Uncertainty about coping</span><span class="rt-down" aria-hidden="true"></span><div class="rt-sol"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span><b>Discover what helps</b><span>Personal strategies and reflection</span></div></div>
+          <div><span class="rt-need">Progress defined by performance</span><span class="rt-down" aria-hidden="true"></span><div class="rt-sol"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5.5" r="2.5"/><circle cx="8.5" cy="9" r="2.5"/><circle cx="15.5" cy="9" r="2.5"/><path d="M12 11.5V21M12 17c-1.6-1.8-3.6-2.2-5-1.5M12 18c1.6-1.8 3.6-2.2 5-1.5"/></svg></span><b>Recognize growth</b><span>A garden reflecting progress across music and life</span></div></div>
+        </div>
+        <p class="row">Rather than including every proposed feature, I used these underlying needs to shape a connected experience that could support students in difficult moments and help them recognize growth over time.</p>
+
+        <h3 class="rt-h3"><span class="rt-n">04</span>I aligned the team and shaped the strategy into Root</h3>
+        <p class="row">Before our meeting ended, I proposed this direction: <strong>a holistic well-being companion grounded in practical emotional support.</strong> I brought the team's perspectives together around that shared goal and used their complementary ideas to shape the product.</p>
+        <div class="rt-rootcard">
+          <div class="rt-rc-top"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9M12 12C12 8 9 6 5 6c0 4 3 6 7 6zM12 10c0-3 2-5 6-5 0 3-2 5-6 5z"/></svg></span><div><b>Root</b><span>A daily well-being companion for music students</span></div></div>
+          <div class="rt-rc-cols">
+            <div><b>Navigate</b><span>Feel supported through setbacks</span></div>
+            <div><b>Discover</b><span>Learn what works personally</span></div>
+            <div><b>Grow</b><span>Build a balanced life with music</span></div>
+          </div>
+        </div>
+        <p class="row">The result was one coherent product concept: a broader vision of well-being made actionable through targeted support, personalized reflection, and visible growth.</p>
+      </section>
+
+      <!-- 06 OUTCOME -->
+      <section id="r-outcome">
+<div class="noted shead"><div><p class="kicker">06 · Outcome</p><h2>A complete product concept earned recognition and pilot interest</h2></div><div class="sk"><p>Skills shown</p><ul class="skill-chips"><li>Product pitch</li><li>Stakeholder alignment</li></ul></div></div>
+        <div class="outcome"><b>Finalist</b><span>Tech+Innovation Business Competition, out of ~80 teams. Product design, pitch and interactive demo delivered in 5–6 weeks.</span></div>
+        <!-- MEDIA: Competition evidence. -->
+        <figure class="rt-ph rt-photo">
+          <div class="rt-ph-in">
+            <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M9 20h6"/></svg></span>
+            <small>Placeholder · Competition evidence</small>
+            <b>Finalist announcement or pitch-day photo</b>
+            <span>Or a screenshot from the presentation</span>
+          </div>
+        </figure>
+        <figure class="rt-quote sm">
+          <blockquote><p>I wish I could have this when I'm learning music.</p></blockquote>
+          <figcaption>Music student, at our demo</figcaption>
+        </figure>
+
+        <h3>Students use Root. The university decides whether to pilot it.</h3>
+        <div class="rt-buy" aria-label="Students use Root; staff recommend it and relay feedback; the university decides on a pilot">
+          <div class="rt-actor user">
+            <small>User</small>
+            <b>Music students</b>
+            <ul><li>Use Root in hard moments and every day</li><li>Report how they feel over time</li></ul>
+            <p class="via">Staff who talk with students regularly recommend Root to them.</p>
+          </div>
+          <span class="rt-arrow" aria-hidden="true"></span>
+          <div class="rt-actor buyer">
+            <small>Buyer</small>
+            <b>University decision-makers</b>
+            <ul><li>Better self-reported well-being among students</li><li>Positive feedback heard by staff</li></ul>
+            <p class="via">Staff are both a channel and a source of evidence.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07 METRICS -->
+      <section id="r-metrics">
+<div class="noted shead"><div><p class="kicker">07 · Success metrics</p><h2>Does Root help students feel and act differently?</h2></div><div class="sk"><p>Skills shown</p><ul class="skill-chips"><li>Success metrics</li><li>Pilot design</li></ul></div></div>
+        <div class="rt-mtree" aria-label="Metrics: one North Star, three supporting metrics and one guardrail">
+          <div class="rt-ns">
+            <small><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.9 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></span>Proposed North Star</small>
+            <b>Helpful action rate</b>
+            <span>Support sessions where a student tries a strategy and says it helped them take a constructive next step</span>
+            <em>≥ 50%</em>
+          </div>
+          <div class="rt-branches" aria-hidden="true"></div>
+          <div class="rt-sup">
+            <div><small>Activation</small><b>70%</b><span>try a first strategy in week 1</span></div>
+            <div><small>Repeat value</small><b>40%</b><span>reuse a saved strategy within 2 weeks</span></div>
+            <div><small>Coping confidence</small><b>↑</b><span>higher at week 2 than at baseline</span></div>
+          </div>
+          <div class="rt-guard">
+            <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span>
+            <div><small>Guardrail</small><b>&lt; 1 in 10</b></div>
+            <span>students report more guilt, stress or pressure from using Root</span>
+          </div>
+        </div>
+        <p class="fine row">Pilot targets, to be recalibrated after usability testing. Measured on sessions with feedback, with a 60% feedback-rate target so results aren't skewed toward the most engaged students.</p>
+
+        <h3>Next: test the experience, then test its value</h3>
+        <div class="road">
+          <div><small>Step 1</small><b>Usability testing</b><span>Watch how music students navigate support, strategies and garden growth.</span></div>
+          <div><small>Step 2</small><b>Two-week pilot</b><span>See whether students find and reuse helpful strategies, with staff recommending Root.</span></div>
+          <div><small>Step 3</small><b>MVP refinement</b><span>Use pilot evidence to decide what to keep, change or cut.</span></div>
+        </div>
+
+        <p class="rt-close">Helping students grow with music while caring for themselves along the way.</p>
+        <div class="row">
+          <p style="margin-top:32px"><a class="btn btn-ghost" href="#/work">Back to work</a></p>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
+
 </main>
 
 <footer>
@@ -2287,7 +2889,7 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
 <script>
 (function(){
   var pages = document.querySelectorAll('.page');
-  var titles = {home:'Xandra Bai, product manager', work:'Work, Xandra Bai', about:'About, Xandra Bai', resume:'Resume, Xandra Bai', novartis:'Novartis case study, Xandra Bai', bridge:'Bridge strategy, Xandra Bai', hepc:'Hep C impact evaluation, Xandra Bai', instructure:'Instructure case study, Xandra Bai'};
+  var titles = {home:'Xandra Bai, product manager', work:'Work, Xandra Bai', about:'About, Xandra Bai', resume:'Resume, Xandra Bai', novartis:'Novartis case study, Xandra Bai', bridge:'Bridge strategy, Xandra Bai', hepc:'Hep C impact evaluation, Xandra Bai', instructure:'Instructure case study, Xandra Bai', root:'Root case study, Xandra Bai'};
   function route(){
     var h = location.hash.replace(/^#\/?/, '');
     var key = 'home';
@@ -2298,9 +2900,10 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
     else if (h === 'work/bridge') key = 'bridge';
     else if (h === 'work/hepc') key = 'hepc';
     else if (h === 'work/instructure') key = 'instructure';
+    else if (h === 'work/root') key = 'root';
     pages.forEach(function(p){ p.hidden = p.getAttribute('data-page') !== key; });
     document.querySelectorAll('[data-nav]').forEach(function(a){
-      var on = a.getAttribute('data-nav') === key || ((key === 'novartis' || key === 'bridge' || key === 'hepc' || key === 'instructure') && a.getAttribute('data-nav') === 'work');
+      var on = a.getAttribute('data-nav') === key || ((key === 'novartis' || key === 'bridge' || key === 'hepc' || key === 'instructure' || key === 'root') && a.getAttribute('data-nav') === 'work');
       if (on) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
     });
     document.title = titles[key];
