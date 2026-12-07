@@ -126,7 +126,7 @@ main{padding-top:calc(var(--bar) + 8px)}
 .showcase-card:focus-visible{outline:3px solid var(--pen);outline-offset:4px}
 .showcase-card.is-placeholder{cursor:default}
 .showcase-card.is-placeholder:hover{transform:none}
-.showcase-visual{height:184px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.showcase-visual{height:220px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
 .showcase-visual:before,.showcase-visual:after{content:"";position:absolute;pointer-events:none}
 .showcase-logo{position:absolute;z-index:2;top:18px;left:18px;display:inline-flex;align-items:center;gap:7px;padding:7px 11px;border-radius:999px;background:rgba(255,255,255,.9);box-shadow:0 3px 10px rgba(42,24,56,.12);font-family:var(--head);font-size:13px;font-weight:700;color:#2A1838}
 .showcase-logo-mark{width:18px;height:18px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:10px;font-weight:800}
@@ -168,7 +168,7 @@ main{padding-top:calc(var(--bar) + 8px)}
   .showcase-heading p{font-size:17px}
   .showcase-controls{align-self:end}
   .showcase-track{grid-auto-columns:88%;gap:16px}
-  .showcase-visual{height:184px}
+  .showcase-visual{height:220px}
 }
 @media (prefers-reduced-motion:reduce){
   .showcase-card,.showcase-arrow{transition:none}
@@ -1398,6 +1398,261 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
 .rt-info:hover .tip,.rt-info:focus-within .tip{opacity:1;visibility:visible;transform:none}
 .rt-intro{position:relative;z-index:6}
 .rt-info .tip{top:auto;bottom:calc(100% + 8px);transform:translateY(4px)}
+
+/* ===== Selected work cards: product mockups + real logos (Dec 2026) ===== */
+.showcase-visual.has-mock:before,.showcase-visual.has-mock:after{content:none}
+.showcase-logo.is-brand{top:14px;left:14px;z-index:3;height:44px;padding:0 14px;gap:0;border-radius:12px;background:#fff;box-shadow:0 3px 10px rgba(42,24,56,.14)}
+.showcase-logo.is-brand.is-tall{padding:0 12px}
+.showcase-logo.is-brand img{display:block;width:auto;max-width:none;height:17px}
+.showcase-logo.is-brand .lg-instructure{height:15px}
+.showcase-logo.is-brand .lg-michigan{height:34px}
+.showcase-logo.is-brand .lg-jam{height:32px}
+.sc-mock{position:absolute;z-index:1;left:52px;top:68px;width:320px;height:190px;padding:12px 14px;border-radius:10px;background:#fff;color:#2A1838;font-family:var(--body);font-size:9.5px;line-height:1.3;text-align:left;box-shadow:0 14px 30px rgba(40,64,120,.18)}
+.sc-mock-in{width:262px}
+.mk-row{display:flex;align-items:center;gap:6px}
+.mk-between{justify-content:space-between;align-items:baseline}
+.mk-title{font-size:10.5px;font-weight:700}
+.mk-grow{flex:1}
+.mk-sub{font-size:7.5px;font-weight:400;color:#6a5f7a}
+.mk-seg{display:flex;border:1px solid #e4daf7;border-radius:6px;font-size:7.5px;font-weight:600;overflow:hidden}
+.mk-seg span{padding:2px 5px;color:#6a5f7a}
+.mk-seg .on{background:#2A1838;color:#fff}
+.mk-themes{list-style:none;margin:9px 0 0;padding:0;display:flex;flex-direction:column;gap:7px}
+.mk-themes li{display:flex;gap:7px;align-items:flex-start}
+.mk-num{flex:none;width:14px;height:14px;border-radius:50%;background:#efe9ff;color:#6b2bff;font-size:8px;font-weight:700;display:grid;place-items:center}
+.mk-t{display:block;font-size:9.5px;font-weight:600}
+.mk-src{display:block;margin-top:2px;font-size:7.5px;font-weight:600;color:#6b2bff}
+.mk-foot{margin-top:9px;padding-top:6px;border-top:1px solid #eee8f7;font-size:7.5px;color:#6a5f7a}
+.sc-mock-ins{box-shadow:0 14px 30px rgba(80,58,140,.16)}
+.mk-cal{margin-top:8px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;font-size:7.5px}
+.mk-cal>div{display:flex;flex-direction:column;gap:4px}
+.mk-day{font-weight:600;color:#6a5f7a}
+.mk-blk{display:block;border-radius:4px;background:#ece8f6}
+.mk-ev{padding:4px;border-radius:4px;background:#6b2bff;color:#fff;font-weight:700;line-height:1.2}
+.mk-ev small{display:block;font-size:7.5px;font-weight:500;opacity:.85}
+.mk-float{position:absolute;z-index:2;left:20px;top:158px;width:150px;padding:8px 10px;border-radius:8px;background:#fff;border:1px solid #e4daf7;box-shadow:0 8px 18px rgba(80,58,140,.18);color:#2A1838;font-family:var(--body);line-height:1.3;text-align:left}
+.mk-float b{display:block;font-size:8.5px}
+.mk-float span{display:block;margin-top:2px;font-size:7.5px;color:#6a5f7a}
+.sc-mock-mm{top:58px;padding-top:10px;color:#12302c;box-shadow:0 14px 30px rgba(15,94,88,.16)}
+.mk-tabs{display:flex;gap:4px;font-size:7.5px;font-weight:600}
+.mk-tabs span{padding:3px 8px;border-radius:999px;background:#e6f3f0;color:#0f5e58}
+.mk-tabs .on{background:#0f766e;color:#fff}
+.mk-tag{font-size:6.5px;font-weight:700;letter-spacing:.06em;color:#8a5a00;background:#fdf0d2;padding:2px 5px;border-radius:3px}
+.mk-mmsub{margin-top:2px;font-size:7.5px;color:#4f6662}
+.mk-chart{display:block;margin-top:6px;width:262px;height:78px;max-width:none}
+.mk-phone{position:absolute;z-index:1;left:44%;top:34px;width:152px;height:300px;padding:16px 10px;border-radius:26px;border:5px solid #2A1838;background:#fffdf9;box-shadow:0 14px 30px rgba(100,56,40,.18);color:#2A1838;font-family:var(--body);line-height:1.3;text-align:left}
+.mk-app{font-size:7.5px;font-weight:800;letter-spacing:.02em;color:#6b2bff}
+.mk-h{margin:1px 0 7px;font-size:11px;font-weight:700}
+.mk-gardens{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.mk-gardens span{height:56px;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:7.5px;font-weight:700}
+.mk-gardens svg{width:18px;height:18px;fill:none;stroke-width:2;stroke-linecap:round}
+
+/* ===== About (Dec 2026) ===== */
+.ab-hero{display:flex;flex-wrap:wrap;gap:40px 64px;align-items:center;padding:72px 0 44px}
+.ab-hero-text{flex:1 1 560px;min-width:0}
+.ab-eyebrow{margin:0 0 18px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--quiet)}
+.ab-hero h1{max-width:820px;font-size:clamp(34px,4.6vw,56px);line-height:1.08}
+.ab-hero .hand{margin:18px 0 0}
+.ab-photo{flex:0 1 300px;min-width:220px;margin:0}
+.ab-photo img{display:block;width:100%;height:auto;border:8px solid #fff;border-radius:16px;box-shadow:0 18px 36px rgba(48,22,120,.18);transform:rotate(2deg)}
+.ab-pillars{display:flex;flex-wrap:wrap;gap:24px;align-items:stretch}
+.ab-card{flex:1 1 460px;min-width:0;padding:32px;border-radius:18px;background:var(--lilac);display:flex;flex-direction:column}
+.ab-kicker{margin:0;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--pen)}
+.ab-card h2{margin:6px 0 22px;font-size:26px;line-height:1.15}
+.ab-item{padding:18px 0;border-top:1px solid var(--lavender)}
+.ab-item:last-child{padding-bottom:0}
+.ab-item h3{margin:0 0 6px;font-size:18px}
+.ab-item p{margin:0;font-size:15px;color:var(--quiet)}
+.ab-tags{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.ab-tags li{padding:5px 9px;border-radius:999px;background:var(--lavender);font-size:12px;line-height:1.2}
+.ab-nums{display:flex;flex-wrap:wrap;gap:28px;margin:18px 0 4px}
+.ab-nums b{display:block;font-family:var(--head);font-stretch:125%;font-weight:800;font-size:40px;line-height:1}
+.ab-nums span{display:block;margin-top:4px;font-size:13px;line-height:1.4;color:var(--quiet)}
+.ab-link{margin-top:auto;padding-top:22px;align-self:flex-start;font-size:15px;font-weight:600;text-decoration:none}
+.ab-link span{border-bottom:1.5px solid var(--ink)}
+.ab-sec{padding-top:64px}
+.ab-sec h2{margin:0 0 22px;font-size:30px}
+.ab-sec .edu{max-width:760px}
+.ab-hobbies{display:flex;gap:16px;align-items:flex-start;padding-bottom:40px}
+.ab-hobby{min-width:0;margin:0;padding:10px 10px 14px;border-radius:18px;background:var(--lilac);display:flex;flex-direction:column;gap:12px}
+.ab-hobby img{display:block;width:100%;height:auto;border-radius:12px}
+.ab-hobby figcaption{display:flex;align-items:center;gap:12px;padding:0 6px;font-weight:600}
+.ab-ico{flex:none;width:46px;height:46px;border-radius:50%;background:var(--paper);display:grid;place-items:center}
+.ab-ico svg{width:24px;height:24px;fill:none;stroke:var(--pen);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ab-hobby .hand{display:block;font-size:21px;line-height:1}.ab-hobby.ab-pets{flex-direction:row;align-items:center;gap:16px;margin-bottom:16px;padding:10px}.ab-pets-pics{flex:1 1 auto;min-width:0;display:flex;gap:10px}.ab-hobby .ab-pets-pics img{min-width:0;width:auto;height:auto}.ab-pets figcaption{flex:0 0 200px;flex-direction:column;align-items:flex-start;padding:0 10px}@media (max-width:700px){.ab-hobby.ab-pets{flex-direction:column;align-items:stretch;padding:10px 10px 14px}.ab-pets-pics{flex-direction:column}.ab-hobby .ab-pets-pics img{flex:none!important;width:100%}.ab-pets figcaption{flex:none;flex-direction:row;align-items:center;padding:0 6px}}
+@media (max-width:700px){.ab-hobbies{flex-direction:column}.ab-hobby{flex:none!important;width:100%}}
+@media (max-width:560px){.ab-card{padding:24px 20px}.ab-hero{padding-top:48px}}
+
+/* ===== Resume (Dec 2026) ===== */
+.rz-head{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-end;justify-content:space-between;padding:72px 0 40px}
+.rz-head h1{font-size:clamp(36px,5vw,60px);line-height:1.04}
+.rz-sub{margin:12px 0 0;font-size:19px;color:var(--quiet)}
+.rz-contact{margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px;font-weight:500}
+.rz-contact a{text-decoration:none}
+.rz-contact a:hover{text-decoration:underline}
+.rz-pdf{display:inline-flex;align-items:center;gap:8px}
+.rz-pdf svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.rz h2{font-size:30px}
+.rz-sec-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin-bottom:16px}
+.rz-sec-head p{margin:0;font-size:15px;color:var(--quiet)}
+.rz-groups{display:flex;flex-wrap:wrap;gap:20px 32px}
+.rz-group{flex:1 1 320px;min-width:0}
+.rz-gtitle{margin-bottom:8px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--quiet)}
+.rz-chips{display:flex;flex-wrap:wrap;gap:6px}
+.rz-chip{font:inherit;cursor:pointer;padding:6px 10px;border-radius:999px;border:1.5px solid var(--o-strong);background:var(--paper);color:var(--ink);font-size:13px;font-weight:600;line-height:1.2}
+.rz-chip span{margin-left:3px;font-weight:500;opacity:.7}
+.rz-chip:hover{border-color:var(--pen)}
+.rz-chip[aria-pressed="true"]{background:var(--pen);border-color:var(--pen);color:var(--paper)}
+.rz-chip.is-plain{cursor:default;border-color:transparent;background:var(--lilac);color:var(--quiet);font-weight:500}
+.rz-evidence{margin-top:18px;padding:16px 18px;border-radius:14px;border:1.5px solid var(--pen);background:var(--lilac)}
+.rz-ev-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;font-size:15px}
+.rz-ev-list{margin:12px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:10px;font-size:15px}
+.rz-ev-list small{display:block;font-size:13px;font-weight:700;color:var(--pen)}
+.rz-ghost{font:inherit;cursor:pointer;min-height:36px;padding:0 14px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font-size:14px;font-weight:600}
+.rz-filter{margin-top:56px;padding:16px 18px;border-radius:14px;background:var(--lilac);display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+.rz-filter-label{margin-right:4px;font-size:15px;font-weight:600}
+.rz-lens{font:inherit;cursor:pointer;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--o-strong);background:var(--paper);color:var(--ink);font-size:15px;font-weight:600}
+.rz-lens:hover{border-color:var(--ink)}
+.rz-lens[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.rz-list{padding-top:36px}
+.rz-list + .rz-list{padding-top:56px}
+.rz-row{justify-content:space-between}
+.rz-count{font-size:14px;color:var(--quiet)}
+.rz-entry{padding:28px 0;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:18px 40px;transition:opacity .15s}
+.rz-entry.is-dim{opacity:.45}
+.rz-main{flex:1 1 560px;min-width:0}
+.rz-org{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.rz-org h3{margin:0;font-size:22px}
+.rz-org span{font-size:13px;color:var(--quiet)}
+.rz-role{margin:4px 0 14px;font-size:15px;font-weight:600}
+.rz-role span{font-weight:400;color:var(--quiet)}
+.rz-bullets{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.rz-bullets li{margin-left:-6px;padding:3px 6px;border-radius:6px;font-size:15px;line-height:1.55}
+.rz-bullets li.is-hit{background:var(--hl)}
+.rz-bullets li.is-dim{opacity:.4}
+.rz-case{display:inline-block;margin-top:14px;font-size:14px;font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--ink)}
+.rz-metric{flex:0 0 220px;align-self:flex-start;padding:18px;border-radius:14px;background:var(--lilac)}
+.rz-metric b{display:block;font-family:var(--head);font-stretch:125%;font-weight:800;font-size:38px;line-height:1;letter-spacing:-0.02em}
+.rz-metric span{display:block;margin-top:6px;font-size:13px;line-height:1.4;color:var(--quiet)}
+.rz-edu{display:flex;flex-wrap:wrap;gap:16px;margin-top:20px;padding-bottom:40px}
+.rz-edu > div{flex:1 1 420px;padding:22px;border-radius:16px;background:var(--lilac)}
+.rz-edu strong{display:block;font-size:17px}
+.rz-edu .d{margin-top:4px;font-size:15px}
+.rz-edu .m{margin-top:4px;font-size:14px;color:var(--quiet)}
+@media (max-width:700px){.rz-metric{flex:1 1 100%}.rz-head{padding-top:48px}}
+@media (prefers-reduced-motion:reduce){.rz-entry{transition:none}}
+
+/* ===== Novartis case study, visual version (Dec 2026) ===== */
+.nv2-shot{margin:28px 0 0;max-width:948px}
+.nv2-shot img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 18px 40px rgba(48,22,120,.14)}
+.nv2-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:28px 0 10px}
+.nv2-stat{background:var(--lilac);border-radius:16px;padding:18px 20px}
+.nv2-stat b{display:block;font-family:var(--head);font-weight:800;font-size:42px;line-height:1;letter-spacing:-0.02em}
+.nv2-stat span{display:block;margin-top:6px;font-size:14px;line-height:1.45;color:var(--quiet)}
+.nv2-stat.ok{background:var(--hl)}
+.nv2-stat.ok b{font-size:30px;line-height:1.1}
+.nv2-stat.ok span{color:var(--ink)}
+.nv2-arc{display:flex;flex-direction:column;max-width:680px;margin-top:26px}
+.nv2-step{border-radius:12px;padding:12px 16px;border:1.5px solid var(--lavender);background:var(--paper);font-weight:600;line-height:1.4}
+.nv2-step small{display:block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--quiet)}
+.nv2-step.mine{border-color:var(--pen);background:var(--lilac)}
+.nv2-step.mine small{color:var(--pen)}
+.nv2-step.done{border-color:#2A1838;background:#2A1838;color:#fff}
+.nv2-step.done small{color:#CFC6EA}
+.nv2-down{display:block;width:2px;height:22px;margin:0 auto;background:var(--o-strong)}
+
+
+
+
+
+
+
+
+
+
+
+.nv2-rounds{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px;max-width:680px}
+.nv2-rounds li{display:flex;gap:14px;align-items:flex-start}
+.nv2-n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--pen);color:var(--paper);font-size:13px;font-weight:700;display:grid;place-items:center;margin-top:2px}
+.nv2-n.ok{background:#2A1838;color:#fff}
+.nv2-rounds small{display:block;font-size:15px;color:var(--quiet)}
+.nv2-rule{display:flex;gap:16px;align-items:center;max-width:680px;margin:6px 0 0;padding:20px 22px;border-radius:16px;background:#2A1838;color:#fff;box-shadow:inset 0 0 0 1px var(--lavender)}
+.nv2-rule svg{flex:none;width:40px;height:40px;fill:none;stroke:#CFC6EA;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.nv2-rule b{display:block;font-family:var(--head);font-size:22px;line-height:1.2}
+.nv2-rule span{display:block;margin-top:4px;font-size:14px;color:#CFC6EA}
+.nv2-pre{margin:0 0 14px;max-width:680px;font-size:15px;color:var(--quiet)}.nv2-pre strong{color:var(--ink)}.nv2-fit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:680px}.nv2-sub.nv2-fit-lab{margin-top:24px}.nv2-gates + .fine{margin:10px 0 0}[data-page="novartis"] .cs-hero h1{max-width:948px;text-wrap:balance}.nv2-dek{margin:16px 0 0;max-width:720px;font-size:20px;line-height:1.45;color:var(--quiet)}.nv2-dek + .cs-meta{margin-top:18px}@media (max-width:700px){.nv2-dek{font-size:17px}}.nv2-rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:948px}.nv2-rule-card{display:flex;flex-direction:column;gap:10px;padding:18px;border-radius:16px;background:var(--lilac)}.nv2-ri{width:40px;height:40px;border-radius:50%;background:var(--paper);display:grid;place-items:center}.nv2-ri svg{width:22px;height:22px;fill:none;stroke:var(--pen);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.nv2-rule-card b{font-family:var(--head);font-size:20px;line-height:1.2}.nv2-rule-card p{margin:0;font-size:15px;line-height:1.5}.nv2-rule-card ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.45}.nv2-rule-card li{display:flex;gap:8px}.nv2-rule-card li::before{content:"✓";flex:none;color:var(--pen);font-weight:700}.nv2-rule-card small{margin-top:auto;padding-top:4px;font-size:12px;color:var(--quiet)}@media (max-width:760px){.nv2-rules{grid-template-columns:minmax(0,1fr)}}.call .nv2-step{max-width:none}.call .nv2-sub.nv2-case{margin:18px 0 10px;color:var(--pen)}.nv2-result{margin:16px 0 0;padding:12px 14px;border-radius:12px;background:var(--hl);color:var(--ink);font-size:15px;max-width:none}.nv2-reflect{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:948px}.nv2-reflect div{padding:16px;border-radius:14px;box-shadow:inset 0 0 0 1.5px var(--lavender)}.nv2-reflect b{display:block}.nv2-reflect span{display:block;font-size:14px;line-height:1.45;color:var(--quiet)}@media (max-width:700px){.nv2-reflect{grid-template-columns:minmax(0,1fr)}}.nv2-pipe{max-width:680px}
+.nv2-lane{padding:16px;border-radius:16px;border:1.5px dashed var(--o-strong)}
+.nv2-lane.mine{border:1.5px solid var(--pen);background:var(--lilac)}
+.nv2-lane > p{margin:0 0 10px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--quiet)}
+.nv2-lane.mine > p{color:var(--pen)}
+.nv2-box{display:block;border-radius:12px;padding:11px 16px;background:var(--paper);border:1.5px solid var(--lavender);font-size:15px;font-weight:600}
+.nv2-box span{font-weight:400;color:var(--quiet)}
+.nv2-box.key{background:var(--pen);border-color:var(--pen);color:var(--paper)}
+
+
+
+
+[data-page="novartis"] .shead{margin-bottom:22px}
+.nv2-pipe + .fine{margin-top:10px}
+
+.nv2-sub{margin:16px 0 8px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--quiet)}
+.nv2-sub:first-of-type{margin-top:0}
+.nv2-trust{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start;max-width:948px}
+.nv2-trust > .mock,.nv2-trust > .nv2-shot{flex:1 1 520px;margin:0;min-width:0}
+.nv2-trust > .legend{flex:1 1 260px;display:flex;flex-direction:column;gap:14px;margin:0}
+
+
+
+
+
+.nv2-tag{display:inline-block;margin-left:8px;padding:3px 9px;border-radius:999px;background:#FFF3DC;color:#5a3a00;font-family:var(--body);font-size:12px;font-weight:700;vertical-align:middle}
+.nv2-gates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:948px}
+.nv2-gate{padding:18px;border-radius:14px;background:#2A1838;color:#fff;box-shadow:inset 0 0 0 1px var(--lavender)}
+.nv2-gate small{display:block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#FCDFA6}
+.nv2-gate b{display:block;margin-top:4px;font-family:var(--head);font-size:20px}
+.nv2-gate span{display:block;font-size:14px;color:#CFC6EA}
+
+
+
+
+.nv2-callk{display:block;margin-bottom:4px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--quiet)}
+.call .nv2-cap{margin:14px 0 0;font-size:14.5px;color:var(--quiet)}
+.nv2-join{display:flex;flex-direction:column;gap:6px;max-width:420px;margin-top:6px}
+.nv2-join .op{text-align:center}
+.nv2-join .chipbox{display:flex;flex-direction:column}
+.nv2-bars{display:flex;flex-direction:column;gap:12px;font-size:14px}
+.nv2-bars > div > div:first-child{display:flex;justify-content:space-between;gap:12px}
+.nv2-bars span{color:var(--quiet)}
+.nv2-track{height:12px;margin-top:4px;border-radius:6px;background:var(--lilac);box-shadow:inset 0 0 0 1px var(--lavender)}
+.nv2-track i{display:block;height:12px;border-radius:6px;background:var(--pen)}
+.nv2-track i.soft{background:var(--o-strong)}
+.nv2-seg{display:inline-flex;flex-wrap:wrap;margin-top:16px;border:1.5px solid var(--ink);border-radius:999px;overflow:hidden;font-size:14px;font-weight:600}
+.nv2-seg span{padding:7px 14px}
+.nv2-seg .on{background:var(--ink);color:var(--paper)}
+
+
+
+
+
+
+
+
+
+.nv2-kit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:680px}
+.nv2-kit div{display:flex;flex-direction:column;gap:8px;padding:14px;border-radius:12px;background:var(--lilac)}
+.nv2-kit svg{width:34px;height:34px;padding:8px;box-sizing:border-box;border-radius:10px;background:var(--paper);fill:none;stroke:var(--pen);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.nv2-kit b{font-size:14px;line-height:1.3}
+.nv2-story{max-width:680px;margin-top:16px;padding:14px 18px;border-radius:14px;border:1.5px solid var(--lavender)}
+.nv2-story summary{cursor:pointer;font-weight:600}
+.nv2-story[open] summary{margin-bottom:12px}
+.nv2-story .story{margin:0}
+.nv2-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:948px}
+.nv2-metrics div{padding:16px;border-radius:14px;background:var(--lilac)}
+.nv2-metrics small{display:block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--quiet)}
+.nv2-metrics b{display:block;margin-top:4px;line-height:1.35}
+.nv2-guardrail{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline;max-width:948px;margin-top:10px;padding:14px 18px;border-radius:14px;background:#FFF3DC;color:#5a3a00;font-size:15px}
+@media (max-width:900px){.nv2-kit{grid-template-columns:repeat(2,minmax(0,1fr))}.nv2-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.nv2-stats,.nv2-gates,.nv2-fit,.nv2-kit{grid-template-columns:minmax(0,1fr)}.nv2-rule{align-items:flex-start}}
 </style>
 <script>
   window.va = window.va || function () {
@@ -1440,9 +1695,18 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
     </div>
     <div class="showcase-track" data-showcase-track tabindex="0" aria-label="Selected projects">
       <a class="showcase-card" href="#/work/novartis">
-        <div class="showcase-visual visual-novartis">
-          <span class="showcase-logo"><span class="showcase-logo-mark">N</span>Novartis</span>
-          <span class="showcase-sr">Abstract AI assistant interface visual</span>
+        <div class="showcase-visual visual-novartis has-mock">
+          <span class="showcase-logo is-brand"><img src="assets/logos/novartis.svg" alt="Novartis" width="113" height="17"></span>
+          <span class="showcase-sr">Mockup of the AI summary: recurring themes at a healthcare organization, each backed by sources</span>
+          <div class="sc-mock" aria-hidden="true"><div class="sc-mock-in">
+            <div class="mk-row"><svg width="12" height="12" viewBox="0 0 24 24" style="fill:#6b2bff"><path d="M12 2l2.2 6.6L21 11l-6.8 2.4L12 20l-2.2-6.6L3 11l6.8-2.4z"></path></svg><span class="mk-title mk-grow">Recurring themes at this HCO</span><span class="mk-seg"><span>3 mo</span><span class="on">1 yr</span></span></div>
+            <ul class="mk-themes">
+              <li><span class="mk-num">1</span><span><span class="mk-t">Pharmacy is asking about formulary timing</span><span class="mk-src">2 sources ▾</span></span></li>
+              <li><span class="mk-num">2</span><span><span class="mk-t">Two doctors requested new dosing data</span><span class="mk-src">2 sources ▾</span></span></li>
+              <li><span class="mk-num">3</span><span><span class="mk-t">Follow-up owed on patient support</span><span class="mk-src">3 sources ▾</span></span></li>
+            </ul>
+            <div class="mk-foot">Summarized from 7 calls, May 20 to Aug 14</div>
+          </div></div>
         </div>
         <div class="showcase-content">
           <h2 class="showcase-title">AI-powered sales assistant for pharma commercial teams</h2>
@@ -1451,20 +1715,37 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
         </div>
       </a>
       <a class="showcase-card" href="#/work/instructure">
-        <div class="showcase-visual visual-instructure">
-          <span class="showcase-logo"><span class="showcase-logo-mark">I</span>Instructure</span>
-          <span class="showcase-sr">Abstract education product growth visual</span>
+        <div class="showcase-visual visual-instructure has-mock">
+          <span class="showcase-logo is-brand"><img class="lg-instructure" src="assets/logos/instructure.svg" alt="Instructure" width="106" height="15"></span>
+          <span class="showcase-sr">Mockup of the recommended features: an advisor check-in booked in the student calendar, and a Career Service Web card</span>
+          <div class="sc-mock sc-mock-ins" aria-hidden="true"><div class="sc-mock-in">
+            <div class="mk-row"><span class="mk-title">Calendar</span><span class="mk-sub">Week 4 of the semester</span></div>
+            <div class="mk-cal">
+              <div><span class="mk-day">Mon</span><span class="mk-blk" style="height:16px"></span><span class="mk-blk" style="height:22px"></span></div>
+              <div><span class="mk-day">Tue</span><span class="mk-blk" style="height:22px"></span><span class="mk-blk" style="height:12px"></span></div>
+              <div><span class="mk-day">Wed</span><span class="mk-blk" style="height:12px"></span><span class="mk-ev">Advisor check-in<small>booked for you</small></span></div>
+              <div><span class="mk-day">Thu</span><span class="mk-blk" style="height:22px"></span><span class="mk-blk" style="height:16px"></span></div>
+              <div><span class="mk-day">Fri</span><span class="mk-blk" style="height:14px"></span></div>
+            </div>
+          </div></div>
+          <div class="mk-float" aria-hidden="true"><b>Career Service Web</b><span>Resume clinic at a partner college · open to you</span></div>
         </div>
         <div class="showcase-content">
           <h2 class="showcase-title">Product growth strategy for Canvas LMS</h2>
-          <p class="showcase-role">Program Manager Intern</p>
+          <p class="showcase-role">Product Manager Intern</p>
           <ul class="showcase-skills"><li>Market Research</li><li>User Interviews</li><li>Product Strategy</li><li>Roadmap Prioritization</li></ul>
         </div>
       </a>
       <a class="showcase-card" href="#/work/hepc">
-        <div class="showcase-visual visual-michigan">
-          <span class="showcase-logo"><span class="showcase-logo-mark">M</span>Michigan Medicine</span>
-          <span class="showcase-sr">Abstract healthcare analytics visual</span>
+        <div class="showcase-visual visual-michigan has-mock">
+          <span class="showcase-logo is-brand is-tall"><img class="lg-michigan" src="assets/logos/michigan-medicine.svg" alt="Michigan Medicine" width="54" height="34"></span>
+          <span class="showcase-sr">Mockup of the Tableau dashboard's Impact tab, built on synthetic data</span>
+          <div class="sc-mock sc-mock-mm" aria-hidden="true"><div class="sc-mock-in">
+            <div class="mk-tabs"><span class="on">Impact</span><span>Timing</span><span>Equity</span><span>Methods</span></div>
+            <div class="mk-row mk-between" style="margin-top:9px"><span class="mk-title">Did on-time testing rise?</span><span class="mk-tag">SYNTHETIC DATA</span></div>
+            <div class="mk-mmsub">First PCR test at 2–6 months, per 1,000 births</div>
+            <svg class="mk-chart" viewBox="0 0 262 78"><line x1="0" y1="72" x2="262" y2="72" stroke="#cfe3df"></line><line x1="0" y1="48" x2="262" y2="48" stroke="#eef5f3"></line><line x1="0" y1="24" x2="262" y2="24" stroke="#eef5f3"></line><line x1="158" y1="4" x2="158" y2="72" stroke="#94a3b8" stroke-dasharray="3 3"></line><text x="162" y="11" font-size="7" fill="#4f6662" font-family="Instrument Sans, sans-serif">CDC guidance</text><polyline points="0,62 26,61 52,63 79,60 105,61 131,59 158,58" fill="none" stroke="#93c5bc" stroke-width="2" stroke-linejoin="round"></polyline><polyline points="158,58 184,47 210,36 236,29 262,23" fill="none" stroke="#0f766e" stroke-width="2.4" stroke-linejoin="round"></polyline></svg>
+          </div></div>
         </div>
         <div class="showcase-content">
           <h2 class="showcase-title">Large-scale healthcare impact evaluation</h2>
@@ -1473,9 +1754,14 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
         </div>
       </a>
       <a class="showcase-card" href="#/work/root">
-        <div class="showcase-visual visual-music">
-          <span class="showcase-logo"><span class="showcase-logo-mark">R</span>Root</span>
-          <span class="showcase-sr">Abstract music practice and well-being visual</span>
+        <div class="showcase-visual visual-music has-mock">
+          <span class="showcase-logo is-brand is-tall"><img class="lg-jam" src="assets/logos/tech-innovation-jam.png" alt="Business+Tech Innovation Jam" width="92" height="32"></span>
+          <span class="showcase-sr">Mockup of Root's home screen with four gardens: Music, Body, Mind and Social</span>
+          <div class="mk-phone" aria-hidden="true">
+            <div class="mk-app">Root</div>
+            <div class="mk-h">Your gardens</div>
+            <div class="mk-gardens"><span style="background:#efe9ff"><svg viewBox="0 0 24 24" style="stroke:#5b3fc4"><path d="M12 21v-9"></path><path d="M12 12c0-4 3-6 7-6 0 4-3 6-7 6z"></path><path d="M12 14c0-3-2-5-6-5 0 3 2 5 6 5z"></path></svg>Music</span><span style="background:#ffe1d2"><svg viewBox="0 0 24 24" style="stroke:#b4532a"><path d="M12 21v-9"></path><path d="M12 12c0-4 3-6 7-6 0 4-3 6-7 6z"></path></svg>Body</span><span style="background:#dff3ee"><svg viewBox="0 0 24 24" style="stroke:#2f7d6d"><path d="M12 21v-9"></path><path d="M12 12c0-4 3-6 7-6 0 4-3 6-7 6z"></path><path d="M12 14c0-3-2-5-6-5 0 3 2 5 6 5z"></path></svg>Mind</span><span style="background:#fff1c9"><svg viewBox="0 0 24 24" style="stroke:#9a6a00"><path d="M12 21v-5"></path><path d="M12 16c0-3 2-4 5-4 0 3-2 4-5 4z"></path></svg>Social</span></div>
+          </div>
         </div>
         <div class="showcase-content">
           <h2 class="showcase-title">Well-being health tech for music students</h2>
@@ -1762,7 +2048,7 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
       <article class="feature">
         <div>
           <p class="meta">AI Product Manager Intern, Novartis</p>
-          <h3>Reps had a year of notes and no time to read them</h3>
+          <h3>A GenAI briefing designed to save each pharma representative 2 hours of prep a week</h3>
           <p class="desc">How I took a one-line leadership ask for an AI summary and turned it into a grounded, compliance-safe MVP that engineering committed to build.</p>
           <div class="tags"><span class="tag">AI product</span><span class="tag">Discovery</span><span class="tag">Pharma</span></div>
           <a class="btn" href="#/work/novartis">Read the case study</a>
@@ -1776,8 +2062,8 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
             <div class="stat-label">estimated benefit</div>
           </div>
           <div>
-            <div class="stat-num">~30%</div>
-            <div class="stat-label">less call-prep time for field reps</div>
+            <div class="stat-num">30min</div>
+            <div class="stat-label">less call-prep time for field reps per week</div>
           </div>
         </div>
       </article>
@@ -1823,136 +2109,131 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
   </div>
 </div>
 
-<!-- WORK -->
-<div class="page" data-page="work" hidden>
-  <div class="wrap">
-    <header class="page-head">
-      <h1>Work</h1>
-      <p>Product discovery and definition, from strategy to a plan a team can build.</p>
-    </header>
-    <div class="work-list">
-      <article class="feature">
-        <div>
-          <p class="meta">AI Product Manager Intern, Novartis</p>
-          <h3>Reps had a year of notes and no time to read them</h3>
-          <p class="desc">An AI summary that turns scattered call notes into one grounded view of each healthcare organization.</p>
-          <div class="tags"><span class="tag">AI product</span><span class="tag">Discovery</span><span class="tag">Pharma</span></div>
-          <a class="btn" href="#/work/novartis">Read the case study</a>
-        </div>
-        <div class="stats">
-          <div><div class="stat-num">$30M</div><div class="stat-label">estimated benefit</div></div>
-          <div><div class="stat-num">~30%</div><div class="stat-label">less call-prep time for field reps</div></div>
-        </div>
-      </article>
-      <a class="mini" href="#/work/bridge">
-        <span class="mini-meta">AI Product Manager Intern, Novartis. Short read.</span>
-        <h3>Microsoft shipped our product a week after I joined</h3>
-        <p>So I drafted the bridge strategy: what to build for the year before the company could switch.</p>
-        <span class="mini-go">Read the short version</span>
-      </a>
-      <article class="feature">
-        <div>
-          <p class="meta">Product Manager Intern, Instructure</p>
-          <h3>Found a Canvas growth opportunity in a declining market</h3>
-          <p class="desc">Turned a shrinking core market into a growth opportunity: segmented users, ran 7 stakeholder interviews, prioritized ~10 ideas to 3, and presented to leadership.</p>
-          <div class="tags"><span class="tag">Growth strategy</span><span class="tag">User research</span><span class="tag">Prioritization</span></div>
-          <a class="btn" href="#/work/instructure">Read the case study</a>
-        </div>
-        <div class="stats">
-          <div><div class="stat-num">2 of 3</div><div class="stat-label">of my solutions adopted for roadmap consideration</div></div>
-          <div><div class="stat-num">7</div><div class="stat-label">interviews across 4 stakeholder groups</div></div>
-        </div>
-      </article>
-      <article class="feature">
-        <div>
-          <p class="meta">Data Analyst Intern, Michigan Medicine</p>
-          <h3>Did a CDC testing policy work? I built the data to answer it</h3>
-          <p class="desc">Defined 3 success metrics, built an analysis-ready cohort from 10 years of Medicaid claims in R, and turned the results into a Tableau dashboard for decision-makers.</p>
-          <div class="tags"><span class="tag">Impact evaluation</span><span class="tag">R + Tableau</span><span class="tag">Healthcare</span></div>
-          <a class="btn" href="#/work/hepc">Read the case study</a>
-        </div>
-        <div class="stats">
-          <div><div class="stat-num">10 yrs</div><div class="stat-label">of multi-state Medicaid claims, cleaned and analyzed in R</div></div>
-          <div><div class="stat-num">3</div><div class="stat-label">success metrics: impact, timing, equity</div></div>
-        </div>
-      </article>
-      <article class="feature">
-        <div>
-          <p class="meta">Product Manager, team of 5 · Tech+Innovation Business Competition</p>
-          <h3>Personal Growth &amp; Well-Being Companion for Music Students</h3>
-          <p class="desc">Narrowed the audience to music students, turned scattered feature ideas into one product strategy, and defined how a pilot would prove its value.</p>
-          <div class="tags"><span class="tag">0→1 product</span><span class="tag">Health tech</span><span class="tag">Team alignment</span></div>
-          <a class="btn" href="#/work/root">Read the case study</a>
-        </div>
-        <div class="stats">
-          <div><div class="stat-num">Finalist</div><div class="stat-label">top 15 of ~80 competition teams</div></div>
-          <div><div class="stat-num">69</div><div class="stat-label">music students surveyed</div></div>
-        </div>
-      </article>
-      <div class="placeholder" style="margin-top:0"><div><h3>More case studies</h3><p>In progress.</p></div></div>
-    </div>
-  </div>
-</div>
-
 <!-- ABOUT -->
 <div class="page" data-page="about" hidden>
   <div class="wrap">
-    <header class="page-head">
-      <h1>About</h1>
-    </header>
-    <div class="about">
-      <div class="photo" role="img" aria-label="Photo placeholder">Your photo here</div>
-      <div>
-        <h2>Hi, I'm Xandra</h2>
-        <p>I'm quiet when I first walk into a room. Give me a messy problem and a room full of opinions, and that changes fast: I listen until I understand what people actually need, then I make the call and write the plan.</p>
-        <p>My background sits between engineering and people. I trained as an electrical and computer engineer, then moved into UX research and design, and I bring both to product work: I can follow a data flow and I can run the interview that tells you whether to build it.</p>
-        <h2>Education</h2>
-        <ul class="edu">
-          <li><strong>University of Michigan, Ann Arbor</strong><span>MS in Information Science, UX Research and Design, 2025 to 2027</span></li>
-          <li><strong>Shanghai Jiao Tong University</strong><span>BEng in Electrical and Computer Engineering, 2022 to 2026 (joint program)</span></li>
-        </ul>
-        <h2>Outside work</h2>
-        <p class="fine">Add a few lines about what you enjoy outside product work.</p>
-        <h2>Get in touch</h2>
-        <div class="foot-links"><a href="mailto:hanbai@umich.edu">Email</a><a href="https://www.linkedin.com/in/xandra-han-bai" target="_blank" rel="noopener">LinkedIn</a><a href="#/resume">Resume</a></div>
+    <section class="ab-hero">
+      <div class="ab-hero-text">
+        <p class="ab-eyebrow">About</p>
+        <h1>I’m a product builder who connects <span class="showcase-underline">technology</span> and <span class="showcase-underline">people</span>.</h1>
+        <p class="hand">my personal motto</p>
       </div>
-    </div>
+      <figure class="ab-photo">
+        <img src="assets/about/xandra-photo.jpg" alt="Xandra jumping mid-air at an outdoor festival" width="720" height="1169" loading="lazy">
+      </figure>
+    </section>
+
+    <section class="ab-pillars" aria-label="Technology and people">
+      <div class="ab-card">
+        <p class="ab-kicker">Technology</p>
+        <h2>I build AI products myself</h2>
+        <div class="ab-item">
+          <h3>YouTube Digest</h3>
+          <p>A Chrome extension for learning from long, information-dense videos. It answers questions grounded in the video’s transcript, keeps timestamped notes, and exports them to Google Drive.</p>
+          <ul class="ab-tags"><li>DeepSeek</li><li>Transcript-grounded Q&amp;A</li><li>Google Drive API</li></ul>
+        </div>
+        <div class="ab-item">
+          <h3>Wayfinder, a road-trip planner</h3>
+          <p>A two-model AI planning system built with Python, FastAPI and Anthropic APIs. Mapbox and NPS data ground each itinerary in real drive times and park alerts, and deterministic checks catch infeasible days. Structured JSON outputs cut token use 43% and latency 47%.</p>
+          <ul class="ab-tags"><li>Anthropic API</li><li>Python, FastAPI</li><li>Grounding</li><li>Regression tests</li></ul>
+        </div>
+      </div>
+      <div class="ab-card">
+        <p class="ab-kicker">People</p>
+        <h2>I understand users, even unfamiliar ones</h2>
+        <div class="ab-item">
+          <h3>Root, a well-being companion for music students</h3>
+          <p>I led product discovery for music students, a group I knew little about at the start. Interviews and a survey showed me who to build for, how their daily practice really goes, and where self-doubt and avoidance set in.</p>
+          <div class="ab-nums">
+            <div><b>12</b><span>interviews: students, professionals<br>and buyer-side stakeholders</span></div>
+            <div><b>69</b><span>music students surveyed</span></div>
+          </div>
+          <ul class="ab-tags"><li>User interviews</li><li>Surveys</li><li>Target audience</li><li>User workflows</li><li>Problem discovery</li></ul>
+        </div>
+        <a class="ab-link" href="#/work/root"><span>Read the Root case study →</span></a>
+      </div>
+    </section>
+
+    <section class="ab-sec" aria-labelledby="ab-edu">
+      <h2 id="ab-edu">Education</h2>
+      <ul class="edu">
+        <li><strong>University of Michigan, Ann Arbor</strong><span>MS in Information Science, UX Research and Design, 2025 to 2027</span></li>
+        <li><strong>Shanghai Jiao Tong University</strong><span>BEng in Electrical and Computer Engineering, 2022 to 2026 (joint program)</span></li>
+      </ul>
+    </section>
+
+    <section class="ab-sec" aria-labelledby="ab-out">
+      <h2 id="ab-out">Outside work</h2>
+      <figure class="ab-hobby ab-pets">
+        <div class="ab-pets-pics">
+          <img src="assets/about/cat-1.jpg" alt="Xandra's spotted orange cat asleep on a teal desk chair" width="1200" height="857" style="flex:1.4 1 0" loading="lazy">
+          <img src="assets/about/cat-2.jpg" alt="Xandra's tortoiseshell cat stretching her claws onto a chair" width="1000" height="750" style="flex:1.333 1 0" loading="lazy">
+        </div>
+        <figcaption><span class="ab-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6.5" cy="10" r="1.8"></circle><circle cx="10" cy="6" r="1.8"></circle><circle cx="14" cy="6" r="1.8"></circle><circle cx="17.5" cy="10" r="1.8"></circle><path d="M12 12c-2.6 0-5 3-5 5.2 0 1.6 1.3 2.3 2.6 2.3.9 0 1.6-.5 2.4-.5s1.5.5 2.4.5c1.3 0 2.6-.7 2.6-2.3C17 15 14.6 12 12 12z"></path></svg></span><span>Pets<span class="hand">my two treasured girls</span></span></figcaption>
+      </figure>
+      <div class="ab-hobbies">
+        <figure class="ab-hobby" style="flex:1.5 1 0">
+          <img src="assets/about/basketball.jpg" alt="Xandra and her basketball team with their trophy at a 2023 Shanghai Jiao Tong University tournament" width="1200" height="800" loading="lazy">
+          <figcaption><span class="ab-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3v18"></path><path d="M5.6 5.6c3.5 3.5 3.5 9.3 0 12.8M18.4 5.6c-3.5 3.5-3.5 9.3 0 12.8"></path></svg></span>Basketball</figcaption>
+        </figure>
+        <figure class="ab-hobby" style="flex:.75 1 0">
+          <img src="assets/about/foodie.jpg" alt="Xandra grilling skewers at an outdoor barbecue" width="600" height="800" loading="lazy">
+          <figcaption><span class="ab-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16a8 8 0 0 1-16 0z"></path><path d="M9 21h6"></path><path d="M14 3l-3 7M19 4l-6 6"></path></svg></span>Foodie</figcaption>
+        </figure>
+        <figure class="ab-hobby" style="flex:1.333 1 0">
+          <img src="assets/about/traveling.jpg" alt="Xandra taking a selfie with an elk in a snowy forest" width="1000" height="750" loading="lazy">
+          <figcaption><span class="ab-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span>Traveling</figcaption>
+        </figure>
+      </div>
+    </section>
   </div>
 </div>
 
 <!-- RESUME -->
 <div class="page" data-page="resume" hidden>
-  <div class="wrap">
-    <header class="page-head">
-      <h1>Resume</h1>
-      <p>A short version is below. The full PDF is available to download.</p>
-      <p style="margin-top:20px"><a class="btn" href="#" data-placeholder>Download PDF</a></p>
+  <div class="wrap rz">
+    <header class="rz-head">
+      <div>
+        <p class="ab-eyebrow">Resume</p>
+        <h1>Xandra Bai</h1>
+        <p class="rz-sub">Product builder who connects technology and people</p>
+        <p class="rz-contact"><a href="mailto:hanbai@umich.edu">hanbai@umich.edu</a><a href="https://www.linkedin.com/in/xandra-han-bai" target="_blank" rel="noopener">linkedin.com/in/xandra-han-bai</a></p>
+      </div>
+      <a class="btn rz-pdf" href="#" data-placeholder><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>Download PDF</a>
     </header>
-    <div class="resume">
-      <h2>Experience</h2>
-      <div class="job">
-        <div class="job-top"><strong>AI Product Manager Intern, Novartis</strong><span>Summer internship, 10 weeks</span></div>
-        <div class="fine">AI and Innovation Product Team</div>
-        <ul>
-          <li>Owned an AI summary feature for field reps' free-text call notes in Veeva CRM, from discovery through MVP definition and roadmap.</li>
-          <li>Interviewed field reps and aligned leadership, engineering, UX, and AI compliance across four design iterations.</li>
-          <li>Plan approved by leadership and committed for a Q4 build; estimated $30M benefit and about 30% less call-prep time.</li>
-          <li>Drafted a bridge strategy and roadmap for an agentic AI product after Microsoft announced a competing tool; approved by my manager.</li>
-        </ul>
+
+    <section aria-labelledby="rz-skills-title">
+      <div class="rz-sec-head">
+        <h2 id="rz-skills-title">Skills</h2>
+        <p>Click a skill to see the experience behind it. The number is how many roles used it.</p>
       </div>
-      <h2>Education</h2>
-      <div class="job">
-        <div class="job-top"><strong>University of Michigan, Ann Arbor</strong><span>2025 to 2027</span></div>
-        <div class="fine">MS in Information Science, UX Research and Design</div>
-      </div>
-      <div class="job" style="margin-top:18px">
-        <div class="job-top"><strong>Shanghai Jiao Tong University</strong><span>2022 to 2026</span></div>
-        <div class="fine">BEng in Electrical and Computer Engineering</div>
-      </div>
+      <div class="rz-groups" data-rz-groups></div>
+      <div class="rz-evidence" data-rz-evidence hidden></div>
+    </section>
+
+    <div class="rz-filter" role="group" aria-label="Show experience for" data-rz-lenses>
+      <span class="rz-filter-label">Show experience for:</span>
     </div>
+
+    <section class="rz-list" aria-labelledby="rz-work-title">
+      <div class="rz-sec-head rz-row"><h2 id="rz-work-title">Professional experience</h2><span class="rz-count" data-rz-count></span></div>
+      <div data-rz-work></div>
+    </section>
+
+    <section class="rz-list" aria-labelledby="rz-proj-title">
+      <div class="rz-sec-head"><h2 id="rz-proj-title">Projects</h2></div>
+      <div data-rz-projects></div>
+    </section>
+
+    <section class="rz-list" aria-labelledby="rz-edu-title">
+      <h2 id="rz-edu-title">Education</h2>
+      <div class="rz-edu">
+        <div><strong>University of Michigan, Ann Arbor</strong><div class="d">Master of Science, Information Systems: User Experience (UX) Research and Design</div><div class="m">Aug 2026 – Dec 2027 · GPA 3.94</div></div>
+        <div><strong>Shanghai Jiao Tong University</strong><div class="d">Bachelor of Engineering, Computer Science and Engineering</div><div class="m">Aug 2022 – Aug 2026 · GPA 3.84</div></div>
+      </div>
+    </section>
   </div>
 </div>
-
 
 <!-- INSTRUCTURE CASE STUDY -->
 <div class="page" data-page="instructure" hidden>
@@ -2556,11 +2837,9 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
       <a class="back" href="#/work">Back to work</a>
       <a href="#" data-sec="overview">Overview</a>
       <a href="#" data-sec="insight">The insight</a>
-      <a href="#" data-sec="ask">Scoping</a>
       <a href="#" data-sec="ai">AI design</a>
       <a href="#" data-sec="calls">Product calls</a>
-      <a href="#" data-sec="roadmap">Roadmap</a>
-      <a href="#" data-sec="outcome">Outcome</a>
+      <a href="#" data-sec="outcome">Handoff &amp; outcome</a>
     </aside>
 
     <div class="cs-main">
@@ -2570,47 +2849,39 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
         <nav aria-label="Case study sections">
           <a href="#" data-sec="overview">Overview</a>
           <a href="#" data-sec="insight">The insight</a>
-          <a href="#" data-sec="ask">Scoping</a>
           <a href="#" data-sec="ai">AI design</a>
           <a href="#" data-sec="calls">Product calls</a>
-          <a href="#" data-sec="roadmap">Roadmap</a>
-          <a href="#" data-sec="outcome">Outcome</a>
+          <a href="#" data-sec="outcome">Handoff &amp; outcome</a>
         </nav>
       </details>
 
       <section id="overview" class="cs-hero">
-        <h1>Reps had a year of notes and no time to read them</h1>
-        <p class="cs-meta">AI Product Manager Intern, AI and Innovation Product Team, Novartis</p>
+        <h1>A GenAI briefing designed to save each pharma representative 2 hours of prep a week</h1>
+        <p class="nv2-dek">An AI summary in Veeva CRM that turns every colleague’s notes on a hospital into cited themes a rep can read before a visit.</p>
+        <p class="cs-meta">AI Product Manager Intern <i>@ Novartis AI &amp; Innovation Product Team</i> | 10 weeks</p>
         <div class="nv-roles" aria-label="My scope">
-          <span class="nv-chip t">Summer internship · 10 weeks</span>
           <span class="nv-lab">I owned</span><span class="nv-chip on">Discovery</span><span class="nv-chip on">Requirements</span><span class="nv-chip on">MVP definition</span>
           <span class="nv-lab">Engineering owned</span><span class="nv-chip">Implementation</span>
         </div>
-        <div class="noted">
-          <div>
-            <div class="nv-arc" aria-label="What leadership asked for, the call I made, and what I delivered">
-              <div class="nv-a"><small>The ask</small><b>Make sales reps more efficient with AI</b></div>
-              <span class="nv-to" aria-hidden="true"></span>
-              <div class="nv-a mine"><small>My call</small><b>Focus AI on how sales reps prepare for each customer visit</b></div>
-              <span class="nv-to" aria-hidden="true"></span>
-              <div class="nv-a done"><small>Delivered</small><b>MVP + roadmap: AI recaps of all reps' visit notes at a hospital</b></div>
-            </div>
-            <div class="cs-stats">
-              <div class="cs-stat"><b>$30M</b><span>estimated value of the product I owned a feature for</span></div>
-              <div class="cs-stat"><b>~30%</b><span>less call-prep time</span></div>
-            </div>
-            <p class="fine">Both figures are the product lead's estimates. The $30M is based on rep headcount, prep hours saved, and rep salary.</p>
-          </div>
-          <div class="note">
-            <svg class="arr" viewBox="0 0 80 40" style="transform:rotate(-6deg)" aria-hidden="true"><path d="M74 28 C 56 30, 34 24, 10 16" stroke-width="2.8"/><path d="M10 16 L 19 10 M10 16 L 17 25 M12 17 L 20 22" stroke-width="2.1"/></svg>
-            <span class="hand">approved by leadership, Q4 build committed!</span>
-          </div>
+        <!-- HERO MOCKUP: save your image as assets/novartis/hero-mockup.png (16:9, about 1600 x 900), then delete the word hidden below. -->
+        <figure class="nv2-shot" hidden><img src="assets/novartis/hero-mockup.png" alt="Mockup of a hospital profile page in Veeva CRM with the AI summary panel open" width="1600" height="900" loading="lazy"></figure>
+        <div class="nv2-stats">
+          <div class="nv2-stat ok"><b>Approved</b><span>by leadership as proposed; engineering committed the MVP for Q4</span></div>
+          <div class="nv2-stat"><b>125 min</b><span>less call-prep time <strong>per rep, per week</strong>, out of about 12.5 hours</span></div>
+          <div class="nv2-stat"><b>$30M</b><span>estimated annual productivity saving of the product I owned a feature for</span></div>
+        </div>
+        <p class="fine">Numbers are the product lead’s estimates: about 30 minutes of prep per visit and 25 visits per rep each week; the $30M is based on rep headcount, prep hours saved and rep salary. Mockups are recreated with invented data; no confidential information is shown.</p>
+        <div class="nv2-arc" aria-label="What leadership asked for, the call I made, and what I delivered">
+          <div class="nv2-step"><small>The ask</small>Make sales reps more efficient with AI</div>
+          <span class="nv2-down" aria-hidden="true"></span>
+          <div class="nv2-step mine"><small>My call</small>Focus the AI on how reps prepare for each customer visit</div>
+          <span class="nv2-down" aria-hidden="true"></span>
+          <div class="nv2-step done"><small>Delivered</small>MVP spec + roadmap: AI recaps of every rep’s visit notes at a hospital</div>
         </div>
       </section>
 
       <section id="insight">
-        <p class="kicker">The insight that shaped everything</p>
-        <h2>Reps can keep track of one doctor. Nobody can keep track of a hospital</h2>
+        <div class="noted shead"><div><p class="kicker">The insight that shaped everything</p><h2>Reps can keep track of one doctor, yet they can hardly keep track of a hospital</h2></div><div class="sk"><p>Skills shown</p><ul class="skill-chips"><li>User interviews</li><li>Problem framing</li></ul></div></div>
         <figure class="nv-hosp" aria-label="A hospital holds many doctors. Each rep knows only the doctor they visit; the AI summary brings every colleague's notes on the hospital together.">
           <div class="nv-circle">
             <span class="lab">Hospital</span>
@@ -2637,8 +2908,7 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
         </figure>
         <div class="noted">
           <div>
-            <blockquote><p>"Before I visit a hospital, I want to know what my colleagues have already heard there."</p><cite>Field rep, paraphrased from interviews</cite></blockquote>
-            <p>Before visiting a healthcare organization, a rep needs to know <span class="hl">what every colleague has learned there, across every doctor they've met</span>. That context was buried in piles of free-text notes no one had time to read. So I scoped the AI to summarize the whole organization, not the individual doctor.</p>
+            <blockquote><p>"Before I visit a hospital, I want to know what my colleagues have already heard there."</p><cite>Field rep, paraphrased from my interviews with 5 reps and their team leaders</cite></blockquote>
           </div>
           <div class="note">
             <svg class="arr" viewBox="0 0 84 44" style="transform:rotate(3deg)" aria-hidden="true"><path d="M78 10 C 66 4, 54 10, 58 20 C 61 28, 72 24, 68 16 C 63 8, 44 14, 30 24 C 22 30, 14 32, 7 31" stroke-width="2.3"/><path d="M7 31 C 11 28, 14 25, 16 22 M7 31 C 11 33, 15 35, 18 38" stroke-width="2.3"/></svg>
@@ -2647,100 +2917,49 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
         </div>
       </section>
 
-      <section id="ask">
-        <h2>From a one-line request to a buildable plan</h2>
-        <div class="row">
-          <p>Novartis field reps log every doctor visit in Veeva CRM, the sales platform built for pharma. A year earlier, the team had added free-text notes so reps could capture what dropdowns couldn't. The notes piled up faster than anyone could read them.</p>
-          <p>Leadership wanted AI summaries to help reps prepare for their next visits. My job was to make that specific enough to build, inside a company where AI use is tightly governed. In pharma terms, a doctor is an <b>HCP</b> and a hospital or clinic network is an <b>HCO</b>.</p>
-        </div>
-        <h3>Each round of input reshaped the plan</h3>
-        <ol class="steps">
-          <li><span class="v">v1</span><b>Leadership</b><small>Backlog, data flow, user stories, Figma prototype</small></li>
-          <li><span class="v">v2</span><b>5 field reps</b><small>Use cases rewritten, scoped to the HCO, needs prioritized</small></li>
-          <li><span class="v">v3</span><b>Engineering lead</b><small>Retrieval redesigned to fit existing data</small></li>
-          <li><span class="v">v4</span><b>UX team</b><small>Summary placed on the HCO profile page</small></li>
-          <li><span class="v">Handoff</span><b>Approved</b><small>Leadership approved; engineering committed the MVP for Q4</small></li>
-        </ol>
-      </section>
-
       <section id="ai">
-        <h2>Designing an AI reps can trust</h2>
-        <div class="nv-guard"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span><p><small>Guardrail leadership set, and I agreed with</small>The AI informs sales reps what happened in the past without telling them what to do.</p></div>
-        <div class="row">
-          <p>Reps would only rely on a summary they could verify, so I designed around one rule: <span class="hl">nothing appears in a summary without a source behind it</span>.</p>
-        </div>
-        <h3>Safety: compliance on both ends</h3>
-        <figure class="flow" style="margin-left:0;margin-right:0">
-          <svg viewBox="0 0 760 440" role="img" aria-labelledby="flow-t flow-d">
-            <title id="flow-t">AI summary data flow</title>
-            <desc id="flow-d">An existing compliance loop screens every note. Only approved notes are joined with Veeva call data, summarized with cited note IDs, checked for verbatim quotes and compliance, then shown to reps.</desc>
-            <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path class="arrowhead" d="M0 0L10 5L0 10z"/></marker></defs>
-            <rect class="lane" x="24" y="20" width="712" height="172" rx="12"/>
-            <text class="lanelab" x="40" y="44">Already built: note compliance loop</text>
-            <rect class="lane2" x="24" y="216" width="712" height="200" rx="12"/>
-            <text class="lanelab" x="40" y="240" style="fill:var(--ink)">My design: summary pipeline</text>
-            <g class="ln">
-              <path d="M185 84H255" marker-end="url(#ah)"/>
-              <path d="M405 84H545" marker-end="url(#ah)"/>
-              <path d="M330 106V134" marker-end="url(#ah)"/>
-              <path d="M255 156H185" marker-end="url(#ah)"/>
-              <path d="M405 156H600V106" marker-end="url(#ah)"/>
-              <path d="M652 106V252" marker-end="url(#ah)"/>
-              <path d="M405 278H577" marker-end="url(#ah)"/>
-              <path d="M652 304V324" marker-end="url(#ah)"/>
-              <path d="M582 350H546" marker-end="url(#ah)"/>
-              <path d="M406 350H370" marker-end="url(#ah)"/>
-              <path d="M230 350H194" marker-end="url(#ah)"/>
-            </g>
-            <text class="lab" x="475" y="76" text-anchor="middle">clear</text>
-            <text class="lab" x="338" y="124">flagged</text>
-            <text class="lab" x="220" y="148" text-anchor="middle">rejected</text>
-            <text class="lab" x="502" y="148" text-anchor="middle">approved</text>
-            <rect class="box" x="35" y="62" width="150" height="44" rx="8"/><text x="110" y="88" text-anchor="middle">Rep writes note</text>
-            <rect class="box" x="255" y="62" width="150" height="44" rx="8"/><text x="330" y="88" text-anchor="middle">AI risk screen</text>
-            <rect class="box" x="545" y="62" width="150" height="44" rx="8"/><text x="620" y="88" text-anchor="middle">Approved notes</text>
-            <rect class="box" x="255" y="134" width="150" height="44" rx="8"/><text x="330" y="160" text-anchor="middle">Human review</text>
-            <rect class="box" x="35" y="134" width="150" height="44" rx="8"/><text x="110" y="160" text-anchor="middle" style="fill:var(--quiet)">Note dropped</text>
-            <rect class="box" x="255" y="252" width="150" height="52" rx="8"/><text x="330" y="275" text-anchor="middle">Veeva call data</text><text class="sub" x="330" y="292" text-anchor="middle">date, HCO, call ID</text>
-            <rect class="box" x="577" y="252" width="150" height="52" rx="8"/><text x="652" y="275" text-anchor="middle">Join by call ID</text><text class="sub" x="652" y="292" text-anchor="middle">cleared notes only</text>
-            <rect class="box" x="582" y="324" width="140" height="52" rx="8"/><text x="652" y="347" text-anchor="middle">AI summarizer</text><text class="sub" x="652" y="364" text-anchor="middle">cites note IDs</text>
-            <rect class="box" x="406" y="324" width="140" height="52" rx="8"/><text x="476" y="347" text-anchor="middle">Quote check</text><text class="sub" x="476" y="364" text-anchor="middle">verbatim match</text>
-            <rect class="box" x="230" y="324" width="140" height="52" rx="8"/><text x="300" y="347" text-anchor="middle">Compliance check</text><text class="sub" x="300" y="364" text-anchor="middle">every summary</text>
-            <rect class="box key" x="54" y="324" width="140" height="52" rx="8"/><text x="124" y="347" text-anchor="middle" style="font-weight:600">HCO summary</text><text class="sub" x="124" y="364" text-anchor="middle" style="fill:var(--ink)">shown to reps</text>
-          </svg>
-        </figure>
-        <div class="row">
-          <p>Notes already passed through a compliance loop: an AI screens each submitted note for risk, flagged notes go to a human reviewer, and rejected notes are dropped. I fed the summary only notes that had cleared that loop, joined with call data from Veeva, into the model the product already used. Every generated summary then runs through its own compliance check before a rep sees it. A summary can never bring back content compliance already removed.</p>
+        <div class="noted shead"><div><p class="kicker">AI design</p><h2>Designing an AI sales reps can trust</h2></div><div class="sk"><p>Skills shown</p><ul class="skill-chips"><li>AI product design</li><li>Guardrails</li></ul></div></div>
+        <div class="noted">
+          <div class="nv2-rule">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="m8.5 12 2.5 2.5 4.5-5"></path></svg>
+            <div><b>The AI informs. The rep decides.</b><span>Leadership’s rule, which I designed around: nothing appears in a summary without a source behind it</span></div>
+          </div>
+          <div class="note">
+            <svg class="arr" viewBox="0 0 80 40" style="transform:rotate(-2deg)" aria-hidden="true"><path d="M76 22 C 70 14, 64 30, 57 21 C 51 13, 45 29, 38 20 C 32 13, 26 25, 18 21 L 7 19" stroke-width="2.5"/><path d="M7 19 L 15 12 M7 19 C 10 22, 13 25, 16 28" stroke-width="2.5"/></svg>
+            <span class="hand">no source, no theme</span>
+          </div>
         </div>
 
-        <h3>Eight AI decisions behind one summary</h3>
-        <div class="map">
-          <div class="map-group">
-            <p>What reps see and trust</p>
-            <div class="tiles">
-              <div class="tile"><b>Grounding</b><span>Every theme links to its source notes</span></div>
-              <div class="tile"><b>Guardrails</b><span>Six guardrails; says so when data is thin</span></div>
-              <div class="tile"><b>Output format</b><span>One-line themes, evidence on demand</span></div>
-              <div class="tile"><b>Sensitive content</b><span>Compliance checks on input and output</span></div>
-            </div>
+        <h3>Safety: compliance on both ends</h3>
+        <p class="nv2-pre"><strong>Already in place:</strong> every note is risk-screened, and flagged notes get human review before approval.</p>
+        <div class="nv2-pipe" role="img" aria-label="My summary pipeline: approved notes for one hospital and time window are summarized with cited note IDs, checked for verbatim quotes and compliance, then shown to reps.">
+          <div class="nv2-lane mine">
+            <p>My design: summary pipeline</p>
+            <span class="nv2-box">Approved notes <span>· this hospital, chosen time window</span></span>
+            <span class="nv2-down"></span>
+            <span class="nv2-box">AI summarizer <span>· cites note IDs</span></span>
+            <span class="nv2-down"></span>
+            <span class="nv2-box">Quote check <span>· excerpts must match the note word for word</span></span>
+            <span class="nv2-down"></span>
+            <span class="nv2-box">Compliance check <span>· every summary</span></span>
+            <span class="nv2-down"></span>
+            <span class="nv2-box key">Hospital summary shown to reps</span>
           </div>
-          <div class="map-group">
-            <p>How it runs and improves</p>
-            <div class="tiles">
-              <div class="tile"><b>Summarization</b><span>One-year lookback fits in context</span></div>
-              <div class="tile"><b>Freshness and speed</b><span>Generated on open, then stored</span></div>
-              <div class="tile"><b>Model choice</b><span>Reused the model already in use</span></div>
-              <div class="tile planned"><b>Evaluation</b><span>Rubric, test set, and pilot (proposed)</span></div>
-            </div>
-          </div>
+        </div>
+        <p class="fine row">A summary can never bring back content compliance already removed.</p>
+        <p class="nv2-sub nv2-fit-lab">Built to fit the existing stack</p>
+        <div class="nv2-fit">
+          <div class="tile"><b>Model</b><span>Reused the one already in use</span></div>
+          <div class="tile"><b>Context</b><span>A year of notes fits in one pass</span></div>
+          <div class="tile"><b>Speed</b><span>Generated on open, then stored</span></div>
         </div>
 
         <h3>Trust: every line can be verified</h3>
-        <div class="row">
-          <p>Each theme is one scannable sentence, because reps skim before a visit. A drop-down reveals supporting excerpts from past notes, and each excerpt links to the full original note with the relevant passage highlighted. Every summary ends with the list of calls it drew on, with each call's date and HCP, so reps know exactly what it covers.</p>
-        </div>
-        <div class="mock" aria-label="Illustrative mockup of an HCO summary">
-          <p class="mock-title">Recurring themes at this HCO</p>
+        <div class="nv2-trust">
+          <!-- TRUST MOCKUP: to use your own image, save it as assets/novartis/trust-mockup.png (4:3, about 1200 x 900), delete the word hidden below, and delete the illustrative mock that follows. -->
+          <figure class="nv2-shot" hidden><img src="assets/novartis/trust-mockup.png" alt="Mockup of the summary with one theme expanded, showing excerpts, source links and the coverage footer" width="1200" height="900" loading="lazy"></figure>
+          <div class="mock" aria-label="Illustrative mockup of a hospital summary">
+          <p class="mock-title">Recurring themes at this hospital</p>
           <div class="chips" aria-hidden="true"><span class="chip">3 calls</span><span class="chip on">3 months</span><span class="chip">1 year</span></div>
           <details open>
             <summary><span class="num">1</span><span class="t">Pharmacy is asking about formulary timing</span><span class="src">2 sources</span></summary>
@@ -2753,93 +2972,49 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
           <details><summary><span class="t" style="padding-left:30px">Follow-up owed on patient support</span><span class="src">3 sources</span></summary><div class="ev"><div><small>Excerpts and source links appear here.</small></div></div></details>
           <p class="foot"><span class="num" style="width:18px;height:18px;font-size:11px;margin-right:6px">4</span>Summarized from 7 calls, May 20 to Aug 14, with Dr. Lee, Dr. Patel, Dr. Gomez, and 2 more</p>
         </div>
-        <ol class="legend">
+          <ol class="legend">
           <li><span class="num">1</span><span><b>One sentence per theme</b>, scannable in seconds</span></li>
           <li><span class="num">2</span><span><b>Evidence on demand</b>, excerpts from colleagues' notes</span></li>
           <li><span class="num">3</span><span><b>Every claim has a source</b> that opens the original note, highlighted</span></li>
           <li><span class="num">4</span><span><b>Coverage footer</b> shows what was summarized, or says when notes are too few</span></li>
         </ol>
+        </div>
         <p class="fine">Illustrative mockup. Names, dates, and content are invented.</p>
 
-        <h3>Accuracy: six guardrails against hallucination</h3>
-        <div class="noted">
-          <div><p>I specified six requirements for engineering. Each one closes a different way an AI summary can go wrong.</p></div>
-          <div class="note">
-            <svg class="arr" viewBox="0 0 80 40" style="transform:rotate(-2deg)" aria-hidden="true"><path d="M76 22 C 70 14, 64 30, 57 21 C 51 13, 45 29, 38 20 C 32 13, 26 25, 18 21 L 7 19" stroke-width="2.5"/><path d="M7 19 L 15 12 M7 19 C 10 22, 13 25, 16 28" stroke-width="2.5"/></svg>
-            <span class="hand">no source, no theme</span>
-          </div>
-        </div>
-        <div class="tbl-wrap">
-          <table>
-            <thead><tr><th>Guardrail</th><th>What it does</th><th>Risk it closes</th></tr></thead>
-            <tbody>
-              <tr><td>Retrieval-grounded generation</td><td>The model sees only the cleared notes for that HCO and lookback window, nothing else</td><td>Outside knowledge or other accounts leaking in</td></tr>
-              <tr><td>Citation-required output</td><td>Every theme carries the IDs of its source notes; themes without citations are discarded</td><td>Invented themes</td></tr>
-              <tr><td>Verbatim evidence</td><td>Excerpts are copied from the notes, not generated, and a check confirms each one exists in its source</td><td>Fabricated quotes</td></tr>
-              <tr><td>Structured output</td><td>A fixed format of theme, evidence, and note IDs instead of free prose</td><td>Summaries drifting into advice</td></tr>
-              <tr><td>Low temperature</td><td>Minimal creative variation in generation</td><td>Inconsistent or embellished summaries</td></tr>
-              <tr><td>Minimum-evidence threshold</td><td>Fewer than three notes returns "not enough history" instead of themes</td><td>Guessing from thin data</td></tr>
-            </tbody>
-          </table>
-        </div>
-
-        <h3>System: fast, consistent, affordable</h3>
-        <div class="row">
-          <p><span class="label">Summarization strategy.</span> Context length was not a constraint, even at a one-year lookback, so the summary could cover whatever window a rep chose.</p>
-          <p><span class="label">Freshness and speed.</span> The tech lead confirmed generation was fast, so summaries are created when a rep first opens an HCO page, then stored and reused. Reps see the same summary each time they return, which builds trust, and the product saves tokens and load time.</p>
-          <p><span class="label">Model choice.</span> The summary runs on the model the product already used, rather than introducing a new one.</p>
-        </div>
-
-        <h3>Quality: how I'd evaluate it</h3>
-        <div class="row">
-          <p>The internship ended before evaluation could run, so I scoped an evaluation plan for the team to use before launch. It tests the summary against leadership's core rule as well as for accuracy.</p>
-        </div>
-        <div class="tbl-wrap">
-          <table>
-            <thead><tr><th>Check</th><th>Question it answers</th><th>How</th></tr></thead>
-            <tbody>
-              <tr><td>Faithfulness</td><td>Is every theme supported by the notes it cites?</td><td>Reviewers check sampled summaries line by line against their source notes</td></tr>
-              <tr><td>Coverage</td><td>Did the summary miss anything important?</td><td>Reviewers read all notes for sampled HCOs and compare them with the themes</td></tr>
-              <tr><td>Neutrality</td><td>Does it report without advising?</td><td>Reviewers flag any recommendation or opinion language</td></tr>
-              <tr><td>Citation integrity</td><td>Do cited note IDs and excerpts match real notes?</td><td>Logged automatically from the pipeline's quote check</td></tr>
-              <tr><td>Edge cases</td><td>Does it hold up on thin or long histories?</td><td>A test set with fewer than three notes, one-year windows, and busy vs. quiet brands</td></tr>
-              <tr><td>Real-world value</td><td>Does it actually help reps?</td><td>Pilot metrics: prep time, source-open rate, adoption</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="row">
-          <p>Faithfulness and neutrality are the launch gates. A summary that invents a theme or offers advice breaks the one rule leadership set, so it would block launch regardless of how useful reps found it.</p>
-          <p class="fine">Proposed plan; not yet run.</p>
+        <h3>Accuracy: three guardrails against LLM hallucination</h3>
+        <div class="nv2-rules">
+          <div class="nv2-rule-card"><span class="nv2-ri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2z"></path><path d="M22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"></path></svg></span><b>Retrieval grounding (RAG)</b><p>Reads only cleared notes from this hospital, in the time window the rep picked</p></div>
+          <div class="nv2-rule-card"><span class="nv2-ri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h5v5c0 3-1.6 5-4.5 6"></path><path d="M14 7h5v5c0 3-1.6 5-4.5 6"></path></svg></span><b>Cited, constrained output</b><ul><li><span><strong>Citations:</strong> every theme links to its notes</span></li><li><span><strong>Verbatim check:</strong> quotes must match the note word for word</span></li><li><span><strong>Structured output, low temperature:</strong> no room for advice or flourishes</span></li></ul></div>
+          <div class="nv2-rule-card"><span class="nv2-ri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"></path><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"></path></svg></span><b>Low-evidence fallback</b><p>With fewer than 3 notes, it says “Not enough history yet” instead of guessing</p></div>
         </div>
       </section>
 
       <section id="calls">
-        <h2>Three product calls that shaped the MVP</h2>
+        <div class="noted shead"><div><p class="kicker">Product calls</p><h2>Four calls that shaped the MVP</h2></div><div class="sk"><p>Skills shown</p><ul class="skill-chips"><li>Stakeholder management</li><li>Prioritization</li><li>Trade-off analysis</li></ul></div></div>
+        <article class="call">
+          <span class="nv2-callk">Call 1 · Pushing back on a must-have</span>
+          <h3>I kept AI-written next steps out of the MVP</h3>
+          <div class="nv2-step"><small>The request</small>Add an AI-written “Next steps” section to every summary</div>
+          <p class="nv2-sub nv2-case">My case</p>
+          <ol class="nv2-rounds">
+            <li><span class="nv2-n">1</span><div><b>Trends beat the latest visit</b><small>Reps and their team leaders wanted patterns across visits, not a recap of the last one</small></div></li>
+            <li><span class="nv2-n">2</span><div><b>Little to summarize</b><small>Very few notes include next steps</small></div></li>
+            <li><span class="nv2-n">3</span><div><b>No advice from the AI</b><small>Writing next steps means suggesting actions; the summary should only report what colleagues already said</small></div></li>
+          </ol>
+          <p class="nv2-result"><b>Result:</b> the MVP reports recurring themes only and never suggests actions</p>
+        </article>
 
         <div class="noted">
           <article class="call">
-            <h3>Reps asked for everything</h3>
-            <div class="beats">
-              <div><span class="beat">The problem</span><p>Interviews surfaced three needs. The loudest, BI integration, was also the hardest.</p></div>
-              <div><span class="beat">My call</span><p>Score each need on feasibility, user value, and business value. Ship one.</p></div>
-              <div><span class="beat">The result</span><p>Organization-level themes became the MVP. The other two became phases 2 and 3.</p></div>
-            </div>
+            <span class="nv2-callk">Call 2 · Prioritization</span>
+            <h3>Reps asked for everything. I scoped one</h3>
             <div class="score" role="table" aria-label="How each need scored">
               <div class="score-row score-head" role="row"><span role="columnheader">Need</span><span role="columnheader">Feasible</span><span role="columnheader">User value</span><span role="columnheader">Business value</span><span role="columnheader"></span></div>
-              <div class="score-row" role="row"><span role="cell">Recurring themes across an HCO</span><span role="cell" class="dots" aria-label="High"><i></i><i></i><i></i></span><span role="cell" class="dots" aria-label="High"><i></i><i></i><i></i></span><span role="cell" class="dots" aria-label="High"><i></i><i></i><i></i></span><span role="cell"><b class="pill pick">MVP</b></span></div>
+              <div class="score-row" role="row"><span role="cell">Recurring themes across a hospital</span><span role="cell" class="dots" aria-label="High"><i></i><i></i><i></i></span><span role="cell" class="dots" aria-label="High"><i></i><i></i><i></i></span><span role="cell" class="dots" aria-label="High"><i></i><i></i><i></i></span><span role="cell"><b class="pill pick">MVP</b></span></div>
               <div class="score-row" role="row"><span role="cell">Account handoff summaries</span><span role="cell" class="dots" aria-label="Medium"><i></i><i></i><i class="o"></i></span><span role="cell" class="dots" aria-label="Medium"><i></i><i></i><i class="o"></i></span><span role="cell" class="dots" aria-label="Medium"><i></i><i></i><i class="o"></i></span><span role="cell"><b class="pill">Phase 2</b></span></div>
               <div class="score-row" role="row"><span role="cell">BI platform integration</span><span role="cell" class="dots" aria-label="Low"><i></i><i class="o"></i><i class="o"></i></span><span role="cell" class="dots" aria-label="Medium to high"><i></i><i></i><i class="h"></i></span><span role="cell" class="dots" aria-label="Low"><i></i><i class="o"></i><i class="o"></i></span><span role="cell"><b class="pill">Phase 3</b></span></div>
             </div>
-            <details class="more">
-              <summary>What reps said, and why each rating</summary>
-              <blockquote>
-                <p><b>Recurring themes:</b> "I want to see what my colleagues have been hearing across the whole organization."</p>
-                <p><b>Account handoff:</b> "When I take over an account, I need to pick up where the last rep left off."</p>
-                <p><b>BI integration:</b> "My notes and my sales numbers live in different systems."</p>
-                <cite>Paraphrased from interviews with five reps</cite>
-              </blockquote>
-              <p>BI integration needed data agreements with several platform teams, went beyond leadership's focus on free text, and depended on the summary existing first. Handoffs were valuable but infrequent. Ratings are recreated from memory and were validated with leadership.</p>
-            </details>
+            <p class="nv2-cap">Phases 2 and 3 both build on the MVP summary, so it had to come first.</p>
           </article>
           <div class="note">
             <svg class="arr" viewBox="0 0 80 48" style="transform:rotate(5deg)" aria-hidden="true"><path d="M66 4 C 76 18, 66 34, 44 39 C 32 42, 20 41, 8 36" stroke-width="2.2"/><path d="M8 36 C 12 32, 15 29, 17 26 M8 36 C 12 39, 16 42, 19 45" stroke-width="2.2"/></svg>
@@ -2848,63 +3023,76 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
         </div>
 
         <article class="call">
-          <h3>Engineering said the data couldn't support it</h3>
-          <div class="beats">
-            <div><span class="beat">The problem</span><p>Notes were stored by call ID only, with no date or HCO. My design needed a database rebuild.</p></div>
-            <div><span class="beat">My call</span><p>Join, don't rebuild. Veeva's call records already hold the date and HCO for every call ID.</p></div>
-            <div><span class="beat">The result</span><p>The MVP runs on the existing database, with none of the rework engineering flagged.</p></div>
-          </div>
-          <div class="join" aria-label="Our notes, keyed by call ID, joined with Veeva call records to get date and HCO">
+          <span class="nv2-callk">Call 3 · Technical trade-off</span>
+          <h3>Engineering said the data couldn’t support it. I proposed a join, not a rebuild</h3>
+          <div class="nv2-join" aria-label="Our notes, keyed by call ID, joined with Veeva call records to get date and hospital">
             <span class="chipbox">Our notes<small>call ID, text</small></span>
-            <span class="op">+</span>
-            <span class="chipbox">Veeva call records<small>call ID, date, HCO</small></span>
-            <span class="op">=</span>
-            <span class="chipbox on">Notes by HCO and date<small>no schema change</small></span>
+            <span class="op" aria-hidden="true">+</span>
+            <span class="chipbox">Call records<small>from Veeva, the sales CRM · call ID, date, hospital</small></span>
+            <span class="op" aria-hidden="true">=</span>
+            <span class="chipbox on">Notes by hospital and date<small>no database rebuild</small></span>
           </div>
         </article>
 
         <article class="call">
-          <h3>Reps couldn't agree how far back to look</h3>
-          <div class="beats">
-            <div><span class="beat">The problem</span><p>Busy brands need one to three months of history. Quiet brands can need a full year.</p></div>
-            <div><span class="beat">My call</span><p>Let reps choose: the last 3 calls, the last 3 months, or the last year.</p></div>
-            <div><span class="beat">The result</span><p>Instead of guessing a default, the MVP learns one from what reps pick.</p></div>
+          <span class="nv2-callk">Call 4 · User choice over a guessed default</span>
+          <h3>Reps couldn’t agree how far back to look. They choose</h3>
+          <div class="nv2-bars">
+            <div><div><strong>Brands with frequent visits</strong><span>1–3 months is enough</span></div><div class="nv2-track"><i style="width:25%"></i></div></div>
+            <div><div><strong>Brands with rare visits</strong><span>can need a full year</span></div><div class="nv2-track"><i class="soft" style="width:100%"></i></div></div>
           </div>
-          <blockquote class="short"><p>"For a quiet brand, I might go back a year just to find three visits."</p><cite>Field rep, paraphrased</cite></blockquote>
+          <div class="nv2-seg" aria-label="Lookback options in the MVP"><span>Last 3 calls</span><span class="on">Last 3 months</span><span>Last year</span></div>
+          <p class="nv2-cap">The MVP learns a default from what reps pick.</p>
         </article>
       </section>
 
-      <section id="roadmap">
-        <h2>Roadmap and handoff</h2>
-        <div class="row"><p>The roadmap sequences features by dependency, not just by rank: both later phases reuse the summary the MVP builds.</p></div>
-        <div class="road">
-          <div><small>MVP</small><b>HCO recurring themes</b><span>A summary across all HCPs in one organization. Reps choose the lookback: 3 calls, 3 months, or 1 year.</span></div>
-          <div><small>Phase 2</small><b>Account handoff</b><span>HCP- and HCO-level summaries so reps can pick up where a colleague left off.</span></div>
-          <div><small>Phase 3</small><b>BI platform integration</b><span>Free-text summaries joined with quantitative BI data in one place.</span></div>
+      <section id="outcome">
+        <div class="noted shead"><div><p class="kicker">Handoff and outcome</p><h2>Handed off, with a plan to prove it works</h2></div><div class="sk"><p>Skills shown</p><ul class="skill-chips"><li>User stories</li><li>Success metrics</li></ul></div></div>
+        <h3>What engineering got at handoff</h3>
+        <div class="nv2-kit">
+          <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h6"></path></svg><b>Prioritized backlog</b></div>
+          <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 8-8M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"></path></svg><b>User stories + acceptance criteria</b></div>
+          <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h6v4H4zM14 14h6v4h-6zM7 10v6h7"></path></svg><b>Technical data flow</b></div>
+          <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM5 9h14M10 9v11"></path></svg><b>Figma prototype of the hospital page</b></div>
+          <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M7 15v4M12 10v9M17 5v14"></path></svg><b>3-phase roadmap + success metrics</b></div>
         </div>
-        <div class="row">
-          <p style="margin-top:20px">At handoff, engineering received a prioritized backlog for the MVP and later phases, Apex user stories with acceptance criteria, a technical data flow, a Figma prototype of the summary on the HCO profile, and the three-phase roadmap with success metrics.</p>
-        </div>
-        <div class="story">
+        <details class="nv2-story">
+          <summary>See a sample user story with its 5 acceptance criteria</summary>
+          <div class="story">
           <p><b>As a</b> field rep preparing to visit a healthcare organization, <b>I want</b> a summary of recurring themes from my colleagues' recent notes there, <b>so that</b> I walk in knowing what has already been discussed.</p>
           <ul>
-            <li>Given I'm on an HCO profile, when I open the summary, then it covers cleared notes from every HCP in that HCO.</li>
+            <li>Given I'm on a hospital's profile, when I open the summary, then it covers cleared notes from every doctor at that hospital.</li>
             <li>Given I choose a lookback window, then only notes within that window are summarized.</li>
             <li>Given a theme is shown, when I expand it, then I see its supporting excerpts, each linking to the original note with the passage highlighted.</li>
             <li>Given fewer than three notes exist in the window, then the summary says there isn't enough history instead of generating themes.</li>
-            <li>Given any summary, then it lists the calls it drew on, with each call's date and HCP.</li>
+            <li>Given any summary, then it lists the calls it drew on, with each call's date and doctor.</li>
           </ul>
         </div>
-        <p class="fine row">A sample from the backlog, recreated in the format I used; the wording is illustrative.</p>
-      </section>
+          <p class="fine row">A sample from the backlog, recreated in the format I used; the wording is illustrative.</p>
+        </details>
 
-      <section id="outcome">
-        <h2>Outcome</h2>
-        <div class="row">
-          <p>Leadership approved the plan and adopted it as proposed, and engineering committed to building the MVP in Q4. The product lead estimates about $30M in benefit from time saved and better-quality interactions, including roughly 30% less time spent preparing for calls.</p>
-          <p><span class="label">How we'll know it worked:</span> call-prep time saved, measured in a pilot; the share of reps who open the summary before HCO visits; how often they open sources to verify a theme; and which lookback window they choose. Summary quality gets checked by human review against the source notes. The guardrail is that reps keep writing notes at the same rate, because summaries are only as good as the notes behind them.</p>
-          <p style="margin-top:32px"><a class="btn btn-ghost" href="#/work">Back to work</a></p>
+        <h3>How we’ll know it works <span class="nv2-tag">Proposed, not yet run</span></h3>
+        <p class="nv2-sub">Before launch</p>
+        <div class="nv2-gates">
+          <div class="nv2-gate"><small>Launch gate</small><b>Faithfulness</b><span>Every theme is supported by the notes it cites</span></div>
+          <div class="nv2-gate"><small>Launch gate</small><b>Neutrality</b><span>It reports without advising</span></div>
         </div>
+        <p class="fine">Also scored: coverage, citation integrity, and edge cases like thin or very long histories.</p>
+        <p class="nv2-sub">During the pilot</p>
+        <div class="nv2-metrics">
+          <div><small>Time</small><b>Call-prep time saved</b></div>
+          <div><small>Adoption</small><b>Reps who open it before hospital visits</b></div>
+          <div><small>Trust</small><b>How often reps open sources</b></div>
+          <div><small>Learning</small><b>Which lookback reps choose</b></div>
+        </div>
+        <div class="nv2-guardrail"><strong>Guardrail metric</strong><span>Reps keep writing notes at the same rate, because summaries are only as good as the notes behind them.</span></div>
+        <h3>With more time, I would</h3>
+        <div class="nv2-reflect">
+          <div><b>Test before handoff</b><span>Run the launch-gate checks on real notes before handoff, not after</span></div>
+          <div><b>Hear from quieter brands</b><span>Interview reps on brands with rare visits, where a year of history matters most</span></div>
+          <div><b>Measure the baseline</b><span>Time today’s call prep before the pilot, so savings are measured, not estimated</span></div>
+        </div>
+        <p style="margin-top:32px"><a class="btn btn-ghost" href="#/work">Back to work</a></p>
       </section>
     </div>
   </div>
@@ -3368,7 +3556,7 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
   function route(){
     var h = location.hash.replace(/^#\/?/, '');
     var key = 'home';
-    if (h === 'work') key = 'work';
+    if (h === 'work') key = 'home';
     else if (h === 'about') key = 'about';
     else if (h === 'resume') key = 'resume';
     else if (h === 'work/novartis') key = 'novartis';
@@ -3388,6 +3576,7 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
       page_path: h ? '/' + h : '/'
     });
     window.scrollTo(0,0);
+    if (h === 'work') { var sw = document.getElementById('showcase-title'); if (sw) sw.scrollIntoView({block:'start'}); }
   }
   window.addEventListener('hashchange', route);
   route();
@@ -3453,6 +3642,186 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
       links.forEach(function(l){ var el = document.getElementById(l.getAttribute('data-sec')); if (el) io.observe(el); });
     });
   }
+})();
+</script>
+<script>
+/* Interactive resume: skills with evidence, focus filter */
+(function(){
+  var root = document.querySelector('[data-page="resume"]');
+  if (!root) return;
+  var NOW = 2026 + 11 / 12;
+  function m(y, mo){ return y + (mo - 1) / 12; }
+
+  var E = [
+    { id:'novartis', group:'work', org:'Novartis', desc:'Global pharmaceutical company', loc:'Boston, MA', role:'AI Product Manager Intern', dates:'May 2026 – Aug 2026', metric:'$30M', metricLabel:'potential annual savings, product lead’s estimate', caseUrl:'#/work/novartis', bullets:[
+      { t:'Diagnosed pharmaceutical sales workflow inefficiencies through user interviews and workflow mapping for a Veeva CRM AI assistant serving 10,000+ reps, estimated by the product lead at $30M in potential annual savings.', l:['ai','product'], s:['User Interviews','Product Strategy'] },
+      { t:'Defined 11 MVP requirements by balancing leadership priorities, engineering constraints, and UX needs; secured leadership approval and engineering commitment.', l:['ai','product'], s:['MVP Definition','Trade-off Analysis','PRDs','User Stories','Acceptance Criteria','Figma'] },
+      { t:'Defined AI evaluation criteria and fallback workflows for 4 failure scenarios, applying groundedness, completeness, and compliance checks to specify when to withhold unreliable outputs or display error messages.', l:['ai'], s:['AI Evaluation','LLMs','RAG'] },
+      { t:'Facilitated Agile sprint planning, backlog refinement, reviews, and retrospectives using Jira and Confluence; coordinated with engineering to resolve data integration challenges and advance free-text after-call reporting to UAT.', l:['product'], s:['Agile/Scrum','Jira','Confluence','UAT'] },
+      { t:'Separately contributed to the strategic repositioning of an internal AI knowledge assistant for 1,000+ commercial managers following build-vs-buy analysis against a Microsoft solution; presented an interim roadmap that generated 4 cross-team collaboration requests.', l:['ai','product'], s:['Product Strategy','Roadmap Development','Trade-off Analysis'] }
+    ]},
+    { id:'umich', group:'work', org:'University of Michigan', desc:'Healthcare data analytics', loc:'Ann Arbor, MI', role:'Data Analyst Intern', dates:'Apr 2026 – Aug 2026', metric:'800K+', metricLabel:'infants analyzed across 300M+ Medicaid claims', caseUrl:'#/work/hepc', bullets:[
+      { t:'Analyzed 300M+ Medicaid claims covering 800K+ infants using SQL and R, identifying declines in hepatitis C antibody and RNA testing; presented findings visualized in Tableau to research leadership and healthcare policymakers to inform an upcoming research publication.', l:['data'], s:['SQL','Tableau','Power BI'] }
+    ]},
+    { id:'instructure', group:'work', org:'Instructure', desc:'SaaS, Canvas LMS', loc:'Ann Arbor, MI', role:'SaaS Product Manager Intern', dates:'Aug 2025 – Dec 2025', metric:'2 of 4', metricLabel:'growth initiatives advanced to initial testing', caseUrl:'#/work/instructure', bullets:[
+      { t:'Identified underserved community colleges as a growth opportunity through 20+ external stakeholder interviews and competitive analysis, uncovering unmet career-support needs and adoption barriers.', l:['product'], s:['User Interviews','Competitive Analysis'] },
+      { t:'Prioritized 4 product growth initiatives based on user impact, feasibility, and adoption barriers; defined success metrics and presented recommendations to leadership, aligning stakeholders and advancing 2 initiatives to initial testing.', l:['product','data'], s:['Feature Prioritization','KPI Definition','Product Metrics','Product Strategy','Excel'] }
+    ]},
+    { id:'xinhua', group:'work', org:'Xinhua Control Technology Group', desc:'Industrial automation SaaS', loc:'Shanghai, China', role:'Product Manager Intern', dates:'Dec 2023 – Mar 2024', metric:'50%', metricLabel:'less manufacturing decision-making time', bullets:[
+      { t:'Integrated optimization algorithms into a low-code SaaS platform spanning 30+ industrial modules, reducing manufacturing decision-making time by 50%.', l:['product','data'], s:[] },
+      { t:'Coordinated UX, data, and engineering teams through product demos and design reviews, achieving 95% adoption of proposed module improvements.', l:['product'], s:[] }
+    ]},
+    { id:'musicsprout', group:'project', org:'Music Sprout', desc:'Health tech product', loc:'', role:'Founder & Product Lead', dates:'Aug 2026 – Present', metric:'85%', metricLabel:'task completion with ~20 target users', caseUrl:'#/work/root', bullets:[
+      { t:'Founded and led a 5-person cross-functional team, managing product discovery, prioritization, and prototype development for a music student wellness app.', l:['product'], s:['Feature Prioritization'] },
+      { t:'Pivoted product strategy from general wellness to practice-related procrastination based on 100+ survey responses, ~10 interviews, and competitive research.', l:['product','data'], s:['Product Strategy','User Interviews','Competitive Analysis'] },
+      { t:'Iterated on prototypes using Claude Code and feedback from ~20 target users, achieving 85% task completion and ~80% reporting improved ability to resume practice.', l:['ai','product'], s:['Claude Code','Usability Testing','A/B Testing'] },
+      { t:'Developed a university-focused B2B go-to-market strategy through market research and interviews with campus wellness stakeholders to evaluate institutional demand.', l:['product'], s:['Product Strategy','User Interviews'] }
+    ]},
+    { id:'wayfinder', group:'project', org:'Wayfinder', desc:'AI road-trip planning prototype', loc:'', role:'AI Product Developer', dates:'Oct 2026 – Present', metric:'−43%', metricLabel:'AI token usage, plus 47% lower response latency', bullets:[
+      { t:'Built a two-model AI planning system using Python, FastAPI, and Anthropic APIs; integrated Mapbox and NPS APIs to ground itineraries in real-world driving times, locations, and park alerts.', l:['ai','data'], s:['Anthropic API','Python','AI Agents','REST APIs','LLMs'] },
+      { t:'Implemented deterministic constraint checks, AI fallback handling, and regression tests to detect infeasible itineraries and flag unverified recommendations.', l:['ai','data'], s:['AI Evaluation'] },
+      { t:'Reduced AI token usage by 43% and response latency by 47% through structured JSON outputs and optimized model orchestration.', l:['ai','data'], s:['Prompt Engineering','LLMs'] }
+    ]},
+    { id:'youtube', group:'project', org:'YouTube Digest', desc:'AI video learning Chrome extension', loc:'', role:'Product Developer', dates:'Sep 2026', bullets:[
+      { t:'Built an AI-powered Chrome extension with DeepSeek for transcript-grounded Q&A and timestamped note-taking; integrated Google Drive API and OAuth for note export.', l:['ai','data'], s:['DeepSeek','LLMs','JavaScript','REST APIs','Google Cloud'] }
+    ]},
+    { id:'workspace', group:'project', org:'Workspace Optimizer', desc:'Google Drive management SaaS', loc:'', role:'Product Manager & Full-Stack Developer', dates:'Jan 2026 – May 2026', metric:'~70%', metricLabel:'less administrative task time', bullets:[
+      { t:'Analyzed client onboarding and offboarding workflows to prioritize bulk permission-management features; reduced administrative task time by ~70% through iterative user testing.', l:['product'], s:['Feature Prioritization','Usability Testing'] },
+      { t:'Built a web app integrating Google Drive APIs and Supabase PostgreSQL for bulk file operations; implemented OAuth authentication, confirmation workflows, and API throttling to improve reliability.', l:['data'], s:['REST APIs','SQL','Google Cloud','AWS'] }
+    ]}
+  ];
+
+  var GROUPS = [
+    ['Product management', ['Product Strategy','Roadmap Development','PRDs','MVP Definition','Feature Prioritization','Trade-off Analysis','User Stories','Acceptance Criteria','Agile/Scrum','UAT','Jira','Confluence']],
+    ['AI & technical', ['LLMs','RAG','AI Agents','AI Evaluation','Prompt Engineering','Claude Code','Anthropic API','DeepSeek','Python','SQL','JavaScript','REST APIs','AWS','Google Cloud']],
+    ['Research & analytics', ['User Interviews','Competitive Analysis','Usability Testing','Product Metrics','KPI Definition','A/B Testing','Tableau','Power BI','Excel','Figma']]
+  ];
+  var LENSES = [['all','Everything'],['ai','AI product'],['product','Product & strategy'],['data','Data & technical']];
+  var state = { lens:'all', skill:null };
+
+  function el(tag, cls, text){ var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+  function inLens(b){ return state.lens === 'all' || b.l.indexOf(state.lens) >= 0; }
+  function uses(b, sk){ return !!sk && b.s.indexOf(sk) >= 0; }
+  function roleCount(sk){ return E.filter(function(e){ return e.bullets.some(function(b){ return uses(b, sk); }); }).length; }
+
+  // skills (built once; state is shown through aria-pressed)
+  var groupsBox = root.querySelector('[data-rz-groups]');
+  var chips = [];
+  GROUPS.forEach(function(g){
+    var wrap = el('div', 'rz-group');
+    wrap.appendChild(el('div', 'rz-gtitle', g[0]));
+    var row = el('div', 'rz-chips');
+    g[1].forEach(function(sk){
+      var n = roleCount(sk);
+      if (!n) { row.appendChild(el('span', 'rz-chip is-plain', sk)); return; }
+      var b = el('button', 'rz-chip', sk);
+      b.type = 'button';
+      b.setAttribute('aria-pressed', 'false');
+      b.setAttribute('aria-controls', 'rz-evidence');
+      var c = el('span', null, String(n)); c.setAttribute('aria-label', n + (n === 1 ? ' role' : ' roles'));
+      b.appendChild(c);
+      b.addEventListener('click', function(){ state.skill = state.skill === sk ? null : sk; render(); });
+      chips.push({ btn:b, skill:sk });
+      row.appendChild(b);
+    });
+    wrap.appendChild(row);
+    groupsBox.appendChild(wrap);
+  });
+
+  // focus filter
+  var lensBox = root.querySelector('[data-rz-lenses]');
+  var lensBtns = LENSES.map(function(x){
+    var b = el('button', 'rz-lens', x[1]);
+    b.type = 'button';
+    b.addEventListener('click', function(){ state.lens = x[0]; render(); });
+    lensBox.appendChild(b);
+    return { btn:b, key:x[0] };
+  });
+
+  var evBox = root.querySelector('[data-rz-evidence]');
+  evBox.id = 'rz-evidence';
+  var workBox = root.querySelector('[data-rz-work]');
+  var projBox = root.querySelector('[data-rz-projects]');
+  var countBox = root.querySelector('[data-rz-count]');
+
+  function entryNode(e){
+    var sk = state.skill;
+    var touches = !sk || e.bullets.some(function(b){ return uses(b, sk); });
+    var art = el('article', 'rz-entry' + (touches ? '' : ' is-dim'));
+    art.id = 'exp-' + e.id;
+    var main = el('div', 'rz-main');
+    var org = el('div', 'rz-org');
+    org.appendChild(el('h3', null, e.org));
+    org.appendChild(el('span', null, e.desc + (e.loc ? ' · ' + e.loc : '')));
+    main.appendChild(org);
+    var role = el('p', 'rz-role', e.role + ' ');
+    role.appendChild(el('span', null, '· ' + e.dates));
+    main.appendChild(role);
+    var ul = el('ul', 'rz-bullets');
+    e.bullets.filter(inLens).forEach(function(b){
+      var hit = uses(b, sk);
+      ul.appendChild(el('li', hit ? 'is-hit' : (sk ? 'is-dim' : null), b.t));
+    });
+    main.appendChild(ul);
+    if (e.caseUrl) { var a = el('a', 'rz-case', 'Read the case study →'); a.href = e.caseUrl; main.appendChild(a); }
+    art.appendChild(main);
+    if (e.metric) {
+      var mx = el('div', 'rz-metric');
+      mx.appendChild(el('b', null, e.metric));
+      mx.appendChild(el('span', null, e.metricLabel));
+      art.appendChild(mx);
+    }
+    return art;
+  }
+
+  function render(){
+    chips.forEach(function(c){ c.btn.setAttribute('aria-pressed', state.skill === c.skill ? 'true' : 'false'); });
+    lensBtns.forEach(function(l){ l.btn.setAttribute('aria-pressed', state.lens === l.key ? 'true' : 'false'); });
+
+    evBox.textContent = '';
+    if (state.skill) {
+      var sk = state.skill;
+      var orgs = E.filter(function(e){ return e.bullets.some(function(b){ return uses(b, sk); }); }).map(function(e){ return e.org; });
+      var top = el('div', 'rz-ev-top');
+      var label = el('span');
+      label.appendChild(el('strong', null, sk));
+      label.appendChild(document.createTextNode(', used in ' + orgs.join(', ')));
+      top.appendChild(label);
+      var close = el('button', 'rz-ghost', 'Close'); close.type = 'button';
+      close.addEventListener('click', function(){
+        var back = chips.filter(function(c){ return c.skill === state.skill; })[0];
+        state.skill = null; render();
+        if (back) back.btn.focus();
+      });
+      top.appendChild(close);
+      evBox.appendChild(top);
+      var list = el('ul', 'rz-ev-list');
+      E.forEach(function(e){
+        e.bullets.forEach(function(b){
+          if (!uses(b, sk)) return;
+          var li = el('li');
+          li.appendChild(el('small', null, e.org + ' · ' + e.role));
+          li.appendChild(document.createTextNode(b.t));
+          list.appendChild(li);
+        });
+      });
+      evBox.appendChild(list);
+      evBox.hidden = false;
+    } else {
+      evBox.hidden = true;
+    }
+
+    workBox.textContent = ''; projBox.textContent = '';
+    E.forEach(function(e){
+      if (!e.bullets.some(inLens)) return;
+      (e.group === 'work' ? workBox : projBox).appendChild(entryNode(e));
+    });
+    var total = 0, shown = 0;
+    E.forEach(function(e){ total += e.bullets.length; shown += e.bullets.filter(inLens).length; });
+    var lensName = LENSES.filter(function(x){ return x[0] === state.lens; })[0][1];
+    countBox.textContent = state.lens === 'all' ? 'All ' + total + ' highlights' : shown + ' of ' + total + ' highlights · ' + lensName;
+  }
+  render();
 })();
 </script>
 </body>
