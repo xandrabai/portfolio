@@ -1764,6 +1764,208 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
 .nv2-guardrail{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline;max-width:948px;margin-top:10px;padding:14px 18px;border-radius:14px;background:#FFF3DC;color:#5a3a00;font-size:15px}
 @media (max-width:900px){.nv2-kit{grid-template-columns:repeat(2,minmax(0,1fr))}.nv2-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.nv2-stats,.nv2-gates,.nv2-fit,.nv2-kit{grid-template-columns:minmax(0,1fr)}.nv2-rule{align-items:flex-start}}
+
+/* ===== Instructure case: 30-second scan (Dec 2026) ===== */
+[data-page="instructure"] .kicker{font-family:var(--head);font-size:clamp(28px,3vw,36px);font-weight:700;line-height:1.08;letter-spacing:-.02em;text-transform:none;margin:0 0 4px}
+[data-page="instructure"] .cs-main section{padding-top:72px}
+[data-page="instructure"] .cs-main .cs-hero{padding-top:64px}
+[data-page="instructure"] .cs-hero h1{font-size:clamp(38px,4.8vw,62px);max-width:900px;text-wrap:balance}
+[data-page="instructure"] .cs-main h2{text-wrap:balance}
+[data-page="instructure"] .cs-main h2 + div{margin-top:22px}
+.ic-opp{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:14px;margin-top:22px}
+.ic-call{background:var(--hl);border-radius:16px;padding:24px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.ic-call small{font-size:15px;font-weight:700;letter-spacing:0}
+.ic-call b{font-family:var(--head);font-size:24px;line-height:1.22;letter-spacing:-.01em}
+.ic-t{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0;font-size:16px;line-height:1.3;margin-top:18px}
+.ic-t th,.ic-t td{padding:14px 12px;text-align:left;font-weight:400;border-bottom:1px solid var(--line);vertical-align:middle}
+.ic-t thead th{font-size:14px;font-weight:600;color:var(--quiet);vertical-align:bottom;border-bottom:1.5px solid var(--ink)}
+.ic-t .on{background:var(--hl);color:var(--ink)}
+.ic-t tbody th.on{font-weight:700}
+.ic-seg tbody th.on{border-radius:10px 0 0 10px}.ic-seg tbody td.on:last-child{border-radius:0 10px 10px 0}
+.ic-t .pill{background:var(--paper);color:var(--ink);white-space:nowrap}
+.ic-t .dots i{width:12px;height:12px}
+.ic-t .on .dots i.o{box-shadow:inset 0 0 0 1.5px var(--marigold)}
+.ic-nm{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.ic-hd{display:flex;flex-direction:column;align-items:flex-start;gap:8px;color:var(--ink);font-family:var(--head);font-size:16px;line-height:1.2}
+.ic-pri thead th:last-child .pill{background:var(--lavender)}
+.ic-pri thead th.on{border-radius:10px 10px 0 0}
+.ic-pri tbody th{font-weight:600}
+.ic-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.ic-people{display:grid;grid-template-columns:2.2fr 1fr 1fr 1.15fr;gap:12px;margin-top:18px}
+.ic-grp{background:var(--lilac);border-radius:16px;padding:20px 16px 18px;display:flex;flex-direction:column}
+.ic-grp.on{background:var(--hl)}
+.ic-pp{display:flex;gap:8px;height:46px;margin-bottom:14px}
+.ic-pp svg{width:32px;height:46px;fill:var(--pen);flex:0 1 32px;min-width:0}
+.ic-grp b{font-family:var(--head);font-size:30px;font-weight:800;line-height:1}
+.ic-grp span{font-size:15px;line-height:1.3;margin-top:6px;overflow-wrap:break-word}
+.ic-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.ic-ins,.ic-sol{border-radius:16px;padding:22px 20px;background:var(--lilac);display:flex;flex-direction:column;align-items:flex-start}
+.ic-n{display:inline-grid;place-items:center;flex:none;width:30px;height:30px;border-radius:50%;background:var(--pen);color:var(--paper);font-family:var(--head);font-weight:700;font-size:16px;line-height:1}
+.cs-main .ic-3 h3{font-size:20px;line-height:1.22;letter-spacing:-.01em;margin:14px 0 8px}
+.ic-ins p,.ic-sol p{font-size:15.5px;line-height:1.45;margin:0;color:var(--quiet)}
+.ic-ins .ic-so{margin-top:auto;padding-top:16px;color:var(--ink);font-weight:700}
+.ic-so span{display:block;font-size:14px;letter-spacing:0;color:var(--pen)}
+.ic-sol{background:var(--paper);box-shadow:inset 0 0 0 1.5px var(--lavender)}
+.ic-sol.on{background:var(--hl);box-shadow:none}
+.ic-sol.on p{color:var(--ink)}
+.ic-sol.on .pill{background:var(--paper)}
+.ic-sol .ic-for{margin-top:auto;padding-top:18px;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--ink)}
+.ic-for .ic-n{width:24px;height:24px;font-size:13.5px}
+.ic-src{margin:14px 0 0}
+.ic-lead div,.ic-learn div{background:var(--lilac);border-radius:16px;padding:20px}
+.ic-lead b,.ic-learn b{display:block;font-family:var(--head);font-size:20px;line-height:1.2;margin-bottom:4px}
+.ic-lead span,.ic-learn span{display:block;font-size:15.5px;line-height:1.45;color:var(--quiet)}
+.ic-out{background:var(--hl);border-radius:16px;padding:26px 24px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.ic-out b,.ic-out i{font-family:var(--head);font-weight:700;font-style:normal;font-size:clamp(23px,2.6vw,30px);line-height:1.15;letter-spacing:-.02em}
+.ic-out span{flex-basis:100%;font-size:17px;line-height:1.45;margin-top:6px}
+.ic-learn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+@media (max-width:900px){.ic-opp,.ic-3,.ic-learn{grid-template-columns:minmax(0,1fr)}.ic-people{grid-template-columns:repeat(3,minmax(0,1fr))}.ic-grp.on{grid-column:1/-1}}
+@media (max-width:560px){
+  [data-page="instructure"] .cs-main section{padding-top:56px}
+  .ic-t th,.ic-t td{padding:12px 6px}.ic-t{font-size:14.5px}.ic-t thead th{font-size:12.5px}.ic-hd{font-size:14px}
+  .ic-t .dots{gap:3px}.ic-t .dots i{width:10px;height:10px}.ic-t .pill{padding:3px 7px;font-size:12px}
+  .ic-people{gap:8px}.ic-grp{padding:16px 10px}.ic-grp span{font-size:13px}
+  }
+[data-page="instructure"] .cs-main p,[data-page="instructure"] .cs-main span,[data-page="instructure"] .cs-main dd{text-wrap:pretty}
+@media (max-width:1180px){[data-page="instructure"] .noted>.note{margin-top:12px}}
+.ic-pen{color:var(--pen);display:block}
+@media (max-width:560px){[data-page="instructure"] .cs-hero h1{text-wrap:wrap}}
+[data-page="instructure"] .cs-main section:not(.cs-hero){margin-top:72px;padding-top:40px;border-top:1px solid var(--line)}
+[data-page="instructure"] .cs-main .ic-h h2{font-size:clamp(38px,4vw,50px);line-height:1.02;letter-spacing:-.03em;margin:0}
+.cs-main .ic-h .ic-take{font-family:var(--head);font-size:clamp(21px,2vw,25px);font-weight:500;line-height:1.28;letter-spacing:-.01em;color:var(--pen);margin:10px 0 0;text-wrap:balance}
+.ic-sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:34px 0 0;border-radius:18px;overflow:hidden;background:var(--lilac)}
+.ic-sum>div{padding:24px 24px 26px;position:relative}
+.ic-sum>div:nth-child(2),.ic-sum>div:nth-child(3){border-left:1px solid var(--lavender)}
+.ic-sum dt{font-size:15px;font-weight:600;color:var(--pen);margin-bottom:8px}
+.ic-sum dd{margin:0}
+.ic-sum dd b{display:block;font-family:var(--head);font-size:21px;font-weight:700;line-height:1.2;letter-spacing:-.01em;text-wrap:balance}
+.ic-sum dd span{display:block;font-size:15px;line-height:1.45;color:var(--quiet);margin-top:8px}
+.ic-sum .ic-pot{grid-column:1/-1;background:var(--hl);display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:4px 28px;padding:22px 24px}
+.ic-pot dt{grid-column:1/-1;color:var(--ink);margin:0}
+.ic-pot dd{display:contents}
+.ic-sum .ic-pot b{font-size:clamp(50px,5.4vw,68px);font-weight:800;line-height:1;letter-spacing:-.04em}
+.ic-sum .ic-pot dd span{font-size:19px;line-height:1.38;color:var(--ink);margin:0;max-width:600px}
+.ic-bars{margin:0;background:var(--lilac);border-radius:16px;padding:24px 24px 18px}
+.ic-bars .ic-ct{font-weight:600;font-size:15px;margin:0 0 18px}
+.ic-br{display:grid;grid-template-columns:166px minmax(0,1fr) 78px;gap:14px;align-items:center;font-size:15.5px;padding:7px 0}
+.ic-br>div{position:relative;height:38px}
+.ic-br>div::before{content:"";position:absolute;left:34.8%;top:-7px;bottom:-7px;width:1.5px;background:var(--o-strong)}
+.ic-br i{position:absolute;top:0;bottom:0;background:var(--o-strong);border-radius:0 8px 8px 0}
+.ic-br.neg i{border-radius:8px 0 0 8px;background:var(--ink)}
+.ic-br.on i{background:var(--pen)}
+.ic-br b{font-family:var(--head);font-size:21px;font-weight:700;text-align:right}
+.ic-br.on span{font-weight:700}.ic-br.on b{color:var(--pen);font-size:27px;font-weight:800;margin-left:-8px}
+.ic-bars .fine{font-size:13px;margin-top:14px}
+.cs-main .ic-sub{font-size:21px;margin:30px 0 0}
+.ic-sub+.ic-3{margin-top:12px}
+@media (max-width:900px){.ic-sum{grid-template-columns:minmax(0,1fr)}.ic-sum>div:nth-child(2),.ic-sum>div:nth-child(3){border-left:0;border-top:1px solid var(--lavender)}.ic-sum>div{padding:18px 20px}}
+@media (max-width:560px){[data-page="instructure"] .cs-main section:not(.cs-hero){margin-top:52px;padding-top:32px}.ic-sum .ic-pot{grid-template-columns:minmax(0,1fr)}.ic-sum .ic-pot dd span{font-size:17px}.ic-bars{padding:18px 16px 14px}.ic-br{grid-template-columns:minmax(0,1fr) 72px;gap:2px 12px}.ic-br span{grid-column:1/-1}.ic-br>div{height:26px}}
+.ic-fun{margin-top:26px;display:grid;gap:5px;text-align:center}
+.ic-fun>div{padding:18px 20%;background:var(--lavender);clip-path:polygon(0 0,100% 0,91% 100%,9% 100%)}
+.ic-fun>div:nth-child(2){margin:0 9.6%;padding:18px 12%;background:#CDBBF5;clip-path:polygon(0 0,100% 0,88.5% 100%,11.5% 100%)}
+.ic-fun>div:nth-child(3){margin:0 19.6%;padding:20px 8%;background:var(--pen);color:var(--paper);clip-path:none;border-radius:4px 4px 16px 16px}
+.ic-fun b{display:block;font-family:var(--head);font-size:20px;line-height:1.2}
+.ic-fun>div:nth-child(3) b{font-size:24px}
+.ic-fun span{display:block;font-size:15px;line-height:1.4;margin-top:3px}
+.ic-find>div{background:var(--lilac);border-radius:16px;padding:22px 20px}
+.ic-find>div.on{background:var(--hl)}
+.ic-find b{display:block;font-family:var(--head);font-size:34px;font-weight:800;line-height:1.05;letter-spacing:-.02em}
+.ic-find span{display:block;font-size:16px;line-height:1.4;margin-top:6px}
+.cs-main .ic-first{margin-top:24px}
+.ic-grp.on{background:var(--lilac)}
+.ic-people{margin-top:12px}
+@media (max-width:560px){.ic-fun>div,.ic-fun>div:nth-child(2){padding:14px 12%}.ic-fun>div:nth-child(2){margin:0 5%;clip-path:polygon(0 0,100% 0,94% 100%,6% 100%)}.ic-fun>div:nth-child(1){clip-path:polygon(0 0,100% 0,95.4% 100%,4.6% 100%)}.ic-fun>div:nth-child(3){margin:0 10.4%;padding:16px 4%}.ic-fun b{font-size:17px}.ic-fun>div:nth-child(3) b{font-size:19px}.ic-fun span{font-size:14px}}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ic-fun>div:nth-child(2){background:#4A3B66}}
+:root[data-theme="dark"] .ic-fun>div:nth-child(2){background:#4A3B66}
+.ic-h+.ic-out{margin-top:22px}
+.ic-gap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));position:relative;border-radius:18px;overflow:hidden;margin-top:24px}
+.ic-gap>div{padding:24px 30px 26px}
+.ic-gap .yes{background:var(--pen);color:var(--paper)}
+.ic-gap .no{background:var(--hl);color:var(--ink);padding-left:44px}
+.ic-gap p{font-size:16px;font-weight:600;margin:0 0 18px}
+.ic-gap .ic-pp{height:62px;gap:10px;margin:0 0 16px}
+.ic-gap .ic-pp svg{width:43px;height:62px;flex:0 1 43px}
+.ic-gap .yes svg{fill:var(--paper)}
+.ic-gap .no svg{fill:none;stroke:var(--ink);stroke-opacity:.45;stroke-width:1.4;stroke-dasharray:3 2.4;overflow:visible}
+.ic-gap b{display:block;font-family:var(--head);font-size:clamp(30px,3.2vw,42px);font-weight:800;line-height:1;letter-spacing:-.03em}
+.ic-gap>i{position:absolute;left:50%;top:50%;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;background:var(--paper);color:var(--ink);display:grid;place-items:center;font-family:var(--head);font-style:normal;font-weight:700;font-size:19px;z-index:1}
+.cs-main .ic-how{margin-top:40px}
+.ic-flow{margin-top:14px}
+.ic-src3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.ic-src3>div{border-radius:16px;box-shadow:inset 0 0 0 1.5px var(--lavender);padding:20px}
+.ic-vis{height:46px;margin-bottom:14px}
+.ic-vis>svg{display:block;height:46px;width:auto;max-width:100%}
+.ic-vis .ic-pp{gap:4px;margin:0}.ic-vis .ic-pp svg{width:30px;flex:0 1 30px}
+.ic-vis em{display:flex;gap:4px;flex:0 1 98px;min-width:0}.ic-vis .ic-pp em svg{fill:var(--o-strong)}
+[data-page="instructure"] .dc{fill:var(--paper);stroke:var(--pen);stroke-width:1.6}[data-page="instructure"] .dl{fill:none;stroke:var(--o-strong);stroke-width:2;stroke-linecap:round}
+[data-page="instructure"] .ck{fill:var(--pen)}[data-page="instructure"] .ct{fill:none;stroke:var(--paper);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}[data-page="instructure"] .cl{fill:none;stroke:var(--o-strong);stroke-width:4;stroke-linecap:round}
+.ic-src3 b{display:block;font-family:var(--head);font-size:21px;line-height:1.2}
+.ic-src3 span{display:block;font-size:14.5px;line-height:1.4;color:var(--quiet);margin-top:4px}
+.ic-arr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;height:34px}
+.ic-arr i{justify-self:center;width:2px;height:24px;margin-top:4px;background:var(--pen);position:relative}
+.ic-arr i::after{content:"";position:absolute;left:-4px;bottom:0;width:8px;height:8px;border:solid var(--pen);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.ic-wall{background:var(--lavender);border-radius:16px;padding:16px 0 14px;text-align:center}
+.ic-wall>b{font-family:var(--head);font-size:21px;line-height:1.2}
+.ic-wall>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:8px}
+.ic-wall svg{display:block;width:78%;margin:0 auto}
+.ic-out3{margin-top:0}
+@media (max-width:900px){.ic-src3{grid-template-columns:minmax(0,1fr);gap:8px}.ic-arr{grid-template-columns:minmax(0,1fr)}.ic-arr i:nth-child(n+2){display:none}.ic-wall svg{width:94%}.ic-wall>div{gap:0}}
+@media (max-width:560px){.ic-gap>div{padding:18px 16px 20px}.ic-gap .no{padding-left:26px}.ic-gap p{font-size:14px;line-height:1.35;min-height:38px;margin-bottom:12px}.ic-gap .ic-pp{gap:5px;height:44px}.ic-gap .ic-pp svg{height:44px}.ic-gap b{font-size:25px}.ic-gap>i{width:42px;height:42px;margin:-21px 0 0 -21px;font-size:15px}.ic-src3>div{padding:16px}}
+.ic-conv{position:relative;height:46px}
+.ic-conv svg{display:block;width:100%;height:44px}
+.ic-conv path{fill:none;stroke:var(--pen);stroke-width:2;vector-effect:non-scaling-stroke}
+.ic-conv i{position:absolute;left:50%;bottom:3px;margin-left:-5px;width:10px;height:10px;border:solid var(--pen);border-width:0 2px 2px 0;transform:rotate(45deg)}
+@media (max-width:900px){.ic-conv{height:34px}.ic-conv svg{display:none}.ic-conv::before{content:"";position:absolute;left:50%;margin-left:-1px;top:4px;width:2px;height:26px;background:var(--pen)}}
+@media (max-width:560px){.ic-gap .yes{padding-right:30px}.ic-gap .no{padding-left:32px;padding-right:12px}.ic-gap .ic-pp{gap:4px}.ic-gap>i{width:38px;height:38px;margin:-19px 0 0 -19px}}
+.ic-skl>div{border-radius:16px;box-shadow:inset 0 0 0 1.5px var(--lavender);padding:20px}
+.ic-skl b{display:block;font-family:var(--head);font-size:21px;line-height:1.2}
+.ic-skl span{display:block;font-size:15px;line-height:1.42;color:var(--quiet);margin-top:5px}
+[data-page="instructure"] .ln{stroke:var(--o-strong);stroke-width:3;fill:none}[data-page="instructure"] .lv{fill:var(--o-strong)}[data-page="instructure"] .wl{stroke:var(--paper);stroke-width:2.6;stroke-linecap:round;fill:none}
+.ic-yes{background:var(--hl);border-radius:18px;padding:28px 28px 26px}
+.ic-yes p{margin:0 0 18px;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px}
+.ic-yes p b{font-family:var(--head);font-size:clamp(34px,4vw,50px);font-weight:800;line-height:1.05;letter-spacing:-.03em}
+.ic-yes p span{font-size:18px;line-height:1.4}
+.ic-yes ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.ic-yes li{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;border-radius:12px;padding:14px 16px;font-family:var(--head);font-weight:700;font-size:17px;line-height:1.25;border:1.5px dashed rgba(42,24,56,.42)}
+.ic-yes li.y{background:var(--paper);border:1.5px solid transparent;flex-wrap:nowrap}
+.ic-yes li svg{width:24px;height:24px;flex:none}
+.ic-yes li span{font-family:var(--body);font-weight:400;font-size:14.5px}
+@media (max-width:900px){.ic-yes ul{grid-template-columns:minmax(0,1fr);gap:8px}.ic-yes{padding:22px 20px}}
+.ic-tag{display:inline-flex;align-items:center;gap:7px;padding:7px 15px 7px 10px;border-radius:999px;background:var(--pen);color:var(--paper);font-family:var(--head);font-size:16.5px;font-weight:600;line-height:1.2;letter-spacing:0;white-space:nowrap}
+.ic-tag svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
+.ic-sum{background:none;overflow:visible;border-radius:0;gap:38px 36px;margin-top:52px}
+.ic-sum>div,.ic-sum .ic-pot{border-radius:18px;padding:38px 22px 24px;background:var(--lilac)}
+.ic-sum>div:nth-child(2),.ic-sum>div:nth-child(3){border:0}
+.ic-sum dt{position:absolute;top:-17px;left:18px;margin:0}
+.ic-sum dd b{font-size:22px}
+.ic-sum>div:nth-child(-n+2)::after{content:"";position:absolute;right:-25px;top:50%;width:11px;height:11px;margin-top:-6px;border:solid var(--pen);border-width:3px 3px 0 0;transform:rotate(45deg)}
+.ic-sum .ic-pot{background:var(--hl);padding:34px 24px 24px}
+.ic-pot .ic-tag,.ic-call .ic-tag{background:var(--ink);color:var(--paper)}
+.ic-call{position:relative;padding-top:38px}
+.ic-call .ic-tag{position:absolute;top:-17px;left:18px}
+.ic-opp{margin-top:36px}
+.ic-ins .ic-so{padding-top:20px}
+.ic-so .ic-tag{display:inline-flex;font-size:14.5px;padding:5px 12px 5px 8px;gap:5px;color:var(--pen);background:var(--lavender);letter-spacing:0}
+.ic-so .ic-tag svg{width:17px;height:17px}
+.ic-so b{display:block;font-size:17px;line-height:1.3;margin-top:8px}
+[data-page="instructure"] .pill{border-radius:999px;padding:4px 12px;font-size:13.5px}
+[data-page="instructure"] .sk>p{font-size:14px;color:var(--ink)}
+@media (max-width:900px){.ic-sum{gap:42px 0}.ic-sum>div:nth-child(-n+2)::after{right:auto;left:50%;top:auto;bottom:-21px;margin:0 0 0 -6px;transform:rotate(135deg)}.ic-opp{gap:32px}}
+@media (max-width:560px){.ic-sum .ic-pot{padding:36px 20px 22px}[data-page="instructure"] .ic-t .pill{padding:3px 9px;font-size:12px}}
+.ic-sum{column-gap:30px}.ic-sum>div{padding-left:20px;padding-right:14px}.ic-sum dd b{font-size:20.5px}
+.ic-sum>div:nth-child(-n+2)::after{right:-21px}
+@media (max-width:900px){.ic-sum>div{padding-right:20px}.ic-sum dd b{font-size:22px}.ic-sum>div:nth-child(-n+2)::after{right:auto}}
+.ic-sum .ic-pot dt{grid-column:auto;left:18px}
+.ic-h>div:only-child{grid-column:1/-1}
+[data-page="instructure"] .ic-h>div:only-child .ic-take{text-wrap:pretty}
+.ic-gap .ic-pp{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;height:auto;max-width:246px}
+.ic-gap .ic-pp svg{width:100%;height:auto}
+.ic-gap b{font-size:clamp(38px,4.2vw,54px)}
+.ic-gap .no svg:first-child{fill:var(--ink);stroke:none}
+.ic-vis .ic-all{display:grid;grid-template-columns:repeat(8,17px);gap:0 6px;height:46px;align-content:space-between}
+.ic-vis .ic-all svg{width:15.5px;height:22px}
+.ic-vis .ic-all svg:nth-child(n+9){fill:var(--o-strong)}
+@media (max-width:560px){.ic-gap .ic-pp{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 8px;max-width:112px}.ic-gap b{font-size:32px}}
 </style>
 <script>
   window.va = window.va || function () {
@@ -2221,7 +2423,7 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
         <div>
           <p class="meta">Product Manager Intern, Instructure</p>
           <h3>Found a Canvas growth opportunity in a declining market</h3>
-          <p class="desc">Turned a shrinking core market into a growth opportunity: segmented users, ran 7 stakeholder interviews, prioritized ~10 ideas to 3, and presented to leadership.</p>
+          <p class="desc">Turned a shrinking core market into a growth opportunity: segmented users, ran 14 interviews, prioritized ~10 ideas to 3, and presented to leadership.</p>
           <div class="tags"><span class="tag">Growth strategy</span><span class="tag">User research</span><span class="tag">Prioritization</span></div>
           <a class="btn" href="#/work/instructure">Read the case study</a>
         </div>
@@ -2376,15 +2578,12 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
     <aside class="rail" aria-label="Case study sections">
       <a class="back" href="#/work">Back to work</a>
       <a href="#" data-sec="i-overview">Overview</a>
-      <a href="#" data-sec="i-skills">Core PM skills</a>
       <a href="#" data-sec="i-opp">Opportunity</a>
-      <a href="#" data-sec="i-seg">Segmentation</a>
-      <a href="#" data-sec="i-research">User research</a>
-      <a href="#" data-sec="i-insight">Synthesis</a>
+      <a href="#" data-sec="i-seg">Target user</a>
+      <a href="#" data-sec="i-research">Research and insights</a>
       <a href="#" data-sec="i-prio">Prioritization</a>
-      <a href="#" data-sec="i-recs">Recommendations</a>
-      <a href="#" data-sec="i-lead">Presenting</a>
-      <a href="#" data-sec="i-impact">Impact</a>
+      <a href="#" data-sec="i-recs">Solutions</a>
+      <a href="#" data-sec="i-impact">Leadership and impact</a>
     </aside>
 
     <div class="cs-main">
@@ -2393,259 +2592,116 @@ footer{margin-top:80px;border-top:1px solid var(--line)}
         <summary>Sections</summary>
         <nav aria-label="Case study sections">
           <a href="#" data-sec="i-overview">Overview</a>
-          <a href="#" data-sec="i-skills">Core PM skills</a>
           <a href="#" data-sec="i-opp">Opportunity</a>
-          <a href="#" data-sec="i-seg">Segmentation</a>
-          <a href="#" data-sec="i-research">User research</a>
-          <a href="#" data-sec="i-insight">Synthesis</a>
+          <a href="#" data-sec="i-seg">Target user</a>
+          <a href="#" data-sec="i-research">Research and insights</a>
           <a href="#" data-sec="i-prio">Prioritization</a>
-          <a href="#" data-sec="i-recs">Recommendations</a>
-          <a href="#" data-sec="i-lead">Presenting</a>
-          <a href="#" data-sec="i-impact">Impact</a>
+          <a href="#" data-sec="i-recs">Solutions</a>
+          <a href="#" data-sec="i-impact">Leadership and impact</a>
         </nav>
       </details>
 
-      <!-- OVERVIEW -->
       <section id="i-overview" class="cs-hero">
-        <p class="kicker">Product strategy · Growth</p>
-        <h1>Found a Canvas growth opportunity in a declining market. Leadership adopted 2 of my 3 solutions for the roadmap</h1>
-        <p class="cs-meta">Product Manager Intern, Instructure · Fall 2025</p>
-        <p class="cs-role">Owned the product work, from opportunity to recommendations. Also ran project management and presented to leadership.</p>
-        <dl class="brief">
-          <div><dt>Background &amp; problem</dt><dd>Four-year college enrollment is falling. That is Canvas's core market, and it called for a change in where Canvas grows.</dd></div>
-          <div><dt>What I did</dt><dd>Treated the decline as a product opportunity. I traced where the students behind the shrinking market are going, chose <span class="hl">community college students</span> as the target segment, and researched them.</dd></div>
-          <div class="res"><dt>Result</dt><dd>Based on my user research, segment analysis, prioritization and knowledge of today's Canvas, I recommended 3 strategic solutions and presented them to Instructure leadership. <strong>Leadership adopted 2 of the 3 for future roadmap consideration.</strong></dd></div>
+        <h1>Canvas’s core market is set to shrink. <span class="ic-pen">I found where it could grow next.</span></h1>
+        <p class="cs-meta">Product Manager Intern @ Instructure | Sep 2025 - Dec 2025 | Part Time</p>
+        <dl class="ic-sum">
+          <div><dt><span class="ic-tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 21 19.5H3zM12 10v4M12 16.8v.2"></path></svg>Problem</span></dt><dd><b>Four-year colleges will have fewer students to enroll</b><span>13% fewer high school graduates by 2041</span></dd></div>
+          <div><dt><span class="ic-tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM15.4 15.4 20.5 20.5"></path></svg>What I did</span></dt><dd><b>Found a student segment that is still growing</b><span>Scored 4 segments, chose community college students, ran 14 interviews</span></dd></div>
+          <div><dt><span class="ic-tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.6l4.6 4.6L19.4 7"></path></svg>Result</span></dt><dd><b>2 solutions for that segment adopted by leadership</b><span>Now up for future Canvas roadmap consideration</span></dd></div>
+          <div class="ic-pot"><dt><span class="ic-tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l5.5-6 4 3.6L20 7M14.6 7H20v5.4"></path></svg>Potential impact</span></dt><dd><b>5.8M</b><span>community college students these solutions could reach, in a market that is growing while the four-year pipeline shrinks</span></dd></div>
         </dl>
+        <p class="fine ic-src">Market data: WICHE, 2024; National Student Clearinghouse, 2026.</p>
       </section>
 
-      <!-- SKILLS -->
-      <section id="i-skills">
-        <h2>Core PM skills, with evidence</h2>
-        <div class="skills4 skills6">
-          <a href="#" data-sec="i-opp"><b>Opportunity identification</b><span>Turned a market decline into a growth opportunity.</span><em>See how ↓</em></a>
-          <a href="#" data-sec="i-seg"><b>User segmentation</b><span>Scored 4 segments and picked 1 target user.</span><em>See how ↓</em></a>
-          <a href="#" data-sec="i-research"><b>User research</b><span>7 interviews across 4 stakeholder groups.</span><em>See how ↓</em></a>
-          <a href="#" data-sec="i-insight"><b>Insight synthesis</b><span>3 insights backed by interviews and secondary research.</span><em>See how ↓</em></a>
-          <a href="#" data-sec="i-prio"><b>Prioritization</b><span>Scored ~10 ideas on 5 criteria and picked 3.</span><em>See how ↓</em></a>
-          <a href="#" data-sec="i-lead"><b>Executive communication</b><span>Presented the strategy to Instructure leadership.</span><em>See how ↓</em></a>
-        </div>
-      </section>
-
-      <!-- OPPORTUNITY -->
       <section id="i-opp">
-<div class="noted shead"><div><p class="kicker">01 · Opportunity</p><h2>I saw the opportunity hiding inside the decline</h2></div><div class="sk"><p>Skills shown</p><ul class="skill-chips"><li>Market research</li><li>Growth opportunity identification</li><li>Product strategy</li></ul></div></div>
-        <div class="opp">
-          <figure class="opp-chart">
-            <svg viewBox="0 0 640 260" role="img" aria-label="Illustrative trend: four-year enrollment declines, the current problem, while alternative pathways grow at the same time, the coexisting opportunity">
-              <line class="ax" x1="40" y1="210" x2="520" y2="210"/>
-              <line class="ax" x1="40" y1="24" x2="40" y2="210"/>
-              <line class="now" x1="520" y1="24" x2="520" y2="210"/>
-              <path class="l1" d="M40 60 C 200 68, 360 122, 520 164"/>
-              <path class="l2" d="M40 196 C 200 190, 360 132, 520 70"/>
-              <path class="shift" d="M440 144 L440 112"/>
-              <path class="shift" d="M434 119 L440 111 L446 119"/>
-              <text class="sh" x="440" y="172" text-anchor="middle">students shift</text>
-              <circle class="d1" cx="520" cy="164" r="6"/>
-              <circle class="d2" cx="520" cy="70" r="6"/>
-              <text class="tag1" x="532" y="160">Problem</text>
-              <text class="sub1" x="532" y="178">4-year enrollment ↓</text>
-              <text class="tag2" x="532" y="66">Opportunity</text>
-              <text class="sub2" x="532" y="84">alternative paths ↑</text>
-              <text class="tk2" x="40" y="234">Then</text>
-              <text class="tk2 b" x="520" y="234" text-anchor="middle">Now: both at once</text>
-            </svg>
-            <figcaption class="fine">Direction from desk research, not to scale. Drivers: rising costs, a shifting job market, AI changing which skills employers want.</figcaption>
+        <div class="noted shead ic-h"><div><h2>Opportunity</h2><p class="ic-take">Community colleges are growing twice as fast as public universities</p></div><div class="sk"><p>Skills shown</p><ul class="skill-chips"><li>Market research</li><li>Growth opportunity identification</li></ul></div></div>
+        <div class="ic-opp">
+          <figure class="ic-bars" role="img" aria-label="Change in undergraduate enrollment, fall 2024 to fall 2025: community colleges up 3.0 percent, public four-year up 1.4 percent, private nonprofit four-year down 1.6 percent">
+            <p class="ic-ct">Undergraduate enrollment, fall 2025 vs. 2024</p>
+            <div class="ic-br on"><span>Community colleges</span><div><i style="left:34.8%;width:65.2%"></i></div><b>+3.0%</b></div>
+            <div class="ic-br"><span>Public four-year</span><div><i style="left:34.8%;width:30.4%"></i></div><b>+1.4%</b></div>
+            <div class="ic-br neg"><span>Private four-year</span><div><i style="left:0;width:34.8%"></i></div><b>−1.6%</b></div>
+            <figcaption class="fine">Source: National Student Clearinghouse, Jan 2026. Private = nonprofit.</figcaption>
           </figure>
-          <div class="opp-side">
-            <div class="opp-card risk"><small>The current problem</small><b>Canvas's core market of four-year institutions is shrinking</b></div>
-            <div class="opp-card gain"><small>The coexisting opportunity</small><b>The students aren't disappearing. They're moving to alternative paths.</b></div>
-            <div class="opp-card mine"><small>My call</small><b>Follow the students: grow Canvas where the decline is going</b></div>
-          </div>
+          <div class="ic-call"><span class="ic-tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4M6 4.6h11.5l-2.6 4 2.6 4H6"></path></svg>My call</span><b>Follow the students. Grow Canvas where they are going.</b></div>
         </div>
       </section>
 
-      <!-- SEGMENTATION -->
       <section id="i-seg">
-<div class="noted shead"><div><p class="kicker">02 · Segmentation</p><h2>I scored 4 potential segments and narrowed to 1 target user</h2></div><div class="sk"><p>Skills shown</p><ul class="skill-chips"><li>User segmentation</li><li>Market research</li></ul></div></div>
-        <div class="funnel" aria-label="Scoping funnel">
-          <div class="fn"><b>All learners leaving high school</b><span>Our first framing. Too broad to research or design for.</span></div>
-          <div class="fn"><b>Learners on alternative pathways</b><span>Community college, vocational, bootcamps and online courses, direct to work</span></div>
-          <div class="fn on"><b>Target: community college students</b><span>Highest on all three criteria below</span></div>
+        <div class="noted shead ic-h"><div><h2>Target user</h2><p class="ic-take">Only community college students scored high on all 3 criteria</p></div><div class="sk"><p>Skills shown</p><ul class="skill-chips"><li>User segmentation</li><li>Market research</li></ul></div></div>
+        <div class="ic-fun">
+          <div><b>All learners leaving high school</b><span>Too broad to design for</span></div>
+          <div><b>Learners on alternative paths</b><span>4 segments to compare</span></div>
+          <div><b>Community college students</b><span>My target user</span></div>
         </div>
+        <h3 class="ic-sub">How I compared the 4 segments</h3>
         <div class="noted">
-          <div class="sc-wrap">
-            <div class="score" role="table" aria-label="How each segment scored">
-              <div class="score-row score-head" role="row"><span role="columnheader">Segment</span><span role="columnheader">Hit by the trend</span><span role="columnheader">Reachable via Canvas</span><span role="columnheader">Researchable now</span><span role="columnheader"></span></div>
-              <div class="score-row" role="row"><span role="cell"><b>Community college students</b></span><span role="cell" class="dots" aria-label="High"><i></i><i></i><i></i></span><span role="cell" class="dots" aria-label="High"><i></i><i></i><i></i></span><span role="cell" class="dots" aria-label="High"><i></i><i></i><i></i></span><span role="cell"><b class="pill pick">Target</b></span></div>
-              <div class="score-row" role="row"><span role="cell">Vocational and trade learners</span><span role="cell" class="dots" aria-label="High"><i></i><i></i><i></i></span><span role="cell" class="dots" aria-label="Medium"><i></i><i></i><i class="o"></i></span><span role="cell" class="dots" aria-label="Low"><i></i><i class="o"></i><i class="o"></i></span><span role="cell"><b class="pill">Later</b></span></div>
-              <div class="score-row" role="row"><span role="cell">Bootcamp and online-course learners</span><span role="cell" class="dots" aria-label="Medium"><i></i><i></i><i class="o"></i></span><span role="cell" class="dots" aria-label="Low"><i></i><i class="o"></i><i class="o"></i></span><span role="cell" class="dots" aria-label="Medium"><i></i><i></i><i class="o"></i></span><span role="cell"><b class="pill">Later</b></span></div>
-              <div class="score-row" role="row"><span role="cell">Straight into the workforce</span><span role="cell" class="dots" aria-label="High"><i></i><i></i><i></i></span><span role="cell" class="dots" aria-label="Low"><i></i><i class="o"></i><i class="o"></i></span><span role="cell" class="dots" aria-label="Low"><i></i><i class="o"></i><i class="o"></i></span><span role="cell"><b class="pill">Out</b></span></div>
-            </div>
-          </div>
-          <div class="note">
-            <svg class="arr" viewBox="0 0 84 44" style="transform:rotate(3deg)" aria-hidden="true"><path d="M78 10 C 66 4, 54 10, 58 20 C 61 28, 72 24, 68 16 C 63 8, 44 14, 30 24 C 22 30, 14 32, 7 31" stroke-width="2.3"/><path d="M7 31 C 11 28, 14 25, 16 22 M7 31 C 11 33, 15 35, 18 38" stroke-width="2.3"/></svg>
-            <span class="hand">narrow focus = a growth bet I can test</span>
-          </div>
+          <table class="ic-t ic-seg"><thead><tr><th scope="col" style="width:40%">Segment</th><th scope="col" style="width:20%">Affected by the shift</th><th scope="col" style="width:20%">Reachable via Canvas</th><th scope="col" style="width:20%">Easy to recruit</th></tr></thead><tbody><tr><th scope="row" class="on"><span class="ic-nm">Community college students<b class="pill">Target</b></span></th><td class="on"><span class="dots" role="img" aria-label="High"><i></i><i></i><i></i></span></td><td class="on"><span class="dots" role="img" aria-label="High"><i></i><i></i><i></i></span></td><td class="on"><span class="dots" role="img" aria-label="High"><i></i><i></i><i></i></span></td></tr><tr><th scope="row" class=""><span class="ic-nm">Vocational and trade learners</span></th><td class=""><span class="dots" role="img" aria-label="High"><i></i><i></i><i></i></span></td><td class=""><span class="dots" role="img" aria-label="Medium"><i></i><i></i><i class="o"></i></span></td><td class=""><span class="dots" role="img" aria-label="Low"><i></i><i class="o"></i><i class="o"></i></span></td></tr><tr><th scope="row" class=""><span class="ic-nm">Bootcamp and online learners</span></th><td class=""><span class="dots" role="img" aria-label="Medium"><i></i><i></i><i class="o"></i></span></td><td class=""><span class="dots" role="img" aria-label="Low"><i></i><i class="o"></i><i class="o"></i></span></td><td class=""><span class="dots" role="img" aria-label="Medium"><i></i><i></i><i class="o"></i></span></td></tr><tr><th scope="row" class=""><span class="ic-nm">Straight into the workforce</span></th><td class=""><span class="dots" role="img" aria-label="High"><i></i><i></i><i></i></span></td><td class=""><span class="dots" role="img" aria-label="Low"><i></i><i class="o"></i><i class="o"></i></span></td><td class=""><span class="dots" role="img" aria-label="Low"><i></i><i class="o"></i><i class="o"></i></span></td></tr></tbody></table>
+          <div class="note"><svg class="arr" viewBox="0 0 84 44" style="transform:rotate(3deg)" aria-hidden="true"><path d="M78 10 C 66 4, 54 10, 58 20 C 61 28, 72 24, 68 16 C 63 8, 44 14, 30 24 C 22 30, 14 32, 7 31" stroke-width="2.3"></path><path d="M7 31 C 11 28, 14 25, 16 22 M7 31 C 11 33, 15 35, 18 38" stroke-width="2.3"></path></svg><span class="hand">narrow focus = a growth bet I can test</span></div>
         </div>
-        <p class="fine row">Reachable via Canvas: learners inside institutions Canvas already serves. Researchable now: participants I could recruit within one semester.</p>
+        <p class="fine ic-src">More dots = better.</p>
       </section>
 
-      <!-- RESEARCH -->
       <section id="i-research">
-<div class="noted shead"><div><p class="kicker">03 · User research</p><h2>7 stakeholder interviews across 4 groups</h2></div><div class="sk"><p>Skills shown</p><ul class="skill-chips"><li>UX research</li><li>Stakeholder interviews</li></ul></div></div>
-        <div class="smap">
-          <figure class="smap-chart">
-            <svg viewBox="0 0 560 360" role="img" aria-label="Stakeholder map of nine groups by interest and influence. Interviewed: students, Instructure, employers and alternative-education institutions.">
-              <rect class="frame" x="70" y="20" width="470" height="290" rx="6"/>
-              <line class="mid" x1="305" y1="20" x2="305" y2="310"/>
-              <line class="mid" x1="70" y1="165" x2="540" y2="165"/>
-              <circle class="pt on" cx="484" cy="55" r="7"/><text x="470" y="60" text-anchor="end" class="on">Students</text>
-              <circle class="pt" cx="408" cy="80" r="6"/><text x="396" y="85" text-anchor="end">Educators</text>
-              <circle class="pt" cx="267" cy="61" r="6"/><text x="255" y="82" text-anchor="end">Higher-ed institutions</text>
-              <circle class="pt" cx="126" cy="49" r="6"/><text x="138" y="54">Policy makers</text>
-              <circle class="pt on" cx="474" cy="159" r="7"/><text x="460" y="150" text-anchor="end" class="on">Instructure</text>
-              <circle class="pt" cx="446" cy="206" r="6"/><text x="434" y="211" text-anchor="end">EdTech competitors</text>
-              <circle class="pt on" cx="286" cy="159" r="7"/><text x="286" y="186" text-anchor="middle" class="on">Alt-ed institutions</text>
-              <circle class="pt on" cx="200" cy="200" r="7"/><text x="188" y="205" text-anchor="end" class="on">Employers</text>
-              <circle class="pt" cx="352" cy="269" r="6"/><text x="364" y="274">Parents</text>
-              <text class="axl" x="305" y="342" text-anchor="middle">Interest in the project →</text>
-              <text class="axl" x="40" y="165" text-anchor="middle" transform="rotate(-90 40 165)">Influence →</text>
-            </svg>
-            <figcaption class="fine"><span class="lg on"></span> interviewed <span class="lg"></span> mapped, not interviewed</figcaption>
-          </figure>
-          <div class="ibars">
-            <p class="ib-t">Interviews by group</p>
-            <div class="ib"><span>Community college students</span><i style="width:100%"></i><b>4</b></div>
-            <div class="ib"><span>Instructure executive</span><i style="width:25%"></i><b>1</b></div>
-            <div class="ib"><span>Recruiter (employer)</span><i style="width:25%"></i><b>1</b></div>
-            <div class="ib"><span>Campus entrepreneurship center</span><i style="width:25%"></i><b>1</b></div>
-            <p class="ib-t" style="margin-top:18px">Methods</p>
-            <ul class="skill-chips"><li>Stakeholder mapping</li><li>Secondary research</li><li>Semi-structured interviews</li><li>Service usability evaluation</li><li>Affinity mapping</li></ul>
-          </div>
-        </div>
-        <div class="noted" style="margin-top:14px">
-          <div><p>I mapped 9 stakeholder groups by influence and interest, then interviewed the four closest to the problem. When early answers broke my assumptions, I moved to semi-structured interviews to dig deeper.</p></div>
-          <div class="note">
-            <svg class="arr" viewBox="0 0 80 40" style="transform:rotate(-2deg)" aria-hidden="true"><path d="M76 22 C 70 14, 64 30, 57 21 C 51 13, 45 29, 38 20 C 32 13, 26 25, 18 21 L 7 19" stroke-width="2.5"/><path d="M7 19 L 15 12 M7 19 C 10 22, 13 25, 16 28" stroke-width="2.5"/></svg>
-            <span class="hand">adapted the protocol mid-study</span>
-          </div>
-        </div>
-      </section>
-
-      <!-- SYNTHESIS -->
-      <section id="i-insight">
-<div class="noted shead"><div><p class="kicker">04 · Synthesis</p><h2>3 insights, backed by interviews and secondary research</h2></div><div class="sk"><p>Skills shown</p><ul class="skill-chips"><li>UX research</li><li>Insight synthesis</li></ul></div></div>
-        <div class="flowv" aria-label="Interview notes and secondary research go into an affinity wall, which produces three insights">
-          <div class="srcs">
-            <span class="chip2 t1"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></span>7 interview transcripts</span>
-            <span class="chip2 t2"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6z"/></svg></span>10+ secondary sources</span>
-            <span class="chip2 t3"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="m8 12 3 3 5-6"/></svg></span>Service evaluation</span>
-          </div>
-          <span class="flowarrow" aria-hidden="true"></span>
-          <div class="agent"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span><b>Affinity wall</b><span>clustered into themes</span></div>
-          <span class="flowarrow" aria-hidden="true"></span>
-          <div class="outs">
-            <span class="chip2 out"><span class="num">1</span>Perception vs. use</span>
-            <span class="chip2 out"><span class="num">2</span>Resources out of reach</span>
-            <span class="chip2 out"><span class="num">3</span>Plans keep changing</span>
-          </div>
-        </div>
-        <div class="insights">
-          <div class="ins mine">
-            <span class="n">01</span><b>Students value career services but don't use them</b>
-            <div class="ev2"><small>Interviews</small><p>All 4 students called the career office useful. Almost none had used it.</p></div>
-            <div class="ev2"><small>Secondary research</small><p>Students rely on parents and counselors as their most trusted career guides (NHES).</p></div>
-            <p class="so">So: support must reach students, not wait for them</p>
-          </div>
-          <div class="ins">
-            <span class="n">02</span><b>Community colleges can't offer enough accessible resources</b>
-            <div class="ev2"><small>Interviews &amp; service evaluation</small><p>Career support on campus was limited and hard for students to reach.</p></div>
-            <div class="ev2"><small>Secondary research</small><p>Rising costs and shrinking state support squeeze institutions' budgets.</p></div>
-            <p class="so">So: pool resources across schools</p>
-          </div>
-          <div class="ins">
-            <span class="n">03</span><b>Students keep changing career plans while in school</b>
-            <div class="ev2"><small>Interviews</small><p>One student switched from film to psychology in year one. Another was moving into astrophysics.</p></div>
-            <div class="ev2"><small>Secondary research</small><p>New graduates change roles several times in a few years. The fixed career plan is outdated (Fischer, 2022).</p></div>
-            <p class="so">So: show how coursework connects to many paths</p>
-          </div>
-        </div>
-      </section>
-
-      <!-- PRIORITIZATION -->
-      <section id="i-prio">
-<div class="noted shead"><div><p class="kicker">05 · Prioritization</p><h2>I prioritized ~10 ideas down to 3 recommendations</h2></div><div class="sk"><p>Skills shown</p><ul class="skill-chips"><li>Prioritization</li><li>Product strategy</li></ul></div></div>
-        <div class="join" style="margin:18px 0 22px" aria-label="Solution funnel">
-          <span class="chipbox">~10 ideas<small>brainstormed from the insights</small></span>
-          <span class="op">→</span>
-          <span class="chipbox">Scored on 5 criteria<small>need, impact, feasibility, fit, reliance</small></span>
-          <span class="op">→</span>
-          <span class="chipbox">3 recommended<small>to Instructure leadership</small></span>
-          <span class="op">→</span>
-          <span class="chipbox on">2 adopted<small>for roadmap consideration</small></span>
-        </div>
+        <div class="noted shead ic-h"><div><h2>Research and insights</h2><p class="ic-take">14 interviews and 10+ sources exposed a gap: students value career help but don’t use it</p></div><div class="sk"><p>Skills shown</p><ul class="skill-chips"><li>UX research</li><li>Stakeholder interviews</li><li>Insight synthesis</li></ul></div></div>
         <div class="noted">
-          <div class="sc-wrap">
-            <div class="score pscore" role="table" aria-label="Solution scores on five criteria">
-              <div class="score-row score-head" role="row"><span role="columnheader">Solution</span><span role="columnheader">User need</span><span role="columnheader">Business impact</span><span role="columnheader">Feasibility</span><span role="columnheader">Fits current Canvas</span><span role="columnheader">Low outside reliance</span><span role="columnheader"></span></div>
-              <div class="score-row" role="row"><span role="cell"><b>Pre-scheduled check-ins</b></span><span role="cell" class="dots" aria-label="High"><i></i><i></i><i></i></span><span role="cell" class="dots" aria-label="Medium to high"><i></i><i></i><i class="h"></i></span><span role="cell" class="dots" aria-label="High"><i></i><i></i><i></i></span><span role="cell" class="dots" aria-label="High"><i></i><i></i><i></i></span><span role="cell" class="dots" aria-label="Medium"><i></i><i></i><i class="o"></i></span><span role="cell"><b class="pill pick">Quick win</b></span></div>
-              <div class="score-row" role="row"><span role="cell"><b>Career Service Web</b></span><span role="cell" class="dots" aria-label="High"><i></i><i></i><i></i></span><span role="cell" class="dots" aria-label="High"><i></i><i></i><i></i></span><span role="cell" class="dots" aria-label="Medium"><i></i><i></i><i class="o"></i></span><span role="cell" class="dots" aria-label="Medium"><i></i><i></i><i class="o"></i></span><span role="cell" class="dots" aria-label="Low"><i></i><i class="o"></i><i class="o"></i></span><span role="cell"><b class="pill pick">Big bet</b></span></div>
-              <div class="score-row" role="row"><span role="cell">Pathway Guide</span><span role="cell" class="dots" aria-label="Medium to high"><i></i><i></i><i class="h"></i></span><span role="cell" class="dots" aria-label="Medium"><i></i><i></i><i class="o"></i></span><span role="cell" class="dots" aria-label="Medium"><i></i><i></i><i class="o"></i></span><span role="cell" class="dots" aria-label="Medium to high"><i></i><i></i><i class="h"></i></span><span role="cell" class="dots" aria-label="Low"><i></i><i class="o"></i><i class="o"></i></span><span role="cell"><b class="pill">Later</b></span></div>
-            </div>
+          <div class="ic-gap" role="group" aria-label="What students told me: 8 of 8 called the career center useful, but only 1 of 8 had been there">
+            <div class="yes"><p>Think the career center is useful</p><div class="ic-pp"><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg></div><b>8 of 8</b></div>
+            <i aria-hidden="true">but</i>
+            <div class="no"><p>Have actually been there</p><div class="ic-pp"><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg></div><b>1 of 8</b></div>
           </div>
-          <div class="note">
-            <svg class="arr" viewBox="0 0 80 40" style="transform:rotate(-6deg)" aria-hidden="true"><path d="M74 28 C 56 30, 34 24, 10 16" stroke-width="2.8"/><path d="M10 16 L 19 10 M10 16 L 17 25 M12 17 L 20 22" stroke-width="2.1"/></svg>
-            <span class="hand">one quick win + one big bet</span>
+          <div class="note"><svg class="arr" viewBox="0 0 84 44" style="transform:rotate(-2deg)" aria-hidden="true"><path d="M76 22 C 70 14, 64 30, 57 21 C 51 13, 45 29, 38 20 C 32 13, 26 25, 18 21 L 7 19" stroke-width="2.5"></path><path d="M7 19 L 15 12 M7 19 C 10 22, 13 25, 16 28" stroke-width="2.5"></path></svg><span class="hand">switched to semi-structured interviews to dig into why</span></div>
+        </div>
+        <h3 class="ic-sub ic-how">How the research became 3 insights</h3>
+        <div class="ic-flow">
+          <div class="ic-src3">
+            <div><div class="ic-vis"><div class="ic-pp ic-all"><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg><svg viewBox="0 0 24 34" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><path d="M0 34c0-10 5-16 12-16s12 6 12 16z"></path></svg></div></div><b>14 interviews</b><span>8 students, 2 executives, 2 recruiters and 2 campus centers, chosen from 9 mapped groups</span></div>
+            <div><div class="ic-vis"><svg viewBox="0 0 242 46" aria-hidden="true"><g transform="translate(1 8) scale(.68)"><path d="M3 0h19l8 8v31a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3V3a3 3 0 0 1 3-3z" class="dc"></path><path d="M7 17h15M7 24h15M7 31h10" class="dl"></path></g><g transform="translate(25 8) scale(.68)"><path d="M3 0h19l8 8v31a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3V3a3 3 0 0 1 3-3z" class="dc"></path><path d="M7 17h15M7 24h15M7 31h10" class="dl"></path></g><g transform="translate(49 8) scale(.68)"><path d="M3 0h19l8 8v31a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3V3a3 3 0 0 1 3-3z" class="dc"></path><path d="M7 17h15M7 24h15M7 31h10" class="dl"></path></g><g transform="translate(73 8) scale(.68)"><path d="M3 0h19l8 8v31a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3V3a3 3 0 0 1 3-3z" class="dc"></path><path d="M7 17h15M7 24h15M7 31h10" class="dl"></path></g><g transform="translate(97 8) scale(.68)"><path d="M3 0h19l8 8v31a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3V3a3 3 0 0 1 3-3z" class="dc"></path><path d="M7 17h15M7 24h15M7 31h10" class="dl"></path></g><g transform="translate(121 8) scale(.68)"><path d="M3 0h19l8 8v31a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3V3a3 3 0 0 1 3-3z" class="dc"></path><path d="M7 17h15M7 24h15M7 31h10" class="dl"></path></g><g transform="translate(145 8) scale(.68)"><path d="M3 0h19l8 8v31a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3V3a3 3 0 0 1 3-3z" class="dc"></path><path d="M7 17h15M7 24h15M7 31h10" class="dl"></path></g><g transform="translate(169 8) scale(.68)"><path d="M3 0h19l8 8v31a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3V3a3 3 0 0 1 3-3z" class="dc"></path><path d="M7 17h15M7 24h15M7 31h10" class="dl"></path></g><g transform="translate(193 8) scale(.68)"><path d="M3 0h19l8 8v31a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3V3a3 3 0 0 1 3-3z" class="dc"></path><path d="M7 17h15M7 24h15M7 31h10" class="dl"></path></g><g transform="translate(217 8) scale(.68)"><path d="M3 0h19l8 8v31a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3V3a3 3 0 0 1 3-3z" class="dc"></path><path d="M7 17h15M7 24h15M7 31h10" class="dl"></path></g></svg></div><b>10+ secondary sources</b><span>Including NHES and Fischer (2022)</span></div>
+            <div><div class="ic-vis"><svg viewBox="0 0 150 46" aria-hidden="true"><g transform="translate(0 1)"><rect width="12" height="12" rx="3" class="ck"></rect><path d="m3 6 2.4 2.6L9.4 3.6" class="ct"></path><path d="M22 6h110" class="cl"></path></g><g transform="translate(0 17)"><rect width="12" height="12" rx="3" class="ck"></rect><path d="m3 6 2.4 2.6L9.4 3.6" class="ct"></path><path d="M22 6h82" class="cl"></path></g><g transform="translate(0 33)"><rect width="12" height="12" rx="3" class="ck"></rect><path d="m3 6 2.4 2.6L9.4 3.6" class="ct"></path><path d="M22 6h98" class="cl"></path></g></svg></div><b>1 service evaluation</b><span>Usability of campus career services</span></div>
           </div>
+          <div class="ic-conv" aria-hidden="true"><svg viewBox="0 0 948 44" preserveAspectRatio="none"><path d="M154 2C154 26 474 12 474 40M474 2V40M794 2C794 26 474 12 474 40"></path></svg><i></i></div>
+          <div class="ic-wall"><b>Affinity wall</b><div><svg viewBox="0 0 222 112" aria-hidden="true"><g transform="translate(18 14) rotate(-5 20 20)"><rect width="42" height="42" rx="3" fill="#FCDFA6" stroke="#2A1838" stroke-opacity=".16"></rect><path d="M8 13h26M8 21h26M8 29h14" stroke="#2A1838" stroke-opacity=".42" stroke-width="2.4" stroke-linecap="round" fill="none"></path></g><g transform="translate(66 8) rotate(3 20 20)"><rect width="42" height="42" rx="3" fill="#FCDFA6" stroke="#2A1838" stroke-opacity=".16"></rect><path d="M8 13h26M8 21h20M8 29h15" stroke="#2A1838" stroke-opacity=".42" stroke-width="2.4" stroke-linecap="round" fill="none"></path></g><g transform="translate(114 16) rotate(-2 20 20)"><rect width="42" height="42" rx="3" fill="#FCDFA6" stroke="#2A1838" stroke-opacity=".16"></rect><path d="M8 13h26M8 21h26M8 29h16" stroke="#2A1838" stroke-opacity=".42" stroke-width="2.4" stroke-linecap="round" fill="none"></path></g><g transform="translate(162 9) rotate(5 20 20)"><rect width="42" height="42" rx="3" fill="#FCDFA6" stroke="#2A1838" stroke-opacity=".16"></rect><path d="M8 13h26M8 21h20M8 29h17" stroke="#2A1838" stroke-opacity=".42" stroke-width="2.4" stroke-linecap="round" fill="none"></path></g><g transform="translate(40 56) rotate(4 20 20)"><rect width="42" height="42" rx="3" fill="#FCDFA6" stroke="#2A1838" stroke-opacity=".16"></rect><path d="M8 13h26M8 21h26M8 29h18" stroke="#2A1838" stroke-opacity=".42" stroke-width="2.4" stroke-linecap="round" fill="none"></path></g><g transform="translate(90 60) rotate(-4 20 20)"><rect width="42" height="42" rx="3" fill="#FCDFA6" stroke="#2A1838" stroke-opacity=".16"></rect><path d="M8 13h26M8 21h20M8 29h19" stroke="#2A1838" stroke-opacity=".42" stroke-width="2.4" stroke-linecap="round" fill="none"></path></g><g transform="translate(140 55) rotate(2 20 20)"><rect width="42" height="42" rx="3" fill="#FCDFA6" stroke="#2A1838" stroke-opacity=".16"></rect><path d="M8 13h26M8 21h26M8 29h20" stroke="#2A1838" stroke-opacity=".42" stroke-width="2.4" stroke-linecap="round" fill="none"></path></g></svg><svg viewBox="0 0 222 112" aria-hidden="true"><g transform="translate(18 14) rotate(-5 20 20)"><rect width="42" height="42" rx="3" fill="#CDBBF5" stroke="#2A1838" stroke-opacity=".16"></rect><path d="M8 13h26M8 21h26M8 29h14" stroke="#2A1838" stroke-opacity=".42" stroke-width="2.4" stroke-linecap="round" fill="none"></path></g><g transform="translate(66 8) rotate(3 20 20)"><rect width="42" height="42" rx="3" fill="#CDBBF5" stroke="#2A1838" stroke-opacity=".16"></rect><path d="M8 13h26M8 21h20M8 29h15" stroke="#2A1838" stroke-opacity=".42" stroke-width="2.4" stroke-linecap="round" fill="none"></path></g><g transform="translate(114 16) rotate(-2 20 20)"><rect width="42" height="42" rx="3" fill="#CDBBF5" stroke="#2A1838" stroke-opacity=".16"></rect><path d="M8 13h26M8 21h26M8 29h16" stroke="#2A1838" stroke-opacity=".42" stroke-width="2.4" stroke-linecap="round" fill="none"></path></g><g transform="translate(162 9) rotate(5 20 20)"><rect width="42" height="42" rx="3" fill="#CDBBF5" stroke="#2A1838" stroke-opacity=".16"></rect><path d="M8 13h26M8 21h20M8 29h17" stroke="#2A1838" stroke-opacity=".42" stroke-width="2.4" stroke-linecap="round" fill="none"></path></g><g transform="translate(40 56) rotate(4 20 20)"><rect width="42" height="42" rx="3" fill="#CDBBF5" stroke="#2A1838" stroke-opacity=".16"></rect><path d="M8 13h26M8 21h26M8 29h18" stroke="#2A1838" stroke-opacity=".42" stroke-width="2.4" stroke-linecap="round" fill="none"></path></g><g transform="translate(90 60) rotate(-4 20 20)"><rect width="42" height="42" rx="3" fill="#CDBBF5" stroke="#2A1838" stroke-opacity=".16"></rect><path d="M8 13h26M8 21h20M8 29h19" stroke="#2A1838" stroke-opacity=".42" stroke-width="2.4" stroke-linecap="round" fill="none"></path></g><g transform="translate(140 55) rotate(2 20 20)"><rect width="42" height="42" rx="3" fill="#CDBBF5" stroke="#2A1838" stroke-opacity=".16"></rect><path d="M8 13h26M8 21h26M8 29h20" stroke="#2A1838" stroke-opacity=".42" stroke-width="2.4" stroke-linecap="round" fill="none"></path></g></svg><svg viewBox="0 0 222 112" aria-hidden="true"><g transform="translate(18 14) rotate(-5 20 20)"><rect width="42" height="42" rx="3" fill="#FFFFFF" stroke="#2A1838" stroke-opacity=".16"></rect><path d="M8 13h26M8 21h26M8 29h14" stroke="#2A1838" stroke-opacity=".42" stroke-width="2.4" stroke-linecap="round" fill="none"></path></g><g transform="translate(66 8) rotate(3 20 20)"><rect width="42" height="42" rx="3" fill="#FFFFFF" stroke="#2A1838" stroke-opacity=".16"></rect><path d="M8 13h26M8 21h20M8 29h15" stroke="#2A1838" stroke-opacity=".42" stroke-width="2.4" stroke-linecap="round" fill="none"></path></g><g transform="translate(114 16) rotate(-2 20 20)"><rect width="42" height="42" rx="3" fill="#FFFFFF" stroke="#2A1838" stroke-opacity=".16"></rect><path d="M8 13h26M8 21h26M8 29h16" stroke="#2A1838" stroke-opacity=".42" stroke-width="2.4" stroke-linecap="round" fill="none"></path></g><g transform="translate(162 9) rotate(5 20 20)"><rect width="42" height="42" rx="3" fill="#FFFFFF" stroke="#2A1838" stroke-opacity=".16"></rect><path d="M8 13h26M8 21h20M8 29h17" stroke="#2A1838" stroke-opacity=".42" stroke-width="2.4" stroke-linecap="round" fill="none"></path></g><g transform="translate(40 56) rotate(4 20 20)"><rect width="42" height="42" rx="3" fill="#FFFFFF" stroke="#2A1838" stroke-opacity=".16"></rect><path d="M8 13h26M8 21h26M8 29h18" stroke="#2A1838" stroke-opacity=".42" stroke-width="2.4" stroke-linecap="round" fill="none"></path></g><g transform="translate(90 60) rotate(-4 20 20)"><rect width="42" height="42" rx="3" fill="#FFFFFF" stroke="#2A1838" stroke-opacity=".16"></rect><path d="M8 13h26M8 21h20M8 29h19" stroke="#2A1838" stroke-opacity=".42" stroke-width="2.4" stroke-linecap="round" fill="none"></path></g><g transform="translate(140 55) rotate(2 20 20)"><rect width="42" height="42" rx="3" fill="#FFFFFF" stroke="#2A1838" stroke-opacity=".16"></rect><path d="M8 13h26M8 21h26M8 29h20" stroke="#2A1838" stroke-opacity=".42" stroke-width="2.4" stroke-linecap="round" fill="none"></path></g></svg></div></div>
+          <div class="ic-arr" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="ic-3 ic-out3"><div class="ic-ins"><span class="ic-n">1</span><h3>Students value career services but don’t use them</h3><p>They trust parents and counselors most for career guidance (NHES).</p><p class="ic-so"><span class="ic-tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"></path></svg>Direction</span><b>Go to students first</b></p></div><div class="ic-ins"><span class="ic-n">2</span><h3>Campus career support is limited and hard to reach</h3><p>Rising costs and shrinking state support squeeze school budgets.</p><p class="ic-so"><span class="ic-tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"></path></svg>Direction</span><b>Share resources across schools</b></p></div><div class="ic-ins"><span class="ic-n">3</span><h3>Students keep changing their career plans</h3><p>Two students I met were switching fields. New graduates do too (Fischer, 2022).</p><p class="ic-so"><span class="ic-tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"></path></svg>Direction</span><b>Link coursework to many paths</b></p></div></div>
         </div>
-        <div class="why2">
-          <div class="w dst"><span class="kind">Quick win</span><p><b>Check-ins</b> build on the existing Canvas calendar and analytics. Low build cost, fast to ship.</p></div>
-          <div class="w dst"><span class="kind">Big bet</span><p><b>Career Service Web</b> grows Canvas across institutions. Higher effort, biggest growth upside.</p></div>
-        </div>
-        <p class="fine row">The 3 recommended solutions shown. More dots = better on that criterion.</p>
       </section>
 
-      <!-- RECOMMENDATIONS -->
+      <section id="i-prio">
+        <div class="noted shead ic-h"><div><h2>Prioritization</h2><p class="ic-take">~10 ideas, 5 criteria, 3 worth pitching</p></div><div class="sk"><p>Skills shown</p><ul class="skill-chips"><li>Prioritization</li><li>Product strategy</li></ul></div></div>
+        <div class="noted">
+          <table class="ic-t ic-pri"><thead><tr><th scope="col" style="width:31%"><span class="ic-sr">Criterion</span></th><th scope="col" class="on" style="width:23%"><span class="ic-hd"><b class="pill">Quick win</b>Pre-scheduled check-ins</span></th><th scope="col" class="on" style="width:23%"><span class="ic-hd"><b class="pill">Big bet</b>Career Service Web</span></th><th scope="col" style="width:23%"><span class="ic-hd"><b class="pill">Later</b>Pathway Guide</span></th></tr></thead><tbody><tr><th scope="row">User need</th><td class="on"><span class="dots" role="img" aria-label="High"><i></i><i></i><i></i></span></td><td class="on"><span class="dots" role="img" aria-label="High"><i></i><i></i><i></i></span></td><td><span class="dots" role="img" aria-label="Medium to high"><i></i><i></i><i class="h"></i></span></td></tr><tr><th scope="row">Business impact</th><td class="on"><span class="dots" role="img" aria-label="Medium to high"><i></i><i></i><i class="h"></i></span></td><td class="on"><span class="dots" role="img" aria-label="High"><i></i><i></i><i></i></span></td><td><span class="dots" role="img" aria-label="Medium"><i></i><i></i><i class="o"></i></span></td></tr><tr><th scope="row">Feasibility</th><td class="on"><span class="dots" role="img" aria-label="High"><i></i><i></i><i></i></span></td><td class="on"><span class="dots" role="img" aria-label="Medium"><i></i><i></i><i class="o"></i></span></td><td><span class="dots" role="img" aria-label="Medium"><i></i><i></i><i class="o"></i></span></td></tr><tr><th scope="row">Fit with Canvas today</th><td class="on"><span class="dots" role="img" aria-label="High"><i></i><i></i><i></i></span></td><td class="on"><span class="dots" role="img" aria-label="Medium"><i></i><i></i><i class="o"></i></span></td><td><span class="dots" role="img" aria-label="Medium to high"><i></i><i></i><i class="h"></i></span></td></tr><tr><th scope="row">Low outside reliance</th><td class="on"><span class="dots" role="img" aria-label="Medium"><i></i><i></i><i class="o"></i></span></td><td class="on"><span class="dots" role="img" aria-label="Low"><i></i><i class="o"></i><i class="o"></i></span></td><td><span class="dots" role="img" aria-label="Low"><i></i><i class="o"></i><i class="o"></i></span></td></tr></tbody></table>
+          <div class="note"><svg class="arr" viewBox="0 0 84 44" style="transform:rotate(-6deg)" aria-hidden="true"><path d="M74 28 C 56 30, 34 24, 10 16" stroke-width="2.8"></path><path d="M10 16 L 19 10 M10 16 L 17 25 M12 17 L 20 22" stroke-width="2.1"></path></svg><span class="hand">one quick win + one big bet</span></div>
+        </div>
+        <p class="fine ic-src">More dots = better.</p>
+      </section>
+
       <section id="i-recs">
-<div class="noted shead"><div><p class="kicker">06 · Recommendations</p><h2>3 Canvas solutions, each solving one insight</h2></div><div class="sk"><p>Skills shown</p><ul class="skill-chips"><li>Product strategy</li><li>Product roadmap</li></ul></div></div>
-        <div class="recs">
-          <div class="rec adopted"><span class="pill">Adopted</span><b>Pre-scheduled check-ins</b>
-            <p class="kv"><span class="k">Solves</span>Insight 01: help that waits for students</p>
-            <p class="kv"><span class="k">How</span>Canvas Calendar books advisor check-ins at key points each semester</p>
-            <p class="kv"><span class="k">Value</span>Turns an existing feature into a proactive student-success tool</p>
-          </div>
-          <div class="rec adopted"><span class="pill">Adopted</span><b>Career Service Web</b>
-            <p class="kv"><span class="k">Solves</span>Insight 02: too few resources per campus</p>
-            <p class="kv"><span class="k">How</span>Pairs community colleges with each other and larger schools to share resources off-peak</p>
-            <p class="kv"><span class="k">Value</span>Connects institutions across Canvas's network, beyond one campus</p>
-          </div>
-          <div class="rec"><span class="pill">Recommended</span><b>Pathway Guide</b>
-            <p class="kv"><span class="k">Solves</span>Insight 03: shifting career plans</p>
-            <p class="kv"><span class="k">How</span>A Learner's Hub dashboard linking coursework to career paths</p>
-            <p class="kv"><span class="k">Value</span>Positions Learner's Hub for career readiness</p>
-          </div>
-        </div>
+        <div class="noted shead ic-h"><div><h2>Solutions</h2><p class="ic-take">3 ways Canvas can bring career help to students</p></div><div class="sk"><p>Skills shown</p><ul class="skill-chips"><li>Product strategy</li><li>Product roadmap</li></ul></div></div>
+        <div class="ic-3"><div class="ic-sol on"><span class="pill">Adopted</span><h3>Pre-scheduled check-ins</h3><p>Canvas Calendar books advisor check-ins at key points each semester.</p><p class="ic-for"><span class="ic-n">1</span>Solves insight 1</p></div><div class="ic-sol on"><span class="pill">Adopted</span><h3>Career Service Web</h3><p>Community colleges share career resources with each other and larger schools.</p><p class="ic-for"><span class="ic-n">2</span>Solves insight 2</p></div><div class="ic-sol"><span class="pill">Recommended</span><h3>Pathway Guide</h3><p>A Learner’s Hub dashboard links coursework to career paths.</p><p class="ic-for"><span class="ic-n">3</span>Solves insight 3</p></div></div>
       </section>
 
-      <!-- LEADERSHIP -->
-      <section id="i-lead">
-<div class="noted shead"><div><p class="kicker">07 · Beyond the product work</p><h2>I also ran the project and presented to leadership</h2></div><div class="sk"><p>Skills shown</p><ul class="skill-chips"><li>Executive presentation</li><li>Project management</li></ul></div></div>
-        <div class="shows2">
-          <div><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M12 16v4M8 20h8M7 12l3-3 2 2 4-4"/></svg></span><b>Presented the full deck</b><span>Problem, research, insights and recommendations, plus Q&amp;A with leadership.</span></div>
-          <div><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14h3"/></svg></span><b>Project management</b><span>Built the project timeline and coordinated all 6 milestones.</span></div>
-          <div><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M3 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5M11 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5"/></svg></span><b>Partner management</b><span>Led the partner check-in and the presentation draft.</span></div>
-        </div>
-      </section>
-
-      <!-- IMPACT -->
       <section id="i-impact">
-        <p class="kicker">08 · Impact</p>
-        <h2>Impact</h2>
-        <div class="outcome"><b>2 of my 3 solutions</b><span>adopted by Instructure leadership for future Canvas roadmap consideration: pre-scheduled check-ins and the Career Service Web</span></div>
-        <div class="shows2" style="margin-top:8px">
-          <div><b>What it enabled</b><span>Growth options for students outside Canvas's traditional university market.</span></div>
-          <div><b>What I learned</b><span>A narrow target user made the research sharper and the recommendations easier to act on.</span></div>
-          <div><b>What I'd do differently</b><span>Interview parents and educators. Both shape career choices, and I flagged them as missing perspectives.</span></div>
+        <div class="noted shead ic-h"><div><h2>Leadership and impact</h2><p class="ic-take">I pitched 3 strategies to <i>Instructure</i>&nbsp; leadership, 2 of which were adopted.</p></div><div class="sk"><p>Skills shown</p><ul class="skill-chips"><li>Project management</li><li>Partner management</li><li>Executive communication</li></ul></div></div>
+        <div class="ic-3 ic-skl">
+          <div><div class="ic-vis"><svg viewBox="0 0 190 46" aria-hidden="true"><path d="M10 23H180" class="ln"></path><circle cx="10" cy="23" r="9" class="ck"></circle><path d="m6 23.4 3 3 5.4-6" class="ct"></path><circle cx="44" cy="23" r="9" class="ck"></circle><path d="m40 23.4 3 3 5.4-6" class="ct"></path><circle cx="78" cy="23" r="9" class="ck"></circle><path d="m74 23.4 3 3 5.4-6" class="ct"></path><circle cx="112" cy="23" r="9" class="ck"></circle><path d="m108 23.4 3 3 5.4-6" class="ct"></path><circle cx="146" cy="23" r="9" class="ck"></circle><path d="m142 23.4 3 3 5.4-6" class="ct"></path><circle cx="180" cy="23" r="9" class="ck"></circle><path d="m176 23.4 3 3 5.4-6" class="ct"></path></svg></div><b>Ran all 6 milestones</b><span>Built the project timeline and coordinated each one</span></div>
+          <div><div class="ic-vis"><svg viewBox="0 0 104 46" aria-hidden="true"><path d="M8 2h44a6 6 0 0 1 6 6v16a6 6 0 0 1-6 6H24l-10 9v-9H8a6 6 0 0 1-6-6V8a6 6 0 0 1 6-6z" class="ck"></path><path d="M14 12h32M14 20h20" class="wl"></path><path d="M66 12h28a6 6 0 0 1 6 6v14a6 6 0 0 1-6 6h-4v7l-9-7H56a6 6 0 0 1-6-6v-2h8a8 8 0 0 0 8-8z" class="lv"></path></svg></div><b>Led the partner check-in</b><span>Also led the presentation draft</span></div>
+          <div><div class="ic-vis"><svg viewBox="21 0 78 46" aria-hidden="true"><rect x="22" y="1" width="76" height="30" rx="4" class="ck"></rect><path d="M34 23l12-9 9 6 14-12 8 5" class="ct"></path><circle cx="32" cy="38" r="4" class="lv"></circle><circle cx="51" cy="38" r="4" class="lv"></circle><circle cx="70" cy="38" r="4" class="lv"></circle><circle cx="89" cy="38" r="4" class="lv"></circle></svg></div><b>Pitched to leadership</b><span>Presented the full strategy and took their questions</span></div>
+        </div>
+        <div class="ic-conv" aria-hidden="true"><svg viewBox="0 0 948 44" preserveAspectRatio="none"><path d="M154 2C154 26 474 12 474 40M474 2V40M794 2C794 26 474 12 474 40"></path></svg><i></i></div>
+        <div class="ic-yes">
+          <p><b>2 of 3 adopted</b><span>for future Canvas roadmap consideration</span></p>
+          <ul><li class="y"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" class="ck"></circle><path d="m5.6 10.3 3 3 5.8-6.4" class="ct"></path></svg>Pre-scheduled check-ins</li><li class="y"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" class="ck"></circle><path d="m5.6 10.3 3 3 5.8-6.4" class="ct"></path></svg>Career Service Web</li><li>Pathway Guide<span>Recommended</span></li></ul>
+        </div>
+        <h3 class="ic-sub">Potential impact</h3>
+        <div class="ic-3 ic-lead">
+          <div><b>For Canvas</b><span>A stronger offer in a growing market of 5.8M students</span></div>
+          <div><b>For colleges</b><span>More career support by sharing resources, not adding budget</span></div>
+          <div><b>For students</b><span>Career help that arrives before they have to ask</span></div>
+        </div>
+        <h3 class="ic-sub">Reflection</h3>
+        <div class="ic-learn">
+          <div><b>What I learned</b><span>A narrow target user makes recommendations easier to act on.</span></div>
+          <div><b>What I’d do differently</b><span>Interview parents and educators, who also shape career choices.</span></div>
         </div>
         <div class="row">
           <p style="margin-top:32px"><a class="btn btn-ghost" href="#/work">Back to work</a></p>
